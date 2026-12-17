@@ -1,0 +1,213 @@
+﻿INFO  Using log config file: jar:file:/<work>/tools/ghidra/ghidra_12.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <work>\tools\ghidra_appdata\ghidra\ghidra_12.2_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: <work>\tools\ghidra_appdata\ghidra\ghidra_12.2_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (754 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+WARN  OS Truststore load failed: java.security.KeyStoreException: error 5, ¾ܾø·ÃÎʡ (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5507 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 188 extension points (87 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Swift\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    <work>\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    <work>\tools\ghidra\ghidra_12.2_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: <work>\ghidra_proj\V6H (HeadlessAnalyzer)  
+INFO  Creating project: <work>\ghidra_proj\V6H (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: <work>\ghidra_proj\V6H (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///<work>/mods/b1450_112_bin.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10020000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v7:default (ProgramLoader)  
+INFO  Using Library Search Path: [., C:\WINDOWS\SysWOW64, <work>\tools\jdk25\jdk-25.0.5.1+2\bin, C:\WINDOWS\Sun\Java\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\Program Files\Python311\Scripts\, C:\Program Files\Python311\, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\Program Files\dotnet\, C:\Program Files\Git\cmd, %USERPROFILE%\AppData\Local\Muse Hub\lib, C:\Program Files\nodejs\, C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR, C:\Program Files (x86)\cloudflared\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, C:\Program Files (x86)\Tencent\微信web开发者工具, <home>\AppData\Local\Programs\OpenAI\Codex\bin, <home>\AppData\Local\Microsoft\WindowsApps, <home>\AppData\Local\Programs\Ollama, <home>\AppData\Local\Python\bin, <home>\AppData\Local\Muse Hub\lib, <home>\AppData\Local\Microsoft\WinGet\Links, <home>\AppData\Roaming\npm, <home>\.local\bin, <home>\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin, <home>\AppData\Local\Microsoft\WinGet\Packages\aria2.aria2_Microsoft.Winget.Source_8wekyb3d8bbwe\aria2-1.37.0-win-64bit-build1, <home>\AppData\Local\Microsoft\WinGet\Packages\LilyPond.LilyPond_Microsoft.Winget.Source_8wekyb3d8bbwe\lilypond-2.24.4\bin] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///<work>/mods/b1450_112_bin.bin (HeadlessAnalyzer)  
+ERROR Invalid PNG data at 1168cb0c (PngDataType)  
+ERROR Invalid PNG data at 116a0850 (PngDataType)  
+WARN  Decompiling 1017c13e, pcode error at 4002ff68: Could not follow disassembly flow into non-existing memory at 4002ff68 (DecompileCallback)  
+WARN  Decompiling 102a96dc, pcode error at 4003f86c: Could not follow disassembly flow into non-existing memory at 4003f86c (DecompileCallback)  
+WARN  Decompiling 1012daf0, pcode error at 4003f78a: Could not follow disassembly flow into non-existing memory at 4003f78a (DecompileCallback)  
+WARN  Decompiling 103330b0, pcode error at 4002f308: Could not follow disassembly flow into non-existing memory at 4002f308 (DecompileCallback)  
+WARN  Decompiling 1015cdae, pcode error at 4005231c: Could not follow disassembly flow into non-existing memory at 4005231c (DecompileCallback)  
+WARN  Decompiling 1169d808, pcode error at 116951fa: Unable to resolve constructor at 116951fa (DecompileCallback)  
+WARN  Decompiling 1165671e, pcode error at 11650262: Unable to resolve constructor at 11650262 (DecompileCallback)  
+WARN  Decompiling 1165671e, pcode error at 11650292: Unable to resolve constructor at 11650292 (DecompileCallback)  
+WARN  Decompiling 1017fd72, pcode error at 4003f880: Could not follow disassembly flow into non-existing memory at 4003f880 (DecompileCallback)  
+WARN  Decompiling 10236ac2, pcode error at 400400e8: Could not follow disassembly flow into non-existing memory at 400400e8 (DecompileCallback)  
+WARN  Decompiling 101cd42c, pcode error at 4002f31a: Could not follow disassembly flow into non-existing memory at 4002f31a (DecompileCallback)  
+WARN  Decompiling 10021bec, pcode error at 40009694: Could not follow disassembly flow into non-existing memory at 40009694 (DecompileCallback)  
+WARN  Decompiling 10168f8c, pcode error at 4003d4fe: Could not follow disassembly flow into non-existing memory at 4003d4fe (DecompileCallback)  
+WARN  Decompiling 1002a274, pcode error at 400400c0: Could not follow disassembly flow into non-existing memory at 400400c0 (DecompileCallback)  
+WARN  Decompiling 10195c32, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 102666ec, pcode error at 4004f404: Could not follow disassembly flow into non-existing memory at 4004f404 (DecompileCallback)  
+WARN  Decompiling 100819aa, pcode error at 40033390: Could not follow disassembly flow into non-existing memory at 40033390 (DecompileCallback)  
+WARN  Decompiling 1032c112, pcode error at 4003f8b8: Could not follow disassembly flow into non-existing memory at 4003f8b8 (DecompileCallback)  
+WARN  Decompiling 1032c112, pcode error at 4003f78a: Could not follow disassembly flow into non-existing memory at 4003f78a (DecompileCallback)  
+WARN  Decompiling 10039424, pcode error at 4003ef80: Could not follow disassembly flow into non-existing memory at 4003ef80 (DecompileCallback)  
+WARN  Decompiling 10039502, pcode error at 4003f1f0: Could not follow disassembly flow into non-existing memory at 4003f1f0 (DecompileCallback)  
+WARN  Decompiling 101b9b4e, pcode error at 400375a0: Could not follow disassembly flow into non-existing memory at 400375a0 (DecompileCallback)  
+WARN  Decompiling 10145194, pcode error at 4003d4ec: Could not follow disassembly flow into non-existing memory at 4003d4ec (DecompileCallback)  
+WARN  Decompiling 1015d588, pcode error at 40051ae6: Could not follow disassembly flow into non-existing memory at 40051ae6 (DecompileCallback)  
+WARN  Decompiling 10198f02, pcode error at 4003d41e: Could not follow disassembly flow into non-existing memory at 4003d41e (DecompileCallback)  
+WARN  Decompiling 1012792e, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10325694, pcode error at 400332dc: Could not follow disassembly flow into non-existing memory at 400332dc (DecompileCallback)  
+WARN  Decompiling 1013e5d0, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 102e7154, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 10219328, pcode error at 4002f328: Could not follow disassembly flow into non-existing memory at 4002f328 (DecompileCallback)  
+WARN  Decompiling 1026360c, pcode error at 4004fd5c: Could not follow disassembly flow into non-existing memory at 4004fd5c (DecompileCallback)  
+WARN  Decompiling 102c4884, pcode error at 4003f722: Could not follow disassembly flow into non-existing memory at 4003f722 (DecompileCallback)  
+WARN  Decompiling 1033d5ca, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 1015fe70, pcode error at 400502aa: Could not follow disassembly flow into non-existing memory at 400502aa (DecompileCallback)  
+WARN  Decompiling 102b60b6, pcode error at 4002f308: Could not follow disassembly flow into non-existing memory at 4002f308 (DecompileCallback)  
+WARN  Decompiling 102630a4, pcode error at 400502aa: Could not follow disassembly flow into non-existing memory at 400502aa (DecompileCallback)  
+WARN  Decompiling 10236a6e, pcode error at 400400ac: Could not follow disassembly flow into non-existing memory at 400400ac (DecompileCallback)  
+WARN  Decompiling 102e0ffa, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1019c4d8, pcode error at 40033370: Could not follow disassembly flow into non-existing memory at 40033370 (DecompileCallback)  
+WARN  Decompiling 102e0b1e, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10222786, pcode error at 4003f958: Could not follow disassembly flow into non-existing memory at 4003f958 (DecompileCallback)  
+WARN  Decompiling 10222786, pcode error at 40040022: Could not follow disassembly flow into non-existing memory at 40040022 (DecompileCallback)  
+WARN  Decompiling 10207dea, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10021bb8, pcode error at 4000965e: Could not follow disassembly flow into non-existing memory at 4000965e (DecompileCallback)  
+WARN  Decompiling 102d4d68, pcode error at 4002f32c: Could not follow disassembly flow into non-existing memory at 4002f32c (DecompileCallback)  
+WARN  Decompiling 102258ba, pcode error at 101e54f6: Unable to resolve constructor at 101e54f6 (DecompileCallback)  
+WARN  Decompiling 102258ba, pcode error at 101e540e: Unable to resolve constructor at 101e540e (DecompileCallback)  
+WARN  Decompiling 100d3d26, pcode error at 40037504: Could not follow disassembly flow into non-existing memory at 40037504 (DecompileCallback)  
+WARN  Decompiling 1015e976, pcode error at 4003d4ec: Could not follow disassembly flow into non-existing memory at 4003d4ec (DecompileCallback)  
+WARN  Decompiling 10169588, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 101cbe0e, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 102e3a68, pcode error at 4003d4ec: Could not follow disassembly flow into non-existing memory at 4003d4ec (DecompileCallback)  
+WARN  Decompiling 102e3a68, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 100d8ba8, pcode error at 40033268: Could not follow disassembly flow into non-existing memory at 40033268 (DecompileCallback)  
+WARN  Decompiling 102ccb96, pcode error at 102ccf08: Unable to resolve constructor at 102ccf08 (DecompileCallback)  
+WARN  Decompiling 11657684, pcode error at 11657694: Unable to resolve constructor at 11657694 (DecompileCallback)  
+WARN  Decompiling 1010efb8, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 10236a98, pcode error at 400400bc: Could not follow disassembly flow into non-existing memory at 400400bc (DecompileCallback)  
+WARN  Decompiling 102e69d0, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1028f26e, pcode error at 4002feea: Could not follow disassembly flow into non-existing memory at 4002feea (DecompileCallback)  
+WARN  Decompiling 1026a096, pcode error at 400502aa: Could not follow disassembly flow into non-existing memory at 400502aa (DecompileCallback)  
+WARN  Decompiling 10156d86, pcode error at 400502aa: Could not follow disassembly flow into non-existing memory at 400502aa (DecompileCallback)  
+WARN  Decompiling 100269ba, pcode error at 4000618c: Could not follow disassembly flow into non-existing memory at 4000618c (DecompileCallback)  
+WARN  Decompiling 10179904, pcode error at 400039b4: Could not follow disassembly flow into non-existing memory at 400039b4 (DecompileCallback)  
+WARN  Decompiling 101caca0, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10199868, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 102346e0, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+INFO  Packed database cache: <work>\tools\tmp\ghidra\packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 10103a5a, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10103d88, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 113f4082, pcode error at 0000002c: Could not follow disassembly flow into non-existing memory at 0000002c (DecompileCallback)  
+WARN  Decompiling 1011c7b8, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1011c8b4, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1011c752, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1013e81e, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10140468, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1002160a, pcode error at 400068a8: Could not follow disassembly flow into non-existing memory at 400068a8 (DecompileCallback)  
+WARN  Decompiling 1012d622, pcode error at 4003d53a: Could not follow disassembly flow into non-existing memory at 4003d53a (DecompileCallback)  
+WARN  Decompiling 100db380, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 100db380, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 1010e114, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 1010e114, pcode error at 40033366: Could not follow disassembly flow into non-existing memory at 40033366 (DecompileCallback)  
+WARN  Decompiling 100db78e, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 100db78e, pcode error at 40033366: Could not follow disassembly flow into non-existing memory at 40033366 (DecompileCallback)  
+WARN  Decompiling 1010e622, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 1010e622, pcode error at 40033366: Could not follow disassembly flow into non-existing memory at 40033366 (DecompileCallback)  
+WARN  Decompiling 1010f30e, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 1010f30e, pcode error at 40033366: Could not follow disassembly flow into non-existing memory at 40033366 (DecompileCallback)  
+WARN  Decompiling 1010f87a, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 1010f87a, pcode error at 40033366: Could not follow disassembly flow into non-existing memory at 40033366 (DecompileCallback)  
+WARN  Decompiling 10137600, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 10137850, pcode error at 4003d578: Could not follow disassembly flow into non-existing memory at 4003d578 (DecompileCallback)  
+WARN  Decompiling 10038758, pcode error at 400400e8: Could not follow disassembly flow into non-existing memory at 400400e8 (DecompileCallback)  
+WARN  Decompiling 10038758, pcode error at 400400e8: Could not follow disassembly flow into non-existing memory at 400400e8 (DecompileCallback)  
+WARN  Decompiling 1011d360, pcode error at 400332b2: Could not follow disassembly flow into non-existing memory at 400332b2 (DecompileCallback)  
+WARN  Decompiling 1011dd3c, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1011db8c, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1011ee0a, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1011dcb6, pcode error at 400332b2: Could not follow disassembly flow into non-existing memory at 400332b2 (DecompileCallback)  
+WARN  Decompiling 1011dcb6, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1017c314, pcode error at 4002ff1e: Could not follow disassembly flow into non-existing memory at 4002ff1e (DecompileCallback)  
+WARN  Decompiling 1003f4e8, pcode error at 4003d41e: Could not follow disassembly flow into non-existing memory at 4003d41e (DecompileCallback)  
+WARN  Decompiling 1003f4e8, pcode error at 4003d41e: Could not follow disassembly flow into non-existing memory at 4003d41e (DecompileCallback)  
+WARN  Decompiling 100d36a8, pcode error at 4003d50c: Could not follow disassembly flow into non-existing memory at 4003d50c (DecompileCallback)  
+WARN  Decompiling 10302f9a, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 101278ec, pcode error at 400403a8: Could not follow disassembly flow into non-existing memory at 400403a8 (DecompileCallback)  
+WARN  Decompiling 102a7c6c, pcode error at 4003d4ec: Could not follow disassembly flow into non-existing memory at 4003d4ec (DecompileCallback)  
+WARN  Decompiling 1010d438, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 100783d4, pcode error at 4003dd66: Could not follow disassembly flow into non-existing memory at 4003dd66 (DecompileCallback)  
+WARN  Decompiling 101436aa, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1014372c, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 1006a016, pcode error at 4003d41e: Could not follow disassembly flow into non-existing memory at 4003d41e (DecompileCallback)  
+WARN  Decompiling 1014219e, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 10142214, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+WARN  Decompiling 102bff36, pcode error at 4003335e: Could not follow disassembly flow into non-existing memory at 4003335e (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer           25.885 secs
+    ARM Symbol                                 0.001 secs
+    ASCII Strings                              2.161 secs
+    Apply Data Archives                        0.908 secs
+    Call-Fixup Installer                       0.871 secs
+    Create Address Tables                      0.604 secs
+    Create Address Tables - One Time           4.617 secs
+    Create Function                            5.550 secs
+    Data Reference                             2.097 secs
+    Decompiler Switch Analysis               153.030 secs
+    Demangler GNU                              0.278 secs
+    Disassemble                               31.510 secs
+    Disassemble Entry Points                   0.002 secs
+    Embedded Media                             0.269 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.121 secs
+    Function Start Pre Search                  0.230 secs
+    Function Start Search                      1.126 secs
+    Function Start Search After Code           2.740 secs
+    Function Start Search After Data           0.250 secs
+    Function Start Search delayed - One Time   0.334 secs
+    Non-Returning Functions - Discovered       2.460 secs
+    Reference                                  5.755 secs
+    Shared Return Calls                        1.656 secs
+    Source Language Support                    0.002 secs
+    Stack                                     28.301 secs
+    Subroutine References                     14.352 secs
+    Subroutine References - One Time           0.006 secs
+-----------------------------------------------------
+     Total Time   285 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///<work>/mods/b1450_112_bin.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt2.java '<work>\mods\v6_handlers.c' '0x1034A2BA' '0x1034AE48' '0x1034A430' '0x1034A4E0' '0x1030E3B4' '0x1030E4DA'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <work>\ghidra_scripts\DecompileAt2.java (HeadlessAnalyzer)  
+WARN  Decompiling 1034a2ba, pcode error at 1034a2be: Unable to resolve constructor at 1034a2be (DecompileCallback)  
+WARN  Decompiling 1034ae48, pcode error at 1034ae54: Unable to resolve constructor at 1034ae54 (DecompileCallback)  
+WARN  Decompiling 1034a430, pcode error at 1034a434: Unable to resolve constructor at 1034a434 (DecompileCallback)  
+WARN  Decompiling 1034a4e0, pcode error at 1034a4e4: Unable to resolve constructor at 1034a4e4 (DecompileCallback)  
+WARN  Decompiling 1030e3b4, pcode error at 1030e3b4: Unable to resolve constructor at 1030e3b4 (DecompileCallback)  
+INFO  DecompileAt2.java> DECOMPILED2 done -> <work>\mods\v6_handlers.c (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///<work>/mods/b1450_112_bin.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///<work>/mods/b1450_112_bin.bin (HeadlessAnalyzer)  
+INFO  /b1450_112_bin.bin: file created (<user>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /b1450_112_bin.bin (V6H:/b1450_112_bin.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

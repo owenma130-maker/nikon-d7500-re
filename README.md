@@ -1,7 +1,12 @@
-﻿# Nikon D7500 (EXPEED 5) — 固件静态分析 + USB/PTP 厂商操作码研究
+# Nikon D7500 (EXPEED 5) — 固件静态分析 + USB/PTP 厂商操作码研究
 
 > 2026-12-17 · 真机只读探测 + Ghidra 静态反编译 · **不写固件、不刷机、不写相机**
 > 全程所有信息来自：官方固件镜像、官方 SDK 文档、公开上游资料、以及只读 PTP 探测。
+>
+> **语言 / Languages**：主文档为中文；完整反汇编过程另有英文版
+> [`docs/10-disassembly-process.en.md`](docs/10-disassembly-process.en.md)，
+> 目录说明中/英：[`decompiled/README.en.md`](decompiled/README.en.md)、
+> [`disassembly/README.en.md`](disassembly/README.en.md)。
 
 ## 一句话结果
 
@@ -95,7 +100,9 @@ Nikon D7500 的 6 个"未知"厂商 PTP 操作码，在拿到官方 SDK 文档�
 | 0x9521 | 1 | 0x1030E387 | 0x1030E4DB | 0x1030E385 |
 
 - `+4 attr` 可观察规律：**1 = 数据阶段由相机发出（data in），0 = 无数据/out**
-- 反编译文件见 `tools/ghidra/`（Cortex/Thumb，`ARM:LE:32:Cortex`）
+- 完整反编译：`decompiled/`（Ghidra 完整 C，6 个 op 的 handler/子函数）
+  + `disassembly/`（radare2 全量 `pdc` 伪 C）——过程见 `docs/10`（中/英）
+  （Cortex/Thumb，`ARM:LE:32:Cortex`）
 
 ### 0x9520 / 0x9521 的形态
 
@@ -121,6 +128,12 @@ docs/06-methodology.md          工具链、Ghidra、ptpy、盲扫与吞吐
 docs/07-open-questions.md       未解问题（0x9521、"服务"）
 docs/08-timeline.md             时间线
 docs/09-official-sdk.md         官方 SDK 获取与发现（不复制原文）
+docs/10-disassembly-process.zh.md  完整反汇编过程（中文）
+docs/10-disassembly-process.en.md  完整反汇编过程（English）
+decompiled/                     Ghidra 完整反编译 C（README 有中/英）+ 逐文件要点
+disassembly/                    radare2 全量 pdc 输出（pdc_all/tail/top300）+ pdc 脚本
+  ghidra_logs/                  Ghidra batch 日志（本地路径已清洗）
+  README.zh.md / README.en.md   目录说明（中/英）
 notes/                          原始工作笔记（中文，最详细）
   PTP_VENDOR_SAFETY.md          §1–37 全过程证据与结论
   PTP_RUNTIME.md                真机探测记录
@@ -132,7 +145,7 @@ data/
   ptp_scan_log/                  大范围扫描日志
   scan_overnight/                0x9521 整夜盲扫 log/state
 tools/                           PTP 探测脚本、盲扫脚本、Ghidra 脚本
-tools/ghidra/                    DecompileAt2.java + 6 个 handler 反编译输出
+tools/ghidra/                    DecompileAt2.java（Ghidra 反编译脚本）
 ```
 
 ## 复现要点
