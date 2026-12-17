@@ -180,8 +180,13 @@ tools/ghidra/                    DecompileAt2.java（Ghidra 反编译脚本）
 
 ## 资料与致谢
 
-- libgphoto2 2.5.34 (`ptp.h`) — 15 个 opcode 中 10 个的公开名称
+**完整致谢名单见 [CREDITS.md](CREDITS.md)**（含 JKWTCN、noahengelking、iampaulc 以及更早的
+固件工具链作者 LuoStickmin、WonderLantern、new-Beginner 等）。要点：
+
 - [JKWTCN/z72-qemu](https://github.com/JKWTCN/z72-qemu) — Z7 II 的 PTP 研究（0x9520/0x9521 语义）
+- [noahengelking/nikon-d7500-firmware-notes](https://github.com/noahengelking/nikon-d7500-firmware-notes) — D7500 容器/CRC 独立复核
+- [iampaulc/nikon-d7500-firmware-tools](https://github.com/iampaulc/nikon-d7500-firmware-tools) — D7500 b1450 的 Ghidra 反编译
+- libgphoto2 2.5.34 (`ptp.h`) — 15 个 opcode 中 10 个的公开名称
 - Nikon D7500 Command SDK / MAID3 Type0021 文档（经官方申请流程下载，仅引用结论）
 - Nikon 官方固件 1.12（Hash 与官网一致）
 

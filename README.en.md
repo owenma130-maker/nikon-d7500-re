@@ -173,8 +173,13 @@ tools/                          PTP probe scripts, blind scanner, Ghidra script
 
 ## References & credits
 
-- libgphoto2 2.5.34 (`ptp.h`) — public names for 10 of the 15 vendor opcodes
+**Full credit list: [CREDITS.md](CREDITS.md)** (JKWTCN, noahengelking, iampaulc, plus earlier
+firmware-tooling authors LuoStickmin, WonderLantern, new-Beginner, …). Highlights:
+
 - [JKWTCN/z72-qemu](https://github.com/JKWTCN/z72-qemu) — Z7 II PTP research (0x9520/0x9521 semantics)
+- [noahengelking/nikon-d7500-firmware-notes](https://github.com/noahengelking/nikon-d7500-firmware-notes) — independent D7500 container/CRC verification
+- [iampaulc/nikon-d7500-firmware-tools](https://github.com/iampaulc/nikon-d7500-firmware-tools) — D7500 b1450 Ghidra decompilation
+- libgphoto2 2.5.34 (`ptp.h`) — public names for 10 of the 15 vendor opcodes
 - Nikon D7500 Command SDK / MAID3 Type0021 docs (downloaded via official application; conclusions only)
 - Nikon official firmware 1.12 (hash matches the official download)
 
