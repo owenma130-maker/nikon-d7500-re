@@ -1,0 +1,3329 @@
+19:23:26 START op=0x9521 params=0,p start=0x10001 end=0xFFFFFFFF
+19:23:26 connected/session open at 0x10001
+19:23:31 progress x=0x11389 total=5000 rate=1054/s elapsed=0.1min ETA=1131.37h
+19:23:36 progress x=0x12711 total=10000 rate=1024/s elapsed=0.2min ETA=1165.38h
+19:23:41 progress x=0x13A99 total=15000 rate=1019/s elapsed=0.2min ETA=1170.85h
+19:23:46 progress x=0x14E21 total=20000 rate=1014/s elapsed=0.3min ETA=1176.93h
+19:23:51 progress x=0x161A9 total=25000 rate=1013/s elapsed=0.4min ETA=1178.18h
+19:23:55 progress x=0x17531 total=30000 rate=1017/s elapsed=0.5min ETA=1172.77h
+19:24:01 progress x=0x188B9 total=35000 rate=992/s elapsed=0.6min ETA=1202.62h
+19:24:07 progress x=0x19C41 total=40000 rate=983/s elapsed=0.7min ETA=1214.06h
+19:24:12 progress x=0x1AFC9 total=45000 rate=979/s elapsed=0.8min ETA=1218.47h
+19:24:17 progress x=0x1C351 total=50000 rate=980/s elapsed=0.9min ETA=1217.26h
+19:24:22 progress x=0x1D6D9 total=55000 rate=982/s elapsed=0.9min ETA=1215.44h
+19:24:27 progress x=0x1EA61 total=60000 rate=985/s elapsed=1.0min ETA=1210.77h
+19:24:32 progress x=0x1FDE9 total=65000 rate=990/s elapsed=1.1min ETA=1205.48h
+19:24:36 progress x=0x21171 total=70000 rate=991/s elapsed=1.2min ETA=1204.04h
+19:24:42 progress x=0x224F9 total=75000 rate=990/s elapsed=1.3min ETA=1205.42h
+19:24:47 progress x=0x23881 total=80000 rate=985/s elapsed=1.4min ETA=1210.96h
+19:24:52 progress x=0x24C09 total=85000 rate=982/s elapsed=1.4min ETA=1214.69h
+19:24:57 progress x=0x25F91 total=90000 rate=982/s elapsed=1.5min ETA=1214.91h
+19:25:03 progress x=0x27319 total=95000 rate=981/s elapsed=1.6min ETA=1216.01h
+19:25:08 progress x=0x286A1 total=100000 rate=980/s elapsed=1.7min ETA=1217.18h
+19:25:13 progress x=0x29A29 total=105000 rate=980/s elapsed=1.8min ETA=1217.88h
+19:25:18 progress x=0x2ADB1 total=110000 rate=979/s elapsed=1.9min ETA=1218.47h
+19:25:23 progress x=0x2C139 total=115000 rate=979/s elapsed=2.0min ETA=1219.03h
+19:25:29 progress x=0x2D4C1 total=120000 rate=978/s elapsed=2.0min ETA=1219.88h
+19:25:34 progress x=0x2E849 total=125000 rate=978/s elapsed=2.1min ETA=1220.41h
+19:25:39 progress x=0x2FBD1 total=130000 rate=977/s elapsed=2.2min ETA=1220.61h
+19:25:44 progress x=0x30F59 total=135000 rate=977/s elapsed=2.3min ETA=1221.09h
+19:25:49 progress x=0x322E1 total=140000 rate=977/s elapsed=2.4min ETA=1221.53h
+19:25:55 progress x=0x33669 total=145000 rate=975/s elapsed=2.5min ETA=1223.40h
+19:26:00 progress x=0x349F1 total=150000 rate=975/s elapsed=2.6min ETA=1223.40h
+19:26:05 progress x=0x35D79 total=155000 rate=974/s elapsed=2.7min ETA=1224.92h
+19:26:11 progress x=0x37101 total=160000 rate=972/s elapsed=2.7min ETA=1227.88h
+19:26:16 progress x=0x38489 total=165000 rate=971/s elapsed=2.8min ETA=1228.11h
+19:26:21 progress x=0x39811 total=170000 rate=970/s elapsed=2.9min ETA=1230.16h
+19:26:27 progress x=0x3AB99 total=175000 rate=965/s elapsed=3.0min ETA=1235.89h
+19:26:33 progress x=0x3BF21 total=180000 rate=960/s elapsed=3.1min ETA=1242.67h
+19:26:40 progress x=0x3D2A9 total=185000 rate=954/s elapsed=3.2min ETA=1249.97h
+19:26:46 progress x=0x3E631 total=190000 rate=951/s elapsed=3.3min ETA=1254.08h
+19:26:51 progress x=0x3F9B9 total=195000 rate=948/s elapsed=3.4min ETA=1257.92h
+19:26:57 progress x=0x40D41 total=200000 rate=946/s elapsed=3.5min ETA=1260.94h
+19:27:03 progress x=0x420C9 total=205000 rate=946/s elapsed=3.6min ETA=1260.97h
+19:27:08 progress x=0x43451 total=210000 rate=946/s elapsed=3.7min ETA=1261.12h
+19:27:13 progress x=0x447D9 total=215000 rate=945/s elapsed=3.8min ETA=1262.57h
+19:27:19 progress x=0x45B61 total=220000 rate=944/s elapsed=3.9min ETA=1263.18h
+19:27:25 progress x=0x46EE9 total=225000 rate=942/s elapsed=4.0min ETA=1266.74h
+19:27:30 progress x=0x48271 total=230000 rate=941/s elapsed=4.1min ETA=1267.32h
+19:27:36 progress x=0x495F9 total=235000 rate=940/s elapsed=4.2min ETA=1269.31h
+19:27:42 progress x=0x4A981 total=240000 rate=938/s elapsed=4.3min ETA=1271.97h
+19:27:48 progress x=0x4BD09 total=245000 rate=936/s elapsed=4.4min ETA=1274.43h
+19:27:54 progress x=0x4D091 total=250000 rate=933/s elapsed=4.5min ETA=1278.68h
+19:28:00 progress x=0x4E419 total=255000 rate=931/s elapsed=4.6min ETA=1282.03h
+19:28:06 progress x=0x4F7A1 total=260000 rate=928/s elapsed=4.7min ETA=1285.96h
+19:28:13 progress x=0x50B29 total=265000 rate=923/s elapsed=4.8min ETA=1292.57h
+19:28:18 progress x=0x51EB1 total=270000 rate=923/s elapsed=4.9min ETA=1292.17h
+19:28:23 progress x=0x53239 total=275000 rate=924/s elapsed=5.0min ETA=1291.23h
+19:28:29 progress x=0x545C1 total=280000 rate=925/s elapsed=5.0min ETA=1289.58h
+19:28:34 progress x=0x55949 total=285000 rate=926/s elapsed=5.1min ETA=1288.57h
+19:28:39 progress x=0x56CD1 total=290000 rate=926/s elapsed=5.2min ETA=1288.36h
+19:28:45 progress x=0x58059 total=295000 rate=925/s elapsed=5.3min ETA=1289.14h
+19:28:51 progress x=0x593E1 total=300000 rate=924/s elapsed=5.4min ETA=1291.52h
+19:28:57 progress x=0x5A769 total=305000 rate=922/s elapsed=5.5min ETA=1294.45h
+19:29:03 progress x=0x5BAF1 total=310000 rate=920/s elapsed=5.6min ETA=1297.09h
+19:29:11 progress x=0x5CE79 total=315000 rate=913/s elapsed=5.7min ETA=1306.27h
+19:29:19 progress x=0x5E201 total=320000 rate=907/s elapsed=5.9min ETA=1315.03h
+19:29:25 progress x=0x5F589 total=325000 rate=905/s elapsed=6.0min ETA=1317.95h
+19:29:31 progress x=0x60911 total=330000 rate=903/s elapsed=6.1min ETA=1320.61h
+19:29:40 progress x=0x61C99 total=335000 rate=896/s elapsed=6.2min ETA=1330.98h
+19:29:48 progress x=0x63021 total=340000 rate=890/s elapsed=6.4min ETA=1340.24h
+19:29:55 progress x=0x643A9 total=345000 rate=886/s elapsed=6.5min ETA=1346.06h
+19:30:02 progress x=0x65731 total=350000 rate=883/s elapsed=6.6min ETA=1351.65h
+19:30:08 progress x=0x66AB9 total=355000 rate=882/s elapsed=6.7min ETA=1352.30h
+19:30:14 progress x=0x67E41 total=360000 rate=882/s elapsed=6.8min ETA=1351.86h
+19:30:20 progress x=0x691C9 total=365000 rate=882/s elapsed=6.9min ETA=1352.19h
+19:30:25 progress x=0x6A551 total=370000 rate=883/s elapsed=7.0min ETA=1351.07h
+19:30:30 progress x=0x6B8D9 total=375000 rate=883/s elapsed=7.1min ETA=1350.42h
+19:30:37 progress x=0x6CC61 total=380000 rate=881/s elapsed=7.2min ETA=1354.49h
+19:30:45 progress x=0x6DFE9 total=385000 rate=876/s elapsed=7.3min ETA=1361.49h
+19:30:55 progress x=0x6F371 total=390000 rate=868/s elapsed=7.5min ETA=1374.69h
+19:31:05 progress x=0x706F9 total=395000 rate=861/s elapsed=7.6min ETA=1385.80h
+19:31:12 progress x=0x71A81 total=400000 rate=857/s elapsed=7.8min ETA=1391.40h
+19:31:19 progress x=0x72E09 total=405000 rate=856/s elapsed=7.9min ETA=1392.98h
+19:31:24 progress x=0x74191 total=410000 rate=857/s elapsed=8.0min ETA=1392.18h
+19:31:30 progress x=0x75519 total=415000 rate=858/s elapsed=8.1min ETA=1391.12h
+19:31:35 progress x=0x768A1 total=420000 rate=858/s elapsed=8.2min ETA=1389.97h
+19:31:41 progress x=0x77C29 total=425000 rate=858/s elapsed=8.3min ETA=1389.65h
+19:31:46 progress x=0x78FB1 total=430000 rate=859/s elapsed=8.3min ETA=1388.64h
+19:31:52 progress x=0x7A339 total=435000 rate=859/s elapsed=8.4min ETA=1388.13h
+19:31:58 progress x=0x7B6C1 total=440000 rate=860/s elapsed=8.5min ETA=1387.52h
+19:32:04 progress x=0x7CA49 total=445000 rate=860/s elapsed=8.6min ETA=1387.88h
+19:32:10 progress x=0x7DDD1 total=450000 rate=859/s elapsed=8.7min ETA=1388.78h
+19:32:15 progress x=0x7F159 total=455000 rate=859/s elapsed=8.8min ETA=1387.93h
+19:32:21 progress x=0x804E1 total=460000 rate=859/s elapsed=8.9min ETA=1388.35h
+19:32:27 progress x=0x81869 total=465000 rate=859/s elapsed=9.0min ETA=1388.79h
+19:32:33 progress x=0x82BF1 total=470000 rate=859/s elapsed=9.1min ETA=1388.64h
+19:32:38 progress x=0x83F79 total=475000 rate=860/s elapsed=9.2min ETA=1387.36h
+19:32:43 progress x=0x85301 total=480000 rate=861/s elapsed=9.3min ETA=1385.55h
+19:32:48 progress x=0x86689 total=485000 rate=862/s elapsed=9.4min ETA=1383.71h
+19:32:53 progress x=0x87A11 total=490000 rate=863/s elapsed=9.5min ETA=1381.81h
+19:32:59 progress x=0x88D99 total=495000 rate=863/s elapsed=9.6min ETA=1382.37h
+19:33:06 progress x=0x8A121 total=500000 rate=862/s elapsed=9.7min ETA=1384.27h
+19:33:13 progress x=0x8B4A9 total=505000 rate=860/s elapsed=9.8min ETA=1387.00h
+19:33:18 progress x=0x8C831 total=510000 rate=861/s elapsed=9.9min ETA=1386.22h
+19:33:23 progress x=0x8DBB9 total=515000 rate=862/s elapsed=10.0min ETA=1384.23h
+19:33:29 progress x=0x8EF41 total=520000 rate=863/s elapsed=10.0min ETA=1382.64h
+19:33:34 progress x=0x902C9 total=525000 rate=864/s elapsed=10.1min ETA=1380.73h
+19:33:38 progress x=0x91651 total=530000 rate=865/s elapsed=10.2min ETA=1378.85h
+19:33:44 progress x=0x929D9 total=535000 rate=866/s elapsed=10.3min ETA=1377.68h
+19:33:49 progress x=0x93D61 total=540000 rate=867/s elapsed=10.4min ETA=1376.52h
+19:33:54 progress x=0x950E9 total=545000 rate=867/s elapsed=10.5min ETA=1375.15h
+19:34:00 progress x=0x96471 total=550000 rate=868/s elapsed=10.6min ETA=1374.58h
+19:34:05 progress x=0x977F9 total=555000 rate=869/s elapsed=10.6min ETA=1373.04h
+19:34:10 progress x=0x98B81 total=560000 rate=869/s elapsed=10.7min ETA=1372.77h
+19:34:16 progress x=0x99F09 total=565000 rate=869/s elapsed=10.8min ETA=1373.39h
+19:34:22 progress x=0x9B291 total=570000 rate=868/s elapsed=10.9min ETA=1374.05h
+19:34:28 progress x=0x9C619 total=575000 rate=869/s elapsed=11.0min ETA=1373.17h
+19:34:33 progress x=0x9D9A1 total=580000 rate=869/s elapsed=11.1min ETA=1371.93h
+19:34:39 progress x=0x9ED29 total=585000 rate=870/s elapsed=11.2min ETA=1371.75h
+19:34:45 progress x=0xA00B1 total=590000 rate=868/s elapsed=11.3min ETA=1373.49h
+19:34:51 progress x=0xA1439 total=595000 rate=869/s elapsed=11.4min ETA=1373.38h
+19:34:58 progress x=0xA27C1 total=600000 rate=867/s elapsed=11.5min ETA=1375.28h
+19:35:05 progress x=0xA3B49 total=605000 rate=866/s elapsed=11.6min ETA=1377.70h
+19:35:10 progress x=0xA4ED1 total=610000 rate=866/s elapsed=11.7min ETA=1377.88h
+19:35:16 progress x=0xA6259 total=615000 rate=866/s elapsed=11.8min ETA=1376.73h
+19:35:21 progress x=0xA75E1 total=620000 rate=867/s elapsed=11.9min ETA=1375.09h
+19:35:26 progress x=0xA8969 total=625000 rate=868/s elapsed=12.0min ETA=1374.58h
+19:35:32 progress x=0xA9CF1 total=630000 rate=867/s elapsed=12.1min ETA=1375.39h
+19:35:37 progress x=0xAB079 total=635000 rate=868/s elapsed=12.2min ETA=1374.13h
+19:35:43 progress x=0xAC401 total=640000 rate=868/s elapsed=12.3min ETA=1374.16h
+19:35:49 progress x=0xAD789 total=645000 rate=868/s elapsed=12.4min ETA=1374.13h
+19:35:56 progress x=0xAEB11 total=650000 rate=867/s elapsed=12.5min ETA=1376.08h
+19:36:03 progress x=0xAFE99 total=655000 rate=865/s elapsed=12.6min ETA=1378.22h
+19:36:09 progress x=0xB1221 total=660000 rate=865/s elapsed=12.7min ETA=1378.42h
+19:36:16 progress x=0xB25A9 total=665000 rate=863/s elapsed=12.8min ETA=1381.63h
+19:36:22 progress x=0xB3931 total=670000 rate=863/s elapsed=12.9min ETA=1381.98h
+19:36:28 progress x=0xB4CB9 total=675000 rate=863/s elapsed=13.0min ETA=1382.15h
+19:36:33 progress x=0xB6041 total=680000 rate=864/s elapsed=13.1min ETA=1380.39h
+19:36:38 progress x=0xB73C9 total=685000 rate=865/s elapsed=13.2min ETA=1378.64h
+19:36:43 progress x=0xB8751 total=690000 rate=866/s elapsed=13.3min ETA=1377.25h
+19:36:47 progress x=0xB9AD9 total=695000 rate=867/s elapsed=13.4min ETA=1375.53h
+19:36:53 progress x=0xBAE61 total=700000 rate=867/s elapsed=13.5min ETA=1375.44h
+19:36:58 progress x=0xBC1E9 total=705000 rate=868/s elapsed=13.5min ETA=1373.84h
+19:37:03 progress x=0xBD571 total=710000 rate=868/s elapsed=13.6min ETA=1373.63h
+19:37:09 progress x=0xBE8F9 total=715000 rate=868/s elapsed=13.7min ETA=1373.73h
+19:37:16 progress x=0xBFC81 total=720000 rate=867/s elapsed=13.8min ETA=1375.68h
+19:37:22 progress x=0xC1009 total=725000 rate=867/s elapsed=13.9min ETA=1375.17h
+19:37:27 progress x=0xC2391 total=730000 rate=867/s elapsed=14.0min ETA=1375.10h
+19:37:34 progress x=0xC3719 total=735000 rate=867/s elapsed=14.1min ETA=1376.24h
+19:37:40 progress x=0xC4AA1 total=740000 rate=867/s elapsed=14.2min ETA=1376.48h
+19:37:46 progress x=0xC5E29 total=745000 rate=866/s elapsed=14.3min ETA=1376.91h
+19:37:51 progress x=0xC71B1 total=750000 rate=867/s elapsed=14.4min ETA=1376.55h
+19:37:58 progress x=0xC8539 total=755000 rate=865/s elapsed=14.5min ETA=1378.41h
+19:38:04 progress x=0xC98C1 total=760000 rate=865/s elapsed=14.6min ETA=1378.31h
+19:38:09 progress x=0xCAC49 total=765000 rate=866/s elapsed=14.7min ETA=1377.40h
+19:38:14 progress x=0xCBFD1 total=770000 rate=867/s elapsed=14.8min ETA=1376.21h
+19:38:20 progress x=0xCD359 total=775000 rate=867/s elapsed=14.9min ETA=1375.54h
+19:38:26 progress x=0xCE6E1 total=780000 rate=867/s elapsed=15.0min ETA=1376.28h
+19:38:31 progress x=0xCFA69 total=785000 rate=867/s elapsed=15.1min ETA=1375.74h
+19:38:36 progress x=0xD0DF1 total=790000 rate=868/s elapsed=15.2min ETA=1374.81h
+19:38:42 progress x=0xD2179 total=795000 rate=868/s elapsed=15.3min ETA=1374.94h
+19:38:48 progress x=0xD3501 total=800000 rate=867/s elapsed=15.4min ETA=1375.24h
+19:38:55 progress x=0xD4889 total=805000 rate=866/s elapsed=15.5min ETA=1376.97h
+19:39:01 progress x=0xD5C11 total=810000 rate=866/s elapsed=15.6min ETA=1377.69h
+19:39:07 progress x=0xD6F99 total=815000 rate=866/s elapsed=15.7min ETA=1377.57h
+19:39:14 progress x=0xD8321 total=820000 rate=865/s elapsed=15.8min ETA=1378.86h
+19:39:19 progress x=0xD96A9 total=825000 rate=865/s elapsed=15.9min ETA=1378.28h
+19:39:24 progress x=0xDAA31 total=830000 rate=866/s elapsed=16.0min ETA=1377.50h
+19:39:30 progress x=0xDBDB9 total=835000 rate=866/s elapsed=16.1min ETA=1376.63h
+19:39:35 progress x=0xDD141 total=840000 rate=866/s elapsed=16.2min ETA=1376.67h
+19:39:41 progress x=0xDE4C9 total=845000 rate=866/s elapsed=16.3min ETA=1376.59h
+19:39:47 progress x=0xDF851 total=850000 rate=866/s elapsed=16.3min ETA=1376.59h
+19:39:53 progress x=0xE0BD9 total=855000 rate=866/s elapsed=16.5min ETA=1377.04h
+19:39:58 progress x=0xE1F61 total=860000 rate=866/s elapsed=16.5min ETA=1376.71h
+19:40:05 progress x=0xE32E9 total=865000 rate=866/s elapsed=16.7min ETA=1377.59h
+19:40:12 progress x=0xE4671 total=870000 rate=864/s elapsed=16.8min ETA=1379.83h
+19:40:19 progress x=0xE59F9 total=875000 rate=864/s elapsed=16.9min ETA=1381.05h
+19:40:25 progress x=0xE6D81 total=880000 rate=864/s elapsed=17.0min ETA=1381.33h
+19:40:31 progress x=0xE8109 total=885000 rate=864/s elapsed=17.1min ETA=1381.33h
+19:40:36 progress x=0xE9491 total=890000 rate=864/s elapsed=17.2min ETA=1381.13h
+19:40:41 progress x=0xEA819 total=895000 rate=865/s elapsed=17.3min ETA=1379.67h
+19:40:46 progress x=0xEBBA1 total=900000 rate=865/s elapsed=17.3min ETA=1378.65h
+19:40:51 progress x=0xECF29 total=905000 rate=866/s elapsed=17.4min ETA=1377.50h
+19:40:56 progress x=0xEE2B1 total=910000 rate=867/s elapsed=17.5min ETA=1376.51h
+19:41:01 progress x=0xEF639 total=915000 rate=867/s elapsed=17.6min ETA=1375.49h
+19:41:06 progress x=0xF09C1 total=920000 rate=868/s elapsed=17.7min ETA=1374.43h
+19:41:11 progress x=0xF1D49 total=925000 rate=868/s elapsed=17.8min ETA=1373.98h
+19:41:16 progress x=0xF30D1 total=930000 rate=869/s elapsed=17.8min ETA=1372.90h
+19:41:21 progress x=0xF4459 total=935000 rate=869/s elapsed=17.9min ETA=1372.10h
+19:41:27 progress x=0xF57E1 total=940000 rate=870/s elapsed=18.0min ETA=1371.42h
+19:41:33 progress x=0xF6B69 total=945000 rate=870/s elapsed=18.1min ETA=1371.78h
+19:41:38 progress x=0xF7EF1 total=950000 rate=870/s elapsed=18.2min ETA=1370.68h
+19:41:42 progress x=0xF9279 total=955000 rate=871/s elapsed=18.3min ETA=1369.48h
+19:41:48 progress x=0xFA601 total=960000 rate=871/s elapsed=18.4min ETA=1369.37h
+19:41:53 progress x=0xFB989 total=965000 rate=872/s elapsed=18.5min ETA=1368.32h
+19:41:58 progress x=0xFCD11 total=970000 rate=872/s elapsed=18.5min ETA=1367.07h
+19:42:02 progress x=0xFE099 total=975000 rate=873/s elapsed=18.6min ETA=1366.04h
+19:42:10 progress x=0xFF421 total=980000 rate=872/s elapsed=18.7min ETA=1367.95h
+19:42:15 progress x=0x1007A9 total=985000 rate=872/s elapsed=18.8min ETA=1367.77h
+19:42:21 progress x=0x101B31 total=990000 rate=872/s elapsed=18.9min ETA=1368.22h
+19:42:26 progress x=0x102EB9 total=995000 rate=873/s elapsed=19.0min ETA=1367.03h
+19:42:31 progress x=0x104241 total=1000000 rate=873/s elapsed=19.1min ETA=1366.19h
+19:42:36 progress x=0x1055C9 total=1005000 rate=874/s elapsed=19.2min ETA=1365.30h
+19:42:41 progress x=0x106951 total=1010000 rate=874/s elapsed=19.3min ETA=1364.41h
+19:42:46 progress x=0x107CD9 total=1015000 rate=875/s elapsed=19.3min ETA=1363.53h
+19:42:51 progress x=0x109061 total=1020000 rate=875/s elapsed=19.4min ETA=1362.65h
+19:42:57 progress x=0x10A3E9 total=1025000 rate=875/s elapsed=19.5min ETA=1363.17h
+19:43:04 progress x=0x10B771 total=1030000 rate=875/s elapsed=19.6min ETA=1363.81h
+19:43:10 progress x=0x10CAF9 total=1035000 rate=874/s elapsed=19.7min ETA=1364.18h
+19:43:16 progress x=0x10DE81 total=1040000 rate=874/s elapsed=19.8min ETA=1365.21h
+19:43:22 progress x=0x10F209 total=1045000 rate=874/s elapsed=19.9min ETA=1365.26h
+19:43:28 progress x=0x110591 total=1050000 rate=873/s elapsed=20.0min ETA=1365.50h
+19:43:34 progress x=0x111919 total=1055000 rate=873/s elapsed=20.1min ETA=1365.66h
+19:43:42 progress x=0x112CA1 total=1060000 rate=872/s elapsed=20.3min ETA=1368.29h
+19:43:48 progress x=0x114029 total=1065000 rate=871/s elapsed=20.4min ETA=1368.73h
+19:43:54 progress x=0x1153B1 total=1070000 rate=871/s elapsed=20.5min ETA=1369.32h
+19:44:00 progress x=0x116739 total=1075000 rate=871/s elapsed=20.6min ETA=1369.37h
+19:44:06 progress x=0x117AC1 total=1080000 rate=871/s elapsed=20.7min ETA=1369.34h
+19:44:11 progress x=0x118E49 total=1085000 rate=871/s elapsed=20.8min ETA=1368.96h
+19:44:18 progress x=0x11A1D1 total=1090000 rate=871/s elapsed=20.9min ETA=1370.11h
+19:44:24 progress x=0x11B559 total=1095000 rate=870/s elapsed=21.0min ETA=1370.27h
+19:44:30 progress x=0x11C8E1 total=1100000 rate=870/s elapsed=21.1min ETA=1370.46h
+19:44:36 progress x=0x11DC69 total=1105000 rate=870/s elapsed=21.2min ETA=1370.94h
+19:44:42 progress x=0x11EFF1 total=1110000 rate=870/s elapsed=21.3min ETA=1371.00h
+19:44:48 progress x=0x120379 total=1115000 rate=870/s elapsed=21.4min ETA=1371.27h
+19:44:55 progress x=0x121701 total=1120000 rate=869/s elapsed=21.5min ETA=1372.56h
+19:45:01 progress x=0x122A89 total=1125000 rate=869/s elapsed=21.6min ETA=1372.88h
+19:45:07 progress x=0x123E11 total=1130000 rate=869/s elapsed=21.7min ETA=1372.98h
+19:45:13 progress x=0x125199 total=1135000 rate=868/s elapsed=21.8min ETA=1373.61h
+19:45:19 progress x=0x126521 total=1140000 rate=868/s elapsed=21.9min ETA=1374.12h
+19:45:26 progress x=0x1278A9 total=1145000 rate=868/s elapsed=22.0min ETA=1374.70h
+19:45:31 progress x=0x128C31 total=1150000 rate=868/s elapsed=22.1min ETA=1374.07h
+19:45:36 progress x=0x129FB9 total=1155000 rate=868/s elapsed=22.2min ETA=1373.94h
+19:45:42 progress x=0x12B341 total=1160000 rate=868/s elapsed=22.3min ETA=1373.69h
+19:45:48 progress x=0x12C6C9 total=1165000 rate=868/s elapsed=22.4min ETA=1373.81h
+19:45:53 progress x=0x12DA51 total=1170000 rate=868/s elapsed=22.5min ETA=1373.68h
+19:46:00 progress x=0x12EDD9 total=1175000 rate=868/s elapsed=22.6min ETA=1374.06h
+19:46:05 progress x=0x130161 total=1180000 rate=868/s elapsed=22.7min ETA=1373.97h
+19:46:11 progress x=0x1314E9 total=1185000 rate=868/s elapsed=22.7min ETA=1373.85h
+19:46:18 progress x=0x132871 total=1190000 rate=867/s elapsed=22.9min ETA=1374.97h
+19:46:24 progress x=0x133BF9 total=1195000 rate=867/s elapsed=23.0min ETA=1375.63h
+19:46:30 progress x=0x134F81 total=1200000 rate=867/s elapsed=23.1min ETA=1375.54h
+19:46:36 progress x=0x136309 total=1205000 rate=867/s elapsed=23.2min ETA=1375.93h
+19:46:41 progress x=0x137691 total=1210000 rate=867/s elapsed=23.3min ETA=1375.69h
+19:46:48 progress x=0x138A19 total=1215000 rate=867/s elapsed=23.4min ETA=1376.17h
+19:46:53 progress x=0x139DA1 total=1220000 rate=867/s elapsed=23.5min ETA=1375.88h
+19:46:59 progress x=0x13B129 total=1225000 rate=867/s elapsed=23.6min ETA=1375.92h
+19:47:05 progress x=0x13C4B1 total=1230000 rate=867/s elapsed=23.6min ETA=1375.64h
+19:47:10 progress x=0x13D839 total=1235000 rate=867/s elapsed=23.7min ETA=1375.49h
+19:47:16 progress x=0x13EBC1 total=1240000 rate=867/s elapsed=23.8min ETA=1375.29h
+19:47:21 progress x=0x13FF49 total=1245000 rate=867/s elapsed=23.9min ETA=1374.87h
+19:47:27 progress x=0x1412D1 total=1250000 rate=868/s elapsed=24.0min ETA=1374.73h
+19:47:32 progress x=0x142659 total=1255000 rate=868/s elapsed=24.1min ETA=1374.19h
+19:47:37 progress x=0x1439E1 total=1260000 rate=868/s elapsed=24.2min ETA=1373.41h
+19:47:42 progress x=0x144D69 total=1265000 rate=869/s elapsed=24.3min ETA=1372.79h
+19:47:47 progress x=0x1460F1 total=1270000 rate=869/s elapsed=24.4min ETA=1372.10h
+19:47:52 progress x=0x147479 total=1275000 rate=870/s elapsed=24.4min ETA=1371.51h
+19:47:57 progress x=0x148801 total=1280000 rate=870/s elapsed=24.5min ETA=1370.88h
+19:48:02 progress x=0x149B89 total=1285000 rate=870/s elapsed=24.6min ETA=1370.27h
+19:48:07 progress x=0x14AF11 total=1290000 rate=871/s elapsed=24.7min ETA=1369.79h
+19:48:13 progress x=0x14C299 total=1295000 rate=871/s elapsed=24.8min ETA=1369.56h
+19:48:18 progress x=0x14D621 total=1300000 rate=871/s elapsed=24.9min ETA=1369.21h
+19:48:24 progress x=0x14E9A9 total=1305000 rate=871/s elapsed=25.0min ETA=1369.33h
+19:48:30 progress x=0x14FD31 total=1310000 rate=871/s elapsed=25.1min ETA=1369.18h
+19:48:35 progress x=0x1510B9 total=1315000 rate=871/s elapsed=25.2min ETA=1369.12h
+19:48:41 progress x=0x152441 total=1320000 rate=871/s elapsed=25.3min ETA=1368.89h
+19:48:47 progress x=0x1537C9 total=1325000 rate=871/s elapsed=25.4min ETA=1369.30h
+19:48:53 progress x=0x154B51 total=1330000 rate=871/s elapsed=25.5min ETA=1369.81h
+19:48:59 progress x=0x155ED9 total=1335000 rate=871/s elapsed=25.6min ETA=1369.75h
+19:49:05 progress x=0x157261 total=1340000 rate=871/s elapsed=25.6min ETA=1369.53h
+19:49:10 progress x=0x1585E9 total=1345000 rate=871/s elapsed=25.7min ETA=1369.47h
+19:49:16 progress x=0x159971 total=1350000 rate=871/s elapsed=25.8min ETA=1369.62h
+19:49:22 progress x=0x15ACF9 total=1355000 rate=871/s elapsed=25.9min ETA=1369.77h
+19:49:28 progress x=0x15C081 total=1360000 rate=871/s elapsed=26.0min ETA=1369.75h
+19:49:33 progress x=0x15D409 total=1365000 rate=871/s elapsed=26.1min ETA=1369.57h
+19:49:39 progress x=0x15E791 total=1370000 rate=871/s elapsed=26.2min ETA=1369.28h
+19:49:44 progress x=0x15FB19 total=1375000 rate=871/s elapsed=26.3min ETA=1369.14h
+19:49:50 progress x=0x160EA1 total=1380000 rate=871/s elapsed=26.4min ETA=1368.90h
+19:49:55 progress x=0x162229 total=1385000 rate=871/s elapsed=26.5min ETA=1368.61h
+19:50:01 progress x=0x1635B1 total=1390000 rate=871/s elapsed=26.6min ETA=1368.59h
+19:50:06 progress x=0x164939 total=1395000 rate=872/s elapsed=26.7min ETA=1368.41h
+19:50:12 progress x=0x165CC1 total=1400000 rate=872/s elapsed=26.8min ETA=1368.43h
+19:50:18 progress x=0x167049 total=1405000 rate=872/s elapsed=26.9min ETA=1368.18h
+19:50:24 progress x=0x1683D1 total=1410000 rate=871/s elapsed=27.0min ETA=1368.50h
+19:50:30 progress x=0x169759 total=1415000 rate=871/s elapsed=27.1min ETA=1368.94h
+19:50:36 progress x=0x16AAE1 total=1420000 rate=871/s elapsed=27.2min ETA=1369.27h
+19:50:42 progress x=0x16BE69 total=1425000 rate=871/s elapsed=27.3min ETA=1369.56h
+19:50:48 progress x=0x16D1F1 total=1430000 rate=871/s elapsed=27.4min ETA=1369.73h
+19:50:54 progress x=0x16E579 total=1435000 rate=871/s elapsed=27.5min ETA=1369.79h
+19:51:00 progress x=0x16F901 total=1440000 rate=871/s elapsed=27.6min ETA=1369.72h
+19:51:06 progress x=0x170C89 total=1445000 rate=870/s elapsed=27.7min ETA=1370.17h
+19:51:12 progress x=0x172011 total=1450000 rate=870/s elapsed=27.8min ETA=1370.43h
+19:51:18 progress x=0x173399 total=1455000 rate=870/s elapsed=27.9min ETA=1370.65h
+19:51:24 progress x=0x174721 total=1460000 rate=870/s elapsed=28.0min ETA=1370.45h
+19:51:29 progress x=0x175AA9 total=1465000 rate=870/s elapsed=28.1min ETA=1370.34h
+19:51:35 progress x=0x176E31 total=1470000 rate=870/s elapsed=28.2min ETA=1370.48h
+19:51:41 progress x=0x1781B9 total=1475000 rate=870/s elapsed=28.3min ETA=1370.92h
+19:51:47 progress x=0x179541 total=1480000 rate=870/s elapsed=28.4min ETA=1371.19h
+19:51:53 progress x=0x17A8C9 total=1485000 rate=870/s elapsed=28.5min ETA=1371.03h
+19:51:58 progress x=0x17BC51 total=1490000 rate=870/s elapsed=28.5min ETA=1370.71h
+19:52:05 progress x=0x17CFD9 total=1495000 rate=870/s elapsed=28.7min ETA=1371.37h
+19:52:11 progress x=0x17E361 total=1500000 rate=870/s elapsed=28.7min ETA=1371.36h
+19:52:16 progress x=0x17F6E9 total=1505000 rate=870/s elapsed=28.8min ETA=1371.29h
+19:52:22 progress x=0x180A71 total=1510000 rate=870/s elapsed=28.9min ETA=1371.28h
+19:52:28 progress x=0x181DF9 total=1515000 rate=870/s elapsed=29.0min ETA=1371.13h
+19:52:33 progress x=0x183181 total=1520000 rate=870/s elapsed=29.1min ETA=1370.94h
+19:52:39 progress x=0x184509 total=1525000 rate=870/s elapsed=29.2min ETA=1370.88h
+19:52:44 progress x=0x185891 total=1530000 rate=870/s elapsed=29.3min ETA=1370.76h
+19:52:50 progress x=0x186C19 total=1535000 rate=870/s elapsed=29.4min ETA=1370.58h
+19:52:56 progress x=0x187FA1 total=1540000 rate=870/s elapsed=29.5min ETA=1370.46h
+19:53:01 progress x=0x189329 total=1545000 rate=870/s elapsed=29.6min ETA=1370.13h
+19:53:06 progress x=0x18A6B1 total=1550000 rate=871/s elapsed=29.7min ETA=1369.67h
+19:53:11 progress x=0x18BA39 total=1555000 rate=871/s elapsed=29.8min ETA=1369.20h
+19:53:16 progress x=0x18CDC1 total=1560000 rate=871/s elapsed=29.8min ETA=1368.74h
+19:53:21 progress x=0x18E149 total=1565000 rate=872/s elapsed=29.9min ETA=1368.16h
+19:53:26 progress x=0x18F4D1 total=1570000 rate=872/s elapsed=30.0min ETA=1367.76h
+19:53:32 progress x=0x190859 total=1575000 rate=872/s elapsed=30.1min ETA=1367.41h
+19:53:37 progress x=0x191BE1 total=1580000 rate=872/s elapsed=30.2min ETA=1366.98h
+19:53:42 progress x=0x192F69 total=1585000 rate=873/s elapsed=30.3min ETA=1366.54h
+19:53:47 progress x=0x1942F1 total=1590000 rate=873/s elapsed=30.4min ETA=1366.07h
+19:53:52 progress x=0x195679 total=1595000 rate=873/s elapsed=30.4min ETA=1365.55h
+19:53:57 progress x=0x196A01 total=1600000 rate=874/s elapsed=30.5min ETA=1365.06h
+19:54:02 progress x=0x197D89 total=1605000 rate=874/s elapsed=30.6min ETA=1364.57h
+19:54:07 progress x=0x199111 total=1610000 rate=874/s elapsed=30.7min ETA=1364.16h
+19:54:13 progress x=0x19A499 total=1615000 rate=874/s elapsed=30.8min ETA=1363.74h
+19:54:18 progress x=0x19B821 total=1620000 rate=875/s elapsed=30.9min ETA=1363.32h
+19:54:23 progress x=0x19CBA9 total=1625000 rate=875/s elapsed=31.0min ETA=1362.92h
+19:54:28 progress x=0x19DF31 total=1630000 rate=875/s elapsed=31.0min ETA=1362.51h
+19:54:33 progress x=0x19F2B9 total=1635000 rate=876/s elapsed=31.1min ETA=1362.11h
+19:54:38 progress x=0x1A0641 total=1640000 rate=876/s elapsed=31.2min ETA=1361.69h
+19:54:44 progress x=0x1A19C9 total=1645000 rate=876/s elapsed=31.3min ETA=1361.33h
+19:54:49 progress x=0x1A2D51 total=1650000 rate=876/s elapsed=31.4min ETA=1360.94h
+19:54:54 progress x=0x1A40D9 total=1655000 rate=877/s elapsed=31.5min ETA=1360.57h
+19:54:59 progress x=0x1A5461 total=1660000 rate=877/s elapsed=31.6min ETA=1360.19h
+19:55:04 progress x=0x1A67E9 total=1665000 rate=877/s elapsed=31.6min ETA=1359.82h
+19:55:10 progress x=0x1A7B71 total=1670000 rate=877/s elapsed=31.7min ETA=1359.44h
+19:55:15 progress x=0x1A8EF9 total=1675000 rate=877/s elapsed=31.8min ETA=1359.07h
+19:55:20 progress x=0x1AA281 total=1680000 rate=878/s elapsed=31.9min ETA=1358.69h
+19:55:25 progress x=0x1AB609 total=1685000 rate=878/s elapsed=32.0min ETA=1358.35h
+19:55:30 progress x=0x1AC991 total=1690000 rate=878/s elapsed=32.1min ETA=1357.99h
+19:55:35 progress x=0x1ADD19 total=1695000 rate=878/s elapsed=32.2min ETA=1357.64h
+19:55:41 progress x=0x1AF0A1 total=1700000 rate=879/s elapsed=32.2min ETA=1357.19h
+19:55:46 progress x=0x1B0429 total=1705000 rate=879/s elapsed=32.3min ETA=1356.74h
+19:55:51 progress x=0x1B17B1 total=1710000 rate=879/s elapsed=32.4min ETA=1356.29h
+19:55:56 progress x=0x1B2B39 total=1715000 rate=880/s elapsed=32.5min ETA=1355.89h
+19:56:01 progress x=0x1B3EC1 total=1720000 rate=880/s elapsed=32.6min ETA=1355.50h
+19:56:06 progress x=0x1B5249 total=1725000 rate=880/s elapsed=32.7min ETA=1355.02h
+19:56:11 progress x=0x1B65D1 total=1730000 rate=880/s elapsed=32.7min ETA=1354.46h
+19:56:16 progress x=0x1B7959 total=1735000 rate=881/s elapsed=32.8min ETA=1353.93h
+19:56:21 progress x=0x1B8CE1 total=1740000 rate=881/s elapsed=32.9min ETA=1353.55h
+19:56:26 progress x=0x1BA069 total=1745000 rate=881/s elapsed=33.0min ETA=1353.08h
+19:56:31 progress x=0x1BB3F1 total=1750000 rate=882/s elapsed=33.1min ETA=1352.61h
+19:56:36 progress x=0x1BC779 total=1755000 rate=882/s elapsed=33.2min ETA=1352.16h
+19:56:41 progress x=0x1BDB01 total=1760000 rate=882/s elapsed=33.2min ETA=1351.62h
+19:56:46 progress x=0x1BEE89 total=1765000 rate=883/s elapsed=33.3min ETA=1351.16h
+19:56:51 progress x=0x1C0211 total=1770000 rate=883/s elapsed=33.4min ETA=1350.82h
+19:56:56 progress x=0x1C1599 total=1775000 rate=883/s elapsed=33.5min ETA=1350.35h
+19:57:01 progress x=0x1C2921 total=1780000 rate=883/s elapsed=33.6min ETA=1349.97h
+19:57:06 progress x=0x1C3CA9 total=1785000 rate=884/s elapsed=33.7min ETA=1349.58h
+19:57:11 progress x=0x1C5031 total=1790000 rate=884/s elapsed=33.8min ETA=1349.23h
+19:57:16 progress x=0x1C63B9 total=1795000 rate=884/s elapsed=33.8min ETA=1348.85h
+19:57:21 progress x=0x1C7741 total=1800000 rate=884/s elapsed=33.9min ETA=1348.34h
+19:57:26 progress x=0x1C8AC9 total=1805000 rate=885/s elapsed=34.0min ETA=1347.98h
+19:57:31 progress x=0x1C9E51 total=1810000 rate=885/s elapsed=34.1min ETA=1347.60h
+19:57:36 progress x=0x1CB1D9 total=1815000 rate=885/s elapsed=34.2min ETA=1347.26h
+19:57:41 progress x=0x1CC561 total=1820000 rate=885/s elapsed=34.3min ETA=1346.83h
+19:57:46 progress x=0x1CD8E9 total=1825000 rate=886/s elapsed=34.3min ETA=1346.49h
+19:57:51 progress x=0x1CEC71 total=1830000 rate=886/s elapsed=34.4min ETA=1346.06h
+19:57:57 progress x=0x1CFFF9 total=1835000 rate=886/s elapsed=34.5min ETA=1345.67h
+19:58:01 progress x=0x1D1381 total=1840000 rate=886/s elapsed=34.6min ETA=1345.20h
+19:58:06 progress x=0x1D2709 total=1845000 rate=887/s elapsed=34.7min ETA=1344.68h
+19:58:11 progress x=0x1D3A91 total=1850000 rate=887/s elapsed=34.8min ETA=1344.36h
+19:58:17 progress x=0x1D4E19 total=1855000 rate=887/s elapsed=34.8min ETA=1344.04h
+19:58:22 progress x=0x1D61A1 total=1860000 rate=888/s elapsed=34.9min ETA=1343.64h
+19:58:27 progress x=0x1D7529 total=1865000 rate=888/s elapsed=35.0min ETA=1343.33h
+19:58:32 progress x=0x1D88B1 total=1870000 rate=888/s elapsed=35.1min ETA=1342.94h
+19:58:37 progress x=0x1D9C39 total=1875000 rate=888/s elapsed=35.2min ETA=1342.47h
+19:58:42 progress x=0x1DAFC1 total=1880000 rate=889/s elapsed=35.3min ETA=1342.10h
+19:58:47 progress x=0x1DC349 total=1885000 rate=889/s elapsed=35.3min ETA=1341.75h
+19:58:52 progress x=0x1DD6D1 total=1890000 rate=889/s elapsed=35.4min ETA=1341.41h
+19:58:57 progress x=0x1DEA59 total=1895000 rate=889/s elapsed=35.5min ETA=1341.09h
+19:59:02 progress x=0x1DFDE1 total=1900000 rate=890/s elapsed=35.6min ETA=1340.54h
+19:59:07 progress x=0x1E1169 total=1905000 rate=890/s elapsed=35.7min ETA=1340.12h
+19:59:12 progress x=0x1E24F1 total=1910000 rate=890/s elapsed=35.8min ETA=1339.74h
+19:59:17 progress x=0x1E3879 total=1915000 rate=890/s elapsed=35.8min ETA=1339.40h
+19:59:22 progress x=0x1E4C01 total=1920000 rate=891/s elapsed=35.9min ETA=1339.01h
+19:59:27 progress x=0x1E5F89 total=1925000 rate=891/s elapsed=36.0min ETA=1338.64h
+19:59:32 progress x=0x1E7311 total=1930000 rate=891/s elapsed=36.1min ETA=1338.30h
+19:59:37 progress x=0x1E8699 total=1935000 rate=891/s elapsed=36.2min ETA=1337.92h
+19:59:42 progress x=0x1E9A21 total=1940000 rate=892/s elapsed=36.3min ETA=1337.55h
+19:59:47 progress x=0x1EADA9 total=1945000 rate=892/s elapsed=36.4min ETA=1337.20h
+19:59:52 progress x=0x1EC131 total=1950000 rate=892/s elapsed=36.4min ETA=1336.88h
+19:59:57 progress x=0x1ED4B9 total=1955000 rate=892/s elapsed=36.5min ETA=1336.52h
+20:00:02 progress x=0x1EE841 total=1960000 rate=893/s elapsed=36.6min ETA=1336.08h
+20:00:07 progress x=0x1EFBC9 total=1965000 rate=893/s elapsed=36.7min ETA=1335.72h
+20:00:12 progress x=0x1F0F51 total=1970000 rate=893/s elapsed=36.8min ETA=1335.35h
+20:00:17 progress x=0x1F22D9 total=1975000 rate=893/s elapsed=36.9min ETA=1335.00h
+20:00:22 progress x=0x1F3661 total=1980000 rate=893/s elapsed=36.9min ETA=1334.62h
+20:00:27 progress x=0x1F49E9 total=1985000 rate=894/s elapsed=37.0min ETA=1334.27h
+20:00:32 progress x=0x1F5D71 total=1990000 rate=894/s elapsed=37.1min ETA=1334.00h
+20:00:37 progress x=0x1F70F9 total=1995000 rate=894/s elapsed=37.2min ETA=1333.72h
+20:00:42 progress x=0x1F8481 total=2000000 rate=894/s elapsed=37.3min ETA=1333.38h
+20:00:47 progress x=0x1F9809 total=2005000 rate=894/s elapsed=37.4min ETA=1333.12h
+20:00:52 progress x=0x1FAB91 total=2010000 rate=895/s elapsed=37.4min ETA=1332.87h
+20:00:58 progress x=0x1FBF19 total=2015000 rate=895/s elapsed=37.5min ETA=1332.63h
+20:01:03 progress x=0x1FD2A1 total=2020000 rate=895/s elapsed=37.6min ETA=1332.38h
+20:01:08 progress x=0x1FE629 total=2025000 rate=895/s elapsed=37.7min ETA=1332.14h
+20:01:13 progress x=0x1FF9B1 total=2030000 rate=895/s elapsed=37.8min ETA=1331.84h
+20:01:18 progress x=0x200D39 total=2035000 rate=896/s elapsed=37.9min ETA=1331.58h
+20:01:23 progress x=0x2020C1 total=2040000 rate=896/s elapsed=38.0min ETA=1331.33h
+20:01:29 progress x=0x203449 total=2045000 rate=896/s elapsed=38.0min ETA=1331.05h
+20:01:34 progress x=0x2047D1 total=2050000 rate=896/s elapsed=38.1min ETA=1330.78h
+20:01:39 progress x=0x205B59 total=2055000 rate=896/s elapsed=38.2min ETA=1330.38h
+20:01:44 progress x=0x206EE1 total=2060000 rate=897/s elapsed=38.3min ETA=1330.04h
+20:01:48 progress x=0x208269 total=2065000 rate=897/s elapsed=38.4min ETA=1329.66h
+20:01:53 progress x=0x2095F1 total=2070000 rate=897/s elapsed=38.5min ETA=1329.27h
+20:01:58 progress x=0x20A979 total=2075000 rate=897/s elapsed=38.5min ETA=1328.95h
+20:02:03 progress x=0x20BD01 total=2080000 rate=898/s elapsed=38.6min ETA=1328.55h
+20:02:09 progress x=0x20D089 total=2085000 rate=898/s elapsed=38.7min ETA=1328.24h
+20:02:14 progress x=0x20E411 total=2090000 rate=898/s elapsed=38.8min ETA=1328.43h
+20:02:19 progress x=0x20F799 total=2095000 rate=898/s elapsed=38.9min ETA=1328.19h
+20:02:24 progress x=0x210B21 total=2100000 rate=898/s elapsed=39.0min ETA=1327.93h
+20:02:30 progress x=0x211EA9 total=2105000 rate=898/s elapsed=39.1min ETA=1327.71h
+20:02:35 progress x=0x213231 total=2110000 rate=898/s elapsed=39.1min ETA=1327.48h
+20:02:40 progress x=0x2145B9 total=2115000 rate=898/s elapsed=39.2min ETA=1327.24h
+20:02:45 progress x=0x215941 total=2120000 rate=899/s elapsed=39.3min ETA=1326.91h
+20:02:50 progress x=0x216CC9 total=2125000 rate=899/s elapsed=39.4min ETA=1326.68h
+20:02:55 progress x=0x218051 total=2130000 rate=899/s elapsed=39.5min ETA=1326.39h
+20:03:00 progress x=0x2193D9 total=2135000 rate=899/s elapsed=39.6min ETA=1326.17h
+20:03:05 progress x=0x21A761 total=2140000 rate=899/s elapsed=39.7min ETA=1325.85h
+20:03:10 progress x=0x21BAE9 total=2145000 rate=900/s elapsed=39.7min ETA=1325.62h
+20:03:15 progress x=0x21CE71 total=2150000 rate=900/s elapsed=39.8min ETA=1325.35h
+20:03:21 progress x=0x21E1F9 total=2155000 rate=900/s elapsed=39.9min ETA=1325.13h
+20:03:26 progress x=0x21F581 total=2160000 rate=900/s elapsed=40.0min ETA=1324.85h
+20:03:31 progress x=0x220909 total=2165000 rate=900/s elapsed=40.1min ETA=1324.61h
+20:03:36 progress x=0x221C91 total=2170000 rate=900/s elapsed=40.2min ETA=1324.40h
+20:03:41 progress x=0x223019 total=2175000 rate=901/s elapsed=40.3min ETA=1324.09h
+20:03:46 progress x=0x2243A1 total=2180000 rate=901/s elapsed=40.3min ETA=1323.88h
+20:03:51 progress x=0x225729 total=2185000 rate=901/s elapsed=40.4min ETA=1323.68h
+20:03:56 progress x=0x226AB1 total=2190000 rate=901/s elapsed=40.5min ETA=1323.41h
+20:04:02 progress x=0x227E39 total=2195000 rate=901/s elapsed=40.6min ETA=1323.19h
+20:04:07 progress x=0x2291C1 total=2200000 rate=901/s elapsed=40.7min ETA=1322.92h
+20:04:12 progress x=0x22A549 total=2205000 rate=902/s elapsed=40.8min ETA=1322.62h
+20:04:17 progress x=0x22B8D1 total=2210000 rate=902/s elapsed=40.8min ETA=1322.34h
+20:04:22 progress x=0x22CC59 total=2215000 rate=902/s elapsed=40.9min ETA=1322.09h
+20:04:27 progress x=0x22DFE1 total=2220000 rate=902/s elapsed=41.0min ETA=1321.84h
+20:04:32 progress x=0x22F369 total=2225000 rate=902/s elapsed=41.1min ETA=1321.60h
+20:04:37 progress x=0x2306F1 total=2230000 rate=902/s elapsed=41.2min ETA=1321.39h
+20:04:42 progress x=0x231A79 total=2235000 rate=903/s elapsed=41.3min ETA=1321.15h
+20:04:47 progress x=0x232E01 total=2240000 rate=903/s elapsed=41.4min ETA=1320.88h
+20:04:52 progress x=0x234189 total=2245000 rate=903/s elapsed=41.4min ETA=1320.64h
+20:04:57 progress x=0x235511 total=2250000 rate=903/s elapsed=41.5min ETA=1320.41h
+20:05:02 progress x=0x236899 total=2255000 rate=903/s elapsed=41.6min ETA=1320.11h
+20:05:07 progress x=0x237C21 total=2260000 rate=903/s elapsed=41.7min ETA=1319.80h
+20:05:12 progress x=0x238FA9 total=2265000 rate=904/s elapsed=41.8min ETA=1319.58h
+20:05:18 progress x=0x23A331 total=2270000 rate=904/s elapsed=41.9min ETA=1319.35h
+20:05:23 progress x=0x23B6B9 total=2275000 rate=904/s elapsed=41.9min ETA=1319.11h
+20:05:28 progress x=0x23CA41 total=2280000 rate=904/s elapsed=42.0min ETA=1318.90h
+20:05:33 progress x=0x23DDC9 total=2285000 rate=904/s elapsed=42.1min ETA=1318.65h
+20:05:38 progress x=0x23F151 total=2290000 rate=904/s elapsed=42.2min ETA=1318.37h
+20:05:43 progress x=0x2404D9 total=2295000 rate=905/s elapsed=42.3min ETA=1318.11h
+20:05:48 progress x=0x241861 total=2300000 rate=905/s elapsed=42.4min ETA=1317.83h
+20:05:53 progress x=0x242BE9 total=2305000 rate=905/s elapsed=42.5min ETA=1317.61h
+20:05:58 progress x=0x243F71 total=2310000 rate=905/s elapsed=42.5min ETA=1317.43h
+20:06:03 progress x=0x2452F9 total=2315000 rate=905/s elapsed=42.6min ETA=1317.18h
+20:06:08 progress x=0x246681 total=2320000 rate=905/s elapsed=42.7min ETA=1316.92h
+20:06:13 progress x=0x247A09 total=2325000 rate=906/s elapsed=42.8min ETA=1316.71h
+20:06:18 progress x=0x248D91 total=2330000 rate=906/s elapsed=42.9min ETA=1316.49h
+20:06:24 progress x=0x24A119 total=2335000 rate=906/s elapsed=43.0min ETA=1316.31h
+20:06:29 progress x=0x24B4A1 total=2340000 rate=906/s elapsed=43.0min ETA=1316.13h
+20:06:34 progress x=0x24C829 total=2345000 rate=906/s elapsed=43.1min ETA=1315.96h
+20:06:39 progress x=0x24DBB1 total=2350000 rate=906/s elapsed=43.2min ETA=1315.75h
+20:06:44 progress x=0x24EF39 total=2355000 rate=906/s elapsed=43.3min ETA=1315.56h
+20:06:49 progress x=0x2502C1 total=2360000 rate=906/s elapsed=43.4min ETA=1315.38h
+20:06:54 progress x=0x251649 total=2365000 rate=907/s elapsed=43.5min ETA=1315.20h
+20:07:00 progress x=0x2529D1 total=2370000 rate=907/s elapsed=43.6min ETA=1315.02h
+20:07:05 progress x=0x253D59 total=2375000 rate=907/s elapsed=43.6min ETA=1314.81h
+20:07:10 progress x=0x2550E1 total=2380000 rate=907/s elapsed=43.7min ETA=1314.56h
+20:07:15 progress x=0x256469 total=2385000 rate=907/s elapsed=43.8min ETA=1314.39h
+20:07:20 progress x=0x2577F1 total=2390000 rate=907/s elapsed=43.9min ETA=1314.22h
+20:07:25 progress x=0x258B79 total=2395000 rate=907/s elapsed=44.0min ETA=1314.02h
+20:07:30 progress x=0x259F01 total=2400000 rate=908/s elapsed=44.1min ETA=1313.81h
+20:07:35 progress x=0x25B289 total=2405000 rate=908/s elapsed=44.2min ETA=1313.63h
+20:07:41 progress x=0x25C611 total=2410000 rate=908/s elapsed=44.2min ETA=1313.41h
+20:07:46 progress x=0x25D999 total=2415000 rate=908/s elapsed=44.3min ETA=1313.19h
+20:07:51 progress x=0x25ED21 total=2420000 rate=908/s elapsed=44.4min ETA=1313.00h
+20:07:56 progress x=0x2600A9 total=2425000 rate=908/s elapsed=44.5min ETA=1312.75h
+20:08:01 progress x=0x261431 total=2430000 rate=908/s elapsed=44.6min ETA=1312.56h
+20:08:06 progress x=0x2627B9 total=2435000 rate=909/s elapsed=44.7min ETA=1312.29h
+20:08:11 progress x=0x263B41 total=2440000 rate=909/s elapsed=44.7min ETA=1312.04h
+20:08:16 progress x=0x264EC9 total=2445000 rate=909/s elapsed=44.8min ETA=1311.77h
+20:08:21 progress x=0x266251 total=2450000 rate=909/s elapsed=44.9min ETA=1311.48h
+20:08:26 progress x=0x2675D9 total=2455000 rate=909/s elapsed=45.0min ETA=1311.26h
+20:08:31 progress x=0x268961 total=2460000 rate=909/s elapsed=45.1min ETA=1311.03h
+20:08:36 progress x=0x269CE9 total=2465000 rate=910/s elapsed=45.2min ETA=1310.83h
+20:08:41 progress x=0x26B071 total=2470000 rate=910/s elapsed=45.3min ETA=1310.66h
+20:08:46 progress x=0x26C3F9 total=2475000 rate=910/s elapsed=45.3min ETA=1310.52h
+20:08:51 progress x=0x26D781 total=2480000 rate=910/s elapsed=45.4min ETA=1310.38h
+20:08:56 progress x=0x26EB09 total=2485000 rate=910/s elapsed=45.5min ETA=1310.16h
+20:09:01 progress x=0x26FE91 total=2490000 rate=910/s elapsed=45.6min ETA=1309.87h
+20:09:06 progress x=0x271219 total=2495000 rate=910/s elapsed=45.7min ETA=1309.68h
+20:09:11 progress x=0x2725A1 total=2500000 rate=911/s elapsed=45.8min ETA=1309.48h
+20:09:17 progress x=0x273929 total=2505000 rate=911/s elapsed=45.8min ETA=1309.33h
+20:09:22 progress x=0x274CB1 total=2510000 rate=911/s elapsed=45.9min ETA=1309.15h
+20:09:27 progress x=0x276039 total=2515000 rate=911/s elapsed=46.0min ETA=1309.00h
+20:09:32 progress x=0x2773C1 total=2520000 rate=911/s elapsed=46.1min ETA=1308.83h
+20:09:37 progress x=0x278749 total=2525000 rate=911/s elapsed=46.2min ETA=1308.62h
+20:09:42 progress x=0x279AD1 total=2530000 rate=911/s elapsed=46.3min ETA=1308.46h
+20:09:47 progress x=0x27AE59 total=2535000 rate=911/s elapsed=46.4min ETA=1308.25h
+20:09:52 progress x=0x27C1E1 total=2540000 rate=912/s elapsed=46.4min ETA=1308.07h
+20:09:58 progress x=0x27D569 total=2545000 rate=912/s elapsed=46.5min ETA=1307.90h
+20:10:03 progress x=0x27E8F1 total=2550000 rate=912/s elapsed=46.6min ETA=1307.75h
+20:10:08 progress x=0x27FC79 total=2555000 rate=912/s elapsed=46.7min ETA=1307.56h
+20:10:13 progress x=0x281001 total=2560000 rate=912/s elapsed=46.8min ETA=1307.36h
+20:10:18 progress x=0x282389 total=2565000 rate=912/s elapsed=46.9min ETA=1307.19h
+20:10:23 progress x=0x283711 total=2570000 rate=912/s elapsed=47.0min ETA=1307.04h
+20:10:28 progress x=0x284A99 total=2575000 rate=912/s elapsed=47.0min ETA=1306.84h
+20:10:33 progress x=0x285E21 total=2580000 rate=913/s elapsed=47.1min ETA=1306.53h
+20:10:38 progress x=0x2871A9 total=2585000 rate=913/s elapsed=47.2min ETA=1306.35h
+20:10:43 progress x=0x288531 total=2590000 rate=913/s elapsed=47.3min ETA=1306.18h
+20:10:48 progress x=0x2898B9 total=2595000 rate=913/s elapsed=47.4min ETA=1306.01h
+20:10:53 progress x=0x28AC41 total=2600000 rate=913/s elapsed=47.5min ETA=1305.80h
+20:10:58 progress x=0x28BFC9 total=2605000 rate=913/s elapsed=47.5min ETA=1305.59h
+20:11:04 progress x=0x28D351 total=2610000 rate=913/s elapsed=47.6min ETA=1305.46h
+20:11:09 progress x=0x28E6D9 total=2615000 rate=913/s elapsed=47.7min ETA=1305.25h
+20:11:14 progress x=0x28FA61 total=2620000 rate=914/s elapsed=47.8min ETA=1305.09h
+20:11:19 progress x=0x290DE9 total=2625000 rate=914/s elapsed=47.9min ETA=1304.90h
+20:11:24 progress x=0x292171 total=2630000 rate=914/s elapsed=48.0min ETA=1304.74h
+20:11:29 progress x=0x2934F9 total=2635000 rate=914/s elapsed=48.1min ETA=1304.60h
+20:11:34 progress x=0x294881 total=2640000 rate=914/s elapsed=48.1min ETA=1304.43h
+20:11:39 progress x=0x295C09 total=2645000 rate=914/s elapsed=48.2min ETA=1304.27h
+20:11:44 progress x=0x296F91 total=2650000 rate=914/s elapsed=48.3min ETA=1304.13h
+20:11:50 progress x=0x298319 total=2655000 rate=914/s elapsed=48.4min ETA=1303.97h
+20:11:55 progress x=0x2996A1 total=2660000 rate=914/s elapsed=48.5min ETA=1303.82h
+20:12:00 progress x=0x29AA29 total=2665000 rate=915/s elapsed=48.6min ETA=1303.63h
+20:12:05 progress x=0x29BDB1 total=2670000 rate=915/s elapsed=48.7min ETA=1303.49h
+20:12:10 progress x=0x29D139 total=2675000 rate=915/s elapsed=48.7min ETA=1303.35h
+20:12:15 progress x=0x29E4C1 total=2680000 rate=915/s elapsed=48.8min ETA=1303.22h
+20:12:20 progress x=0x29F849 total=2685000 rate=915/s elapsed=48.9min ETA=1303.02h
+20:12:25 progress x=0x2A0BD1 total=2690000 rate=915/s elapsed=49.0min ETA=1302.89h
+20:12:30 progress x=0x2A1F59 total=2695000 rate=915/s elapsed=49.1min ETA=1302.73h
+20:12:35 progress x=0x2A32E1 total=2700000 rate=915/s elapsed=49.2min ETA=1302.52h
+20:12:41 progress x=0x2A4669 total=2705000 rate=915/s elapsed=49.2min ETA=1302.38h
+20:12:46 progress x=0x2A59F1 total=2710000 rate=916/s elapsed=49.3min ETA=1302.20h
+20:12:51 progress x=0x2A6D79 total=2715000 rate=916/s elapsed=49.4min ETA=1302.04h
+20:12:56 progress x=0x2A8101 total=2720000 rate=916/s elapsed=49.5min ETA=1301.89h
+20:13:01 progress x=0x2A9489 total=2725000 rate=916/s elapsed=49.6min ETA=1301.77h
+20:13:06 progress x=0x2AA811 total=2730000 rate=916/s elapsed=49.7min ETA=1301.59h
+20:13:11 progress x=0x2ABB99 total=2735000 rate=916/s elapsed=49.8min ETA=1301.42h
+20:13:16 progress x=0x2ACF21 total=2740000 rate=916/s elapsed=49.8min ETA=1301.26h
+20:13:21 progress x=0x2AE2A9 total=2745000 rate=916/s elapsed=49.9min ETA=1301.10h
+20:13:27 progress x=0x2AF631 total=2750000 rate=916/s elapsed=50.0min ETA=1300.97h
+20:13:32 progress x=0x2B09B9 total=2755000 rate=917/s elapsed=50.1min ETA=1300.80h
+20:13:37 progress x=0x2B1D41 total=2760000 rate=917/s elapsed=50.2min ETA=1300.67h
+20:13:42 progress x=0x2B30C9 total=2765000 rate=917/s elapsed=50.3min ETA=1300.55h
+20:13:47 progress x=0x2B4451 total=2770000 rate=917/s elapsed=50.4min ETA=1300.40h
+20:13:52 progress x=0x2B57D9 total=2775000 rate=917/s elapsed=50.4min ETA=1300.25h
+20:13:57 progress x=0x2B6B61 total=2780000 rate=917/s elapsed=50.5min ETA=1300.11h
+20:14:02 progress x=0x2B7EE9 total=2785000 rate=917/s elapsed=50.6min ETA=1299.96h
+20:14:08 progress x=0x2B9271 total=2790000 rate=917/s elapsed=50.7min ETA=1299.84h
+20:14:13 progress x=0x2BA5F9 total=2795000 rate=917/s elapsed=50.8min ETA=1299.73h
+20:14:18 progress x=0x2BB981 total=2800000 rate=917/s elapsed=50.9min ETA=1299.61h
+20:14:23 progress x=0x2BCD09 total=2805000 rate=917/s elapsed=51.0min ETA=1299.47h
+20:14:28 progress x=0x2BE091 total=2810000 rate=918/s elapsed=51.0min ETA=1299.31h
+20:14:33 progress x=0x2BF419 total=2815000 rate=918/s elapsed=51.1min ETA=1299.19h
+20:14:38 progress x=0x2C07A1 total=2820000 rate=918/s elapsed=51.2min ETA=1299.06h
+20:14:44 progress x=0x2C1B29 total=2825000 rate=918/s elapsed=51.3min ETA=1298.95h
+20:14:49 progress x=0x2C2EB1 total=2830000 rate=918/s elapsed=51.4min ETA=1298.84h
+20:14:54 progress x=0x2C4239 total=2835000 rate=918/s elapsed=51.5min ETA=1298.73h
+20:14:59 progress x=0x2C55C1 total=2840000 rate=918/s elapsed=51.6min ETA=1298.57h
+20:15:04 progress x=0x2C6949 total=2845000 rate=918/s elapsed=51.6min ETA=1298.41h
+20:15:09 progress x=0x2C7CD1 total=2850000 rate=918/s elapsed=51.7min ETA=1298.23h
+20:15:14 progress x=0x2C9059 total=2855000 rate=918/s elapsed=51.8min ETA=1298.09h
+20:15:19 progress x=0x2CA3E1 total=2860000 rate=919/s elapsed=51.9min ETA=1297.95h
+20:15:25 progress x=0x2CB769 total=2865000 rate=919/s elapsed=52.0min ETA=1297.79h
+20:15:30 progress x=0x2CCAF1 total=2870000 rate=919/s elapsed=52.1min ETA=1297.66h
+20:15:35 progress x=0x2CDE79 total=2875000 rate=919/s elapsed=52.1min ETA=1297.52h
+20:15:40 progress x=0x2CF201 total=2880000 rate=919/s elapsed=52.2min ETA=1297.38h
+20:15:45 progress x=0x2D0589 total=2885000 rate=919/s elapsed=52.3min ETA=1297.27h
+20:15:50 progress x=0x2D1911 total=2890000 rate=919/s elapsed=52.4min ETA=1297.11h
+20:15:55 progress x=0x2D2C99 total=2895000 rate=919/s elapsed=52.5min ETA=1296.97h
+20:16:00 progress x=0x2D4021 total=2900000 rate=919/s elapsed=52.6min ETA=1296.76h
+20:16:05 progress x=0x2D53A9 total=2905000 rate=919/s elapsed=52.7min ETA=1296.61h
+20:16:10 progress x=0x2D6731 total=2910000 rate=920/s elapsed=52.7min ETA=1296.46h
+20:16:15 progress x=0x2D7AB9 total=2915000 rate=920/s elapsed=52.8min ETA=1296.35h
+20:16:20 progress x=0x2D8E41 total=2920000 rate=920/s elapsed=52.9min ETA=1296.18h
+20:16:26 progress x=0x2DA1C9 total=2925000 rate=920/s elapsed=53.0min ETA=1296.08h
+20:16:31 progress x=0x2DB551 total=2930000 rate=920/s elapsed=53.1min ETA=1295.96h
+20:16:36 progress x=0x2DC8D9 total=2935000 rate=920/s elapsed=53.2min ETA=1295.83h
+20:16:41 progress x=0x2DDC61 total=2940000 rate=920/s elapsed=53.3min ETA=1295.73h
+20:16:46 progress x=0x2DEFE9 total=2945000 rate=920/s elapsed=53.3min ETA=1295.62h
+20:16:51 progress x=0x2E0371 total=2950000 rate=920/s elapsed=53.4min ETA=1295.42h
+20:16:56 progress x=0x2E16F9 total=2955000 rate=920/s elapsed=53.5min ETA=1295.29h
+20:17:01 progress x=0x2E2A81 total=2960000 rate=921/s elapsed=53.6min ETA=1295.14h
+20:17:06 progress x=0x2E3E09 total=2965000 rate=921/s elapsed=53.7min ETA=1295.00h
+20:17:12 progress x=0x2E5191 total=2970000 rate=921/s elapsed=53.8min ETA=1294.86h
+20:17:17 progress x=0x2E6519 total=2975000 rate=921/s elapsed=53.8min ETA=1294.71h
+20:17:22 progress x=0x2E78A1 total=2980000 rate=921/s elapsed=53.9min ETA=1294.60h
+20:17:27 progress x=0x2E8C29 total=2985000 rate=921/s elapsed=54.0min ETA=1294.46h
+20:17:32 progress x=0x2E9FB1 total=2990000 rate=921/s elapsed=54.1min ETA=1294.33h
+20:17:37 progress x=0x2EB339 total=2995000 rate=921/s elapsed=54.2min ETA=1294.20h
+20:17:42 progress x=0x2EC6C1 total=3000000 rate=921/s elapsed=54.3min ETA=1294.06h
+20:17:47 progress x=0x2EDA49 total=3005000 rate=921/s elapsed=54.4min ETA=1293.91h
+20:17:52 progress x=0x2EEDD1 total=3010000 rate=922/s elapsed=54.4min ETA=1293.73h
+20:17:57 progress x=0x2F0159 total=3015000 rate=922/s elapsed=54.5min ETA=1293.58h
+20:18:02 progress x=0x2F14E1 total=3020000 rate=922/s elapsed=54.6min ETA=1293.41h
+20:18:07 progress x=0x2F2869 total=3025000 rate=922/s elapsed=54.7min ETA=1293.26h
+20:18:12 progress x=0x2F3BF1 total=3030000 rate=922/s elapsed=54.8min ETA=1293.15h
+20:18:18 progress x=0x2F4F79 total=3035000 rate=922/s elapsed=54.9min ETA=1293.03h
+20:18:23 progress x=0x2F6301 total=3040000 rate=922/s elapsed=54.9min ETA=1292.91h
+20:18:28 progress x=0x2F7689 total=3045000 rate=922/s elapsed=55.0min ETA=1292.81h
+20:18:33 progress x=0x2F8A11 total=3050000 rate=922/s elapsed=55.1min ETA=1292.66h
+20:18:38 progress x=0x2F9D99 total=3055000 rate=922/s elapsed=55.2min ETA=1292.52h
+20:18:43 progress x=0x2FB121 total=3060000 rate=922/s elapsed=55.3min ETA=1292.36h
+20:18:48 progress x=0x2FC4A9 total=3065000 rate=923/s elapsed=55.4min ETA=1292.21h
+20:18:53 progress x=0x2FD831 total=3070000 rate=923/s elapsed=55.5min ETA=1292.09h
+20:18:58 progress x=0x2FEBB9 total=3075000 rate=923/s elapsed=55.5min ETA=1291.97h
+20:19:03 progress x=0x2FFF41 total=3080000 rate=923/s elapsed=55.6min ETA=1291.85h
+20:19:08 progress x=0x3012C9 total=3085000 rate=923/s elapsed=55.7min ETA=1291.70h
+20:19:13 progress x=0x302651 total=3090000 rate=923/s elapsed=55.8min ETA=1291.56h
+20:19:19 progress x=0x3039D9 total=3095000 rate=923/s elapsed=55.9min ETA=1291.42h
+20:19:23 progress x=0x304D61 total=3100000 rate=923/s elapsed=56.0min ETA=1291.24h
+20:19:29 progress x=0x3060E9 total=3105000 rate=923/s elapsed=56.0min ETA=1291.10h
+20:19:34 progress x=0x307471 total=3110000 rate=923/s elapsed=56.1min ETA=1290.94h
+20:19:39 progress x=0x3087F9 total=3115000 rate=924/s elapsed=56.2min ETA=1290.81h
+20:19:44 progress x=0x309B81 total=3120000 rate=924/s elapsed=56.3min ETA=1290.68h
+20:19:49 progress x=0x30AF09 total=3125000 rate=924/s elapsed=56.4min ETA=1290.57h
+20:19:54 progress x=0x30C291 total=3130000 rate=924/s elapsed=56.5min ETA=1290.44h
+20:19:59 progress x=0x30D619 total=3135000 rate=924/s elapsed=56.6min ETA=1290.31h
+20:20:04 progress x=0x30E9A1 total=3140000 rate=924/s elapsed=56.6min ETA=1290.20h
+20:20:09 progress x=0x30FD29 total=3145000 rate=924/s elapsed=56.7min ETA=1290.09h
+20:20:14 progress x=0x3110B1 total=3150000 rate=924/s elapsed=56.8min ETA=1289.97h
+20:20:19 progress x=0x312439 total=3155000 rate=924/s elapsed=56.9min ETA=1289.82h
+20:20:24 progress x=0x3137C1 total=3160000 rate=924/s elapsed=57.0min ETA=1289.71h
+20:20:29 progress x=0x314B49 total=3165000 rate=924/s elapsed=57.1min ETA=1289.57h
+20:20:34 progress x=0x315ED1 total=3170000 rate=925/s elapsed=57.1min ETA=1289.41h
+20:20:39 progress x=0x317259 total=3175000 rate=925/s elapsed=57.2min ETA=1289.24h
+20:20:45 progress x=0x3185E1 total=3180000 rate=925/s elapsed=57.3min ETA=1289.13h
+20:20:50 progress x=0x319969 total=3185000 rate=925/s elapsed=57.4min ETA=1289.01h
+20:20:55 progress x=0x31ACF1 total=3190000 rate=925/s elapsed=57.5min ETA=1288.89h
+20:21:00 progress x=0x31C079 total=3195000 rate=925/s elapsed=57.6min ETA=1288.76h
+20:21:05 progress x=0x31D401 total=3200000 rate=925/s elapsed=57.6min ETA=1288.57h
+20:21:10 progress x=0x31E789 total=3205000 rate=925/s elapsed=57.7min ETA=1288.47h
+20:21:15 progress x=0x31FB11 total=3210000 rate=925/s elapsed=57.8min ETA=1288.33h
+20:21:20 progress x=0x320E99 total=3215000 rate=925/s elapsed=57.9min ETA=1288.22h
+20:21:25 progress x=0x322221 total=3220000 rate=926/s elapsed=58.0min ETA=1288.08h
+20:21:30 progress x=0x3235A9 total=3225000 rate=926/s elapsed=58.1min ETA=1287.95h
+20:21:35 progress x=0x324931 total=3230000 rate=926/s elapsed=58.2min ETA=1287.78h
+20:21:40 progress x=0x325CB9 total=3235000 rate=926/s elapsed=58.2min ETA=1287.66h
+20:21:45 progress x=0x327041 total=3240000 rate=926/s elapsed=58.3min ETA=1287.53h
+20:21:50 progress x=0x3283C9 total=3245000 rate=926/s elapsed=58.4min ETA=1287.44h
+20:21:55 progress x=0x329751 total=3250000 rate=926/s elapsed=58.5min ETA=1287.32h
+20:22:00 progress x=0x32AAD9 total=3255000 rate=926/s elapsed=58.6min ETA=1287.12h
+20:22:05 progress x=0x32BE61 total=3260000 rate=926/s elapsed=58.7min ETA=1287.03h
+20:22:11 progress x=0x32D1E9 total=3265000 rate=926/s elapsed=58.7min ETA=1286.93h
+20:22:16 progress x=0x32E571 total=3270000 rate=926/s elapsed=58.8min ETA=1286.83h
+20:22:21 progress x=0x32F8F9 total=3275000 rate=926/s elapsed=58.9min ETA=1286.72h
+20:22:26 progress x=0x330C81 total=3280000 rate=927/s elapsed=59.0min ETA=1286.55h
+20:22:31 progress x=0x332009 total=3285000 rate=927/s elapsed=59.1min ETA=1286.45h
+20:22:36 progress x=0x333391 total=3290000 rate=927/s elapsed=59.2min ETA=1286.27h
+20:22:41 progress x=0x334719 total=3295000 rate=927/s elapsed=59.2min ETA=1286.15h
+20:22:46 progress x=0x335AA1 total=3300000 rate=927/s elapsed=59.3min ETA=1286.04h
+20:22:51 progress x=0x336E29 total=3305000 rate=927/s elapsed=59.4min ETA=1285.94h
+20:22:56 progress x=0x3381B1 total=3310000 rate=927/s elapsed=59.5min ETA=1285.85h
+20:23:01 progress x=0x339539 total=3315000 rate=927/s elapsed=59.6min ETA=1285.75h
+20:23:06 progress x=0x33A8C1 total=3320000 rate=927/s elapsed=59.7min ETA=1285.66h
+20:23:12 progress x=0x33BC49 total=3325000 rate=927/s elapsed=59.8min ETA=1285.56h
+20:23:17 progress x=0x33CFD1 total=3330000 rate=927/s elapsed=59.8min ETA=1285.44h
+20:23:21 progress x=0x33E359 total=3335000 rate=928/s elapsed=59.9min ETA=1285.26h
+20:23:26 progress x=0x33F6E1 total=3340000 rate=928/s elapsed=60.0min ETA=1285.08h
+20:23:31 progress x=0x340A69 total=3345000 rate=928/s elapsed=60.1min ETA=1284.99h
+20:23:37 progress x=0x341DF1 total=3350000 rate=928/s elapsed=60.2min ETA=1284.87h
+20:23:41 progress x=0x343179 total=3355000 rate=928/s elapsed=60.3min ETA=1284.71h
+20:23:47 progress x=0x344501 total=3360000 rate=928/s elapsed=60.3min ETA=1284.60h
+20:23:52 progress x=0x345889 total=3365000 rate=928/s elapsed=60.4min ETA=1284.51h
+20:23:57 progress x=0x346C11 total=3370000 rate=928/s elapsed=60.5min ETA=1284.39h
+20:24:02 progress x=0x347F99 total=3375000 rate=928/s elapsed=60.6min ETA=1284.30h
+20:24:07 progress x=0x349321 total=3380000 rate=928/s elapsed=60.7min ETA=1284.18h
+20:24:12 progress x=0x34A6A9 total=3385000 rate=928/s elapsed=60.8min ETA=1284.06h
+20:24:17 progress x=0x34BA31 total=3390000 rate=928/s elapsed=60.9min ETA=1283.96h
+20:24:22 progress x=0x34CDB9 total=3395000 rate=929/s elapsed=60.9min ETA=1283.88h
+20:24:27 progress x=0x34E141 total=3400000 rate=929/s elapsed=61.0min ETA=1283.79h
+20:24:32 progress x=0x34F4C9 total=3405000 rate=929/s elapsed=61.1min ETA=1283.68h
+20:24:38 progress x=0x350851 total=3410000 rate=929/s elapsed=61.2min ETA=1283.57h
+20:24:43 progress x=0x351BD9 total=3415000 rate=929/s elapsed=61.3min ETA=1283.44h
+20:24:48 progress x=0x352F61 total=3420000 rate=929/s elapsed=61.4min ETA=1283.35h
+20:24:53 progress x=0x3542E9 total=3425000 rate=929/s elapsed=61.5min ETA=1283.27h
+20:24:58 progress x=0x355671 total=3430000 rate=929/s elapsed=61.5min ETA=1283.19h
+20:25:03 progress x=0x3569F9 total=3435000 rate=929/s elapsed=61.6min ETA=1283.07h
+20:25:08 progress x=0x357D81 total=3440000 rate=929/s elapsed=61.7min ETA=1282.88h
+20:25:13 progress x=0x359109 total=3445000 rate=929/s elapsed=61.8min ETA=1282.78h
+20:25:18 progress x=0x35A491 total=3450000 rate=929/s elapsed=61.9min ETA=1282.71h
+20:25:23 progress x=0x35B819 total=3455000 rate=929/s elapsed=62.0min ETA=1282.64h
+20:25:29 progress x=0x35CBA1 total=3460000 rate=929/s elapsed=62.0min ETA=1282.58h
+20:25:34 progress x=0x35DF29 total=3465000 rate=930/s elapsed=62.1min ETA=1282.48h
+20:25:39 progress x=0x35F2B1 total=3470000 rate=930/s elapsed=62.2min ETA=1282.36h
+20:25:44 progress x=0x360639 total=3475000 rate=930/s elapsed=62.3min ETA=1282.25h
+20:25:49 progress x=0x3619C1 total=3480000 rate=930/s elapsed=62.4min ETA=1282.13h
+20:25:54 progress x=0x362D49 total=3485000 rate=930/s elapsed=62.5min ETA=1282.06h
+20:25:59 progress x=0x3640D1 total=3490000 rate=930/s elapsed=62.6min ETA=1281.99h
+20:26:04 progress x=0x365459 total=3495000 rate=930/s elapsed=62.6min ETA=1281.93h
+20:26:10 progress x=0x3667E1 total=3500000 rate=930/s elapsed=62.7min ETA=1281.86h
+20:26:15 progress x=0x367B69 total=3505000 rate=930/s elapsed=62.8min ETA=1281.78h
+20:26:20 progress x=0x368EF1 total=3510000 rate=930/s elapsed=62.9min ETA=1281.72h
+20:26:25 progress x=0x36A279 total=3515000 rate=930/s elapsed=63.0min ETA=1281.65h
+20:26:30 progress x=0x36B601 total=3520000 rate=930/s elapsed=63.1min ETA=1281.57h
+20:26:35 progress x=0x36C989 total=3525000 rate=930/s elapsed=63.2min ETA=1281.51h
+20:26:41 progress x=0x36DD11 total=3530000 rate=930/s elapsed=63.2min ETA=1281.43h
+20:26:46 progress x=0x36F099 total=3535000 rate=930/s elapsed=63.3min ETA=1281.36h
+20:26:51 progress x=0x370421 total=3540000 rate=930/s elapsed=63.4min ETA=1281.25h
+20:26:56 progress x=0x3717A9 total=3545000 rate=930/s elapsed=63.5min ETA=1281.18h
+20:27:01 progress x=0x372B31 total=3550000 rate=930/s elapsed=63.6min ETA=1281.09h
+20:27:06 progress x=0x373EB9 total=3555000 rate=931/s elapsed=63.7min ETA=1281.03h
+20:27:11 progress x=0x375241 total=3560000 rate=931/s elapsed=63.8min ETA=1280.96h
+20:27:17 progress x=0x3765C9 total=3565000 rate=931/s elapsed=63.8min ETA=1280.88h
+20:27:22 progress x=0x377951 total=3570000 rate=931/s elapsed=63.9min ETA=1280.75h
+20:27:27 progress x=0x378CD9 total=3575000 rate=931/s elapsed=64.0min ETA=1280.67h
+20:27:32 progress x=0x37A061 total=3580000 rate=931/s elapsed=64.1min ETA=1280.52h
+20:27:37 progress x=0x37B3E9 total=3585000 rate=931/s elapsed=64.2min ETA=1280.45h
+20:27:42 progress x=0x37C771 total=3590000 rate=931/s elapsed=64.3min ETA=1280.38h
+20:27:47 progress x=0x37DAF9 total=3595000 rate=931/s elapsed=64.4min ETA=1280.29h
+20:27:52 progress x=0x37EE81 total=3600000 rate=931/s elapsed=64.4min ETA=1280.24h
+20:27:57 progress x=0x380209 total=3605000 rate=931/s elapsed=64.5min ETA=1280.17h
+20:28:03 progress x=0x381591 total=3610000 rate=931/s elapsed=64.6min ETA=1280.12h
+20:28:08 progress x=0x382919 total=3615000 rate=931/s elapsed=64.7min ETA=1280.01h
+20:28:13 progress x=0x383CA1 total=3620000 rate=931/s elapsed=64.8min ETA=1279.95h
+20:28:18 progress x=0x385029 total=3625000 rate=931/s elapsed=64.9min ETA=1279.85h
+20:28:23 progress x=0x3863B1 total=3630000 rate=931/s elapsed=65.0min ETA=1279.76h
+20:28:28 progress x=0x387739 total=3635000 rate=931/s elapsed=65.0min ETA=1279.68h
+20:28:33 progress x=0x388AC1 total=3640000 rate=932/s elapsed=65.1min ETA=1279.60h
+20:28:38 progress x=0x389E49 total=3645000 rate=932/s elapsed=65.2min ETA=1279.48h
+20:28:43 progress x=0x38B1D1 total=3650000 rate=932/s elapsed=65.3min ETA=1279.36h
+20:28:48 progress x=0x38C559 total=3655000 rate=932/s elapsed=65.4min ETA=1279.22h
+20:28:53 progress x=0x38D8E1 total=3660000 rate=932/s elapsed=65.5min ETA=1279.14h
+20:28:58 progress x=0x38EC69 total=3665000 rate=932/s elapsed=65.5min ETA=1279.04h
+20:29:03 progress x=0x38FFF1 total=3670000 rate=932/s elapsed=65.6min ETA=1278.92h
+20:29:09 progress x=0x391379 total=3675000 rate=932/s elapsed=65.7min ETA=1278.83h
+20:29:14 progress x=0x392701 total=3680000 rate=932/s elapsed=65.8min ETA=1278.71h
+20:29:19 progress x=0x393A89 total=3685000 rate=932/s elapsed=65.9min ETA=1278.60h
+20:29:24 progress x=0x394E11 total=3690000 rate=932/s elapsed=66.0min ETA=1278.51h
+20:29:29 progress x=0x396199 total=3695000 rate=932/s elapsed=66.0min ETA=1278.43h
+20:29:34 progress x=0x397521 total=3700000 rate=932/s elapsed=66.1min ETA=1278.35h
+20:29:39 progress x=0x3988A9 total=3705000 rate=933/s elapsed=66.2min ETA=1278.25h
+20:29:44 progress x=0x399C31 total=3710000 rate=933/s elapsed=66.3min ETA=1278.17h
+20:29:49 progress x=0x39AFB9 total=3715000 rate=933/s elapsed=66.4min ETA=1278.09h
+20:29:54 progress x=0x39C341 total=3720000 rate=933/s elapsed=66.5min ETA=1278.01h
+20:29:59 progress x=0x39D6C9 total=3725000 rate=933/s elapsed=66.6min ETA=1277.92h
+20:30:04 progress x=0x39EA51 total=3730000 rate=933/s elapsed=66.6min ETA=1277.84h
+20:30:10 progress x=0x39FDD9 total=3735000 rate=933/s elapsed=66.7min ETA=1277.76h
+20:30:15 progress x=0x3A1161 total=3740000 rate=933/s elapsed=66.8min ETA=1277.68h
+20:30:20 progress x=0x3A24E9 total=3745000 rate=933/s elapsed=66.9min ETA=1277.56h
+20:30:25 progress x=0x3A3871 total=3750000 rate=933/s elapsed=67.0min ETA=1277.42h
+20:30:29 progress x=0x3A4BF9 total=3755000 rate=933/s elapsed=67.1min ETA=1277.27h
+20:30:35 progress x=0x3A5F81 total=3760000 rate=933/s elapsed=67.1min ETA=1277.21h
+20:30:40 progress x=0x3A7309 total=3765000 rate=933/s elapsed=67.2min ETA=1277.16h
+20:30:45 progress x=0x3A8691 total=3770000 rate=933/s elapsed=67.3min ETA=1277.05h
+20:30:50 progress x=0x3A9A19 total=3775000 rate=933/s elapsed=67.4min ETA=1276.95h
+20:30:55 progress x=0x3AADA1 total=3780000 rate=934/s elapsed=67.5min ETA=1276.87h
+20:31:00 progress x=0x3AC129 total=3785000 rate=934/s elapsed=67.6min ETA=1276.81h
+20:31:05 progress x=0x3AD4B1 total=3790000 rate=934/s elapsed=67.7min ETA=1276.75h
+20:31:11 progress x=0x3AE839 total=3795000 rate=934/s elapsed=67.7min ETA=1276.71h
+20:31:16 progress x=0x3AFBC1 total=3800000 rate=934/s elapsed=67.8min ETA=1276.67h
+20:31:21 progress x=0x3B0F49 total=3805000 rate=934/s elapsed=67.9min ETA=1276.58h
+20:31:26 progress x=0x3B22D1 total=3810000 rate=934/s elapsed=68.0min ETA=1276.54h
+20:31:31 progress x=0x3B3659 total=3815000 rate=934/s elapsed=68.1min ETA=1276.48h
+20:31:36 progress x=0x3B49E1 total=3820000 rate=934/s elapsed=68.2min ETA=1276.40h
+20:31:41 progress x=0x3B5D69 total=3825000 rate=934/s elapsed=68.3min ETA=1276.29h
+20:31:46 progress x=0x3B70F1 total=3830000 rate=934/s elapsed=68.3min ETA=1276.17h
+20:31:52 progress x=0x3B8479 total=3835000 rate=934/s elapsed=68.4min ETA=1276.10h
+20:31:57 progress x=0x3B9801 total=3840000 rate=934/s elapsed=68.5min ETA=1276.02h
+20:32:02 progress x=0x3BAB89 total=3845000 rate=934/s elapsed=68.6min ETA=1275.93h
+20:32:07 progress x=0x3BBF11 total=3850000 rate=934/s elapsed=68.7min ETA=1275.83h
+20:32:12 progress x=0x3BD299 total=3855000 rate=934/s elapsed=68.8min ETA=1275.72h
+20:32:17 progress x=0x3BE621 total=3860000 rate=934/s elapsed=68.9min ETA=1275.67h
+20:32:22 progress x=0x3BF9A9 total=3865000 rate=934/s elapsed=68.9min ETA=1275.62h
+20:32:27 progress x=0x3C0D31 total=3870000 rate=934/s elapsed=69.0min ETA=1275.51h
+20:32:32 progress x=0x3C20B9 total=3875000 rate=935/s elapsed=69.1min ETA=1275.47h
+20:32:38 progress x=0x3C3441 total=3880000 rate=935/s elapsed=69.2min ETA=1275.42h
+20:32:43 progress x=0x3C47C9 total=3885000 rate=935/s elapsed=69.3min ETA=1275.36h
+20:32:48 progress x=0x3C5B51 total=3890000 rate=935/s elapsed=69.4min ETA=1275.31h
+20:32:53 progress x=0x3C6ED9 total=3895000 rate=935/s elapsed=69.5min ETA=1275.25h
+20:32:58 progress x=0x3C8261 total=3900000 rate=935/s elapsed=69.5min ETA=1275.20h
+20:33:03 progress x=0x3C95E9 total=3905000 rate=935/s elapsed=69.6min ETA=1275.12h
+20:33:09 progress x=0x3CA971 total=3910000 rate=935/s elapsed=69.7min ETA=1275.07h
+20:33:14 progress x=0x3CBCF9 total=3915000 rate=935/s elapsed=69.8min ETA=1275.02h
+20:33:19 progress x=0x3CD081 total=3920000 rate=935/s elapsed=69.9min ETA=1274.98h
+20:33:24 progress x=0x3CE409 total=3925000 rate=935/s elapsed=70.0min ETA=1274.92h
+20:33:29 progress x=0x3CF791 total=3930000 rate=935/s elapsed=70.1min ETA=1274.87h
+20:33:34 progress x=0x3D0B19 total=3935000 rate=935/s elapsed=70.1min ETA=1274.77h
+20:33:39 progress x=0x3D1EA1 total=3940000 rate=935/s elapsed=70.2min ETA=1274.69h
+20:33:45 progress x=0x3D3229 total=3945000 rate=935/s elapsed=70.3min ETA=1274.65h
+20:33:50 progress x=0x3D45B1 total=3950000 rate=935/s elapsed=70.4min ETA=1274.60h
+20:33:55 progress x=0x3D5939 total=3955000 rate=935/s elapsed=70.5min ETA=1274.54h
+20:34:00 progress x=0x3D6CC1 total=3960000 rate=935/s elapsed=70.6min ETA=1274.49h
+20:34:05 progress x=0x3D8049 total=3965000 rate=935/s elapsed=70.7min ETA=1274.39h
+20:34:10 progress x=0x3D93D1 total=3970000 rate=935/s elapsed=70.7min ETA=1274.34h
+20:34:15 progress x=0x3DA759 total=3975000 rate=935/s elapsed=70.8min ETA=1274.26h
+20:34:21 progress x=0x3DBAE1 total=3980000 rate=935/s elapsed=70.9min ETA=1274.21h
+20:34:26 progress x=0x3DCE69 total=3985000 rate=935/s elapsed=71.0min ETA=1274.17h
+20:34:31 progress x=0x3DE1F1 total=3990000 rate=935/s elapsed=71.1min ETA=1274.12h
+20:34:36 progress x=0x3DF579 total=3995000 rate=936/s elapsed=71.2min ETA=1273.99h
+20:34:41 progress x=0x3E0901 total=4000000 rate=936/s elapsed=71.3min ETA=1273.94h
+20:34:46 progress x=0x3E1C89 total=4005000 rate=936/s elapsed=71.3min ETA=1273.89h
+20:34:52 progress x=0x3E3011 total=4010000 rate=936/s elapsed=71.4min ETA=1273.86h
+20:34:57 progress x=0x3E4399 total=4015000 rate=936/s elapsed=71.5min ETA=1273.81h
+20:35:02 progress x=0x3E5721 total=4020000 rate=936/s elapsed=71.6min ETA=1273.77h
+20:35:07 progress x=0x3E6AA9 total=4025000 rate=936/s elapsed=71.7min ETA=1273.71h
+20:35:12 progress x=0x3E7E31 total=4030000 rate=936/s elapsed=71.8min ETA=1273.64h
+20:35:17 progress x=0x3E91B9 total=4035000 rate=936/s elapsed=71.9min ETA=1273.59h
+20:35:23 progress x=0x3EA541 total=4040000 rate=936/s elapsed=71.9min ETA=1273.54h
+20:35:28 progress x=0x3EB8C9 total=4045000 rate=936/s elapsed=72.0min ETA=1273.50h
+20:35:33 progress x=0x3ECC51 total=4050000 rate=936/s elapsed=72.1min ETA=1273.42h
+20:35:38 progress x=0x3EDFD9 total=4055000 rate=936/s elapsed=72.2min ETA=1273.37h
+20:35:43 progress x=0x3EF361 total=4060000 rate=936/s elapsed=72.3min ETA=1273.32h
+20:35:48 progress x=0x3F06E9 total=4065000 rate=936/s elapsed=72.4min ETA=1273.28h
+20:35:54 progress x=0x3F1A71 total=4070000 rate=936/s elapsed=72.5min ETA=1273.25h
+20:35:59 progress x=0x3F2DF9 total=4075000 rate=936/s elapsed=72.6min ETA=1273.22h
+20:36:04 progress x=0x3F4181 total=4080000 rate=936/s elapsed=72.6min ETA=1273.19h
+20:36:09 progress x=0x3F5509 total=4085000 rate=936/s elapsed=72.7min ETA=1273.15h
+20:36:15 progress x=0x3F6891 total=4090000 rate=936/s elapsed=72.8min ETA=1273.12h
+20:36:20 progress x=0x3F7C19 total=4095000 rate=936/s elapsed=72.9min ETA=1273.03h
+20:36:25 progress x=0x3F8FA1 total=4100000 rate=936/s elapsed=73.0min ETA=1272.93h
+20:36:30 progress x=0x3FA329 total=4105000 rate=936/s elapsed=73.1min ETA=1272.87h
+20:36:35 progress x=0x3FB6B1 total=4110000 rate=936/s elapsed=73.2min ETA=1272.83h
+20:36:40 progress x=0x3FCA39 total=4115000 rate=936/s elapsed=73.2min ETA=1272.79h
+20:36:45 progress x=0x3FDDC1 total=4120000 rate=936/s elapsed=73.3min ETA=1272.75h
+20:36:51 progress x=0x3FF149 total=4125000 rate=937/s elapsed=73.4min ETA=1272.69h
+20:36:56 progress x=0x4004D1 total=4130000 rate=937/s elapsed=73.5min ETA=1272.65h
+20:37:01 progress x=0x401859 total=4135000 rate=937/s elapsed=73.6min ETA=1272.58h
+20:37:06 progress x=0x402BE1 total=4140000 rate=937/s elapsed=73.7min ETA=1272.55h
+20:37:11 progress x=0x403F69 total=4145000 rate=937/s elapsed=73.8min ETA=1272.48h
+20:37:16 progress x=0x4052F1 total=4150000 rate=937/s elapsed=73.8min ETA=1272.44h
+20:37:22 progress x=0x406679 total=4155000 rate=937/s elapsed=73.9min ETA=1272.39h
+20:37:27 progress x=0x407A01 total=4160000 rate=937/s elapsed=74.0min ETA=1272.35h
+20:37:32 progress x=0x408D89 total=4165000 rate=937/s elapsed=74.1min ETA=1272.32h
+20:37:37 progress x=0x40A111 total=4170000 rate=937/s elapsed=74.2min ETA=1272.26h
+20:37:42 progress x=0x40B499 total=4175000 rate=937/s elapsed=74.3min ETA=1272.14h
+20:37:47 progress x=0x40C821 total=4180000 rate=937/s elapsed=74.4min ETA=1272.09h
+20:37:52 progress x=0x40DBA9 total=4185000 rate=937/s elapsed=74.4min ETA=1272.03h
+20:37:57 progress x=0x40EF31 total=4190000 rate=937/s elapsed=74.5min ETA=1271.96h
+20:38:03 progress x=0x4102B9 total=4195000 rate=937/s elapsed=74.6min ETA=1271.93h
+20:38:08 progress x=0x411641 total=4200000 rate=937/s elapsed=74.7min ETA=1271.89h
+20:38:13 progress x=0x4129C9 total=4205000 rate=937/s elapsed=74.8min ETA=1271.83h
+20:38:18 progress x=0x413D51 total=4210000 rate=937/s elapsed=74.9min ETA=1271.77h
+20:38:23 progress x=0x4150D9 total=4215000 rate=937/s elapsed=75.0min ETA=1271.72h
+20:38:28 progress x=0x416461 total=4220000 rate=937/s elapsed=75.0min ETA=1271.68h
+20:38:34 progress x=0x4177E9 total=4225000 rate=937/s elapsed=75.1min ETA=1271.60h
+20:38:39 progress x=0x418B71 total=4230000 rate=937/s elapsed=75.2min ETA=1271.55h
+20:38:44 progress x=0x419EF9 total=4235000 rate=937/s elapsed=75.3min ETA=1271.51h
+20:38:49 progress x=0x41B281 total=4240000 rate=937/s elapsed=75.4min ETA=1271.47h
+20:38:54 progress x=0x41C609 total=4245000 rate=937/s elapsed=75.5min ETA=1271.40h
+20:38:59 progress x=0x41D991 total=4250000 rate=937/s elapsed=75.6min ETA=1271.36h
+20:39:05 progress x=0x41ED19 total=4255000 rate=937/s elapsed=75.6min ETA=1271.33h
+20:39:10 progress x=0x4200A1 total=4260000 rate=938/s elapsed=75.7min ETA=1271.27h
+20:39:15 progress x=0x421429 total=4265000 rate=938/s elapsed=75.8min ETA=1271.24h
+20:39:20 progress x=0x4227B1 total=4270000 rate=938/s elapsed=75.9min ETA=1271.16h
+20:39:25 progress x=0x423B39 total=4275000 rate=938/s elapsed=76.0min ETA=1271.11h
+20:39:30 progress x=0x424EC1 total=4280000 rate=938/s elapsed=76.1min ETA=1271.05h
+20:39:35 progress x=0x426249 total=4285000 rate=938/s elapsed=76.2min ETA=1271.01h
+20:39:41 progress x=0x4275D1 total=4290000 rate=938/s elapsed=76.2min ETA=1270.97h
+20:39:46 progress x=0x428959 total=4295000 rate=938/s elapsed=76.3min ETA=1270.93h
+20:39:51 progress x=0x429CE1 total=4300000 rate=938/s elapsed=76.4min ETA=1270.84h
+20:39:56 progress x=0x42B069 total=4305000 rate=938/s elapsed=76.5min ETA=1270.80h
+20:40:01 progress x=0x42C3F1 total=4310000 rate=938/s elapsed=76.6min ETA=1270.73h
+20:40:06 progress x=0x42D779 total=4315000 rate=938/s elapsed=76.7min ETA=1270.70h
+20:40:12 progress x=0x42EB01 total=4320000 rate=938/s elapsed=76.8min ETA=1270.65h
+20:40:17 progress x=0x42FE89 total=4325000 rate=938/s elapsed=76.8min ETA=1270.59h
+20:40:22 progress x=0x431211 total=4330000 rate=938/s elapsed=76.9min ETA=1270.53h
+20:40:27 progress x=0x432599 total=4335000 rate=938/s elapsed=77.0min ETA=1270.50h
+20:40:32 progress x=0x433921 total=4340000 rate=938/s elapsed=77.1min ETA=1270.46h
+20:40:37 progress x=0x434CA9 total=4345000 rate=938/s elapsed=77.2min ETA=1270.41h
+20:40:43 progress x=0x436031 total=4350000 rate=938/s elapsed=77.3min ETA=1270.37h
+20:40:48 progress x=0x4373B9 total=4355000 rate=938/s elapsed=77.4min ETA=1270.31h
+20:40:53 progress x=0x438741 total=4360000 rate=938/s elapsed=77.4min ETA=1270.24h
+20:40:58 progress x=0x439AC9 total=4365000 rate=938/s elapsed=77.5min ETA=1270.19h
+20:41:03 progress x=0x43AE51 total=4370000 rate=938/s elapsed=77.6min ETA=1270.16h
+20:41:08 progress x=0x43C1D9 total=4375000 rate=938/s elapsed=77.7min ETA=1270.13h
+20:41:13 progress x=0x43D561 total=4380000 rate=938/s elapsed=77.8min ETA=1270.08h
+20:41:19 progress x=0x43E8E9 total=4385000 rate=938/s elapsed=77.9min ETA=1270.00h
+20:41:24 progress x=0x43FC71 total=4390000 rate=938/s elapsed=78.0min ETA=1269.96h
+20:41:29 progress x=0x440FF9 total=4395000 rate=938/s elapsed=78.1min ETA=1269.92h
+20:41:34 progress x=0x442381 total=4400000 rate=939/s elapsed=78.1min ETA=1269.86h
+20:41:39 progress x=0x443709 total=4405000 rate=939/s elapsed=78.2min ETA=1269.83h
+20:41:44 progress x=0x444A91 total=4410000 rate=939/s elapsed=78.3min ETA=1269.79h
+20:41:50 progress x=0x445E19 total=4415000 rate=939/s elapsed=78.4min ETA=1269.75h
+20:41:55 progress x=0x4471A1 total=4420000 rate=939/s elapsed=78.5min ETA=1269.73h
+20:42:00 progress x=0x448529 total=4425000 rate=939/s elapsed=78.6min ETA=1269.68h
+20:42:05 progress x=0x4498B1 total=4430000 rate=939/s elapsed=78.7min ETA=1269.65h
+20:42:10 progress x=0x44AC39 total=4435000 rate=939/s elapsed=78.7min ETA=1269.58h
+20:42:15 progress x=0x44BFC1 total=4440000 rate=939/s elapsed=78.8min ETA=1269.54h
+20:42:21 progress x=0x44D349 total=4445000 rate=939/s elapsed=78.9min ETA=1269.50h
+20:42:26 progress x=0x44E6D1 total=4450000 rate=939/s elapsed=79.0min ETA=1269.40h
+20:42:31 progress x=0x44FA59 total=4455000 rate=939/s elapsed=79.1min ETA=1269.38h
+20:42:36 progress x=0x450DE1 total=4460000 rate=939/s elapsed=79.2min ETA=1269.33h
+20:42:41 progress x=0x452169 total=4465000 rate=939/s elapsed=79.3min ETA=1269.30h
+20:42:46 progress x=0x4534F1 total=4470000 rate=939/s elapsed=79.3min ETA=1269.26h
+20:42:52 progress x=0x454879 total=4475000 rate=939/s elapsed=79.4min ETA=1269.23h
+20:42:57 progress x=0x455C01 total=4480000 rate=939/s elapsed=79.5min ETA=1269.19h
+20:43:02 progress x=0x456F89 total=4485000 rate=939/s elapsed=79.6min ETA=1269.15h
+20:43:07 progress x=0x458311 total=4490000 rate=939/s elapsed=79.7min ETA=1269.11h
+20:43:12 progress x=0x459699 total=4495000 rate=939/s elapsed=79.8min ETA=1269.09h
+20:43:18 progress x=0x45AA21 total=4500000 rate=939/s elapsed=79.9min ETA=1269.04h
+20:43:23 progress x=0x45BDA9 total=4505000 rate=939/s elapsed=79.9min ETA=1269.02h
+20:43:28 progress x=0x45D131 total=4510000 rate=939/s elapsed=80.0min ETA=1268.96h
+20:43:33 progress x=0x45E4B9 total=4515000 rate=939/s elapsed=80.1min ETA=1268.92h
+20:43:38 progress x=0x45F841 total=4520000 rate=939/s elapsed=80.2min ETA=1268.89h
+20:43:44 progress x=0x460BC9 total=4525000 rate=939/s elapsed=80.3min ETA=1268.87h
+20:43:49 progress x=0x461F51 total=4530000 rate=939/s elapsed=80.4min ETA=1268.81h
+20:43:54 progress x=0x4632D9 total=4535000 rate=939/s elapsed=80.5min ETA=1268.76h
+20:43:59 progress x=0x464661 total=4540000 rate=939/s elapsed=80.6min ETA=1268.72h
+20:44:04 progress x=0x4659E9 total=4545000 rate=939/s elapsed=80.6min ETA=1268.70h
+20:44:09 progress x=0x466D71 total=4550000 rate=939/s elapsed=80.7min ETA=1268.66h
+20:44:15 progress x=0x4680F9 total=4555000 rate=939/s elapsed=80.8min ETA=1268.62h
+20:44:20 progress x=0x469481 total=4560000 rate=939/s elapsed=80.9min ETA=1268.57h
+20:44:25 progress x=0x46A809 total=4565000 rate=939/s elapsed=81.0min ETA=1268.53h
+20:44:30 progress x=0x46BB91 total=4570000 rate=940/s elapsed=81.1min ETA=1268.50h
+20:44:35 progress x=0x46CF19 total=4575000 rate=940/s elapsed=81.2min ETA=1268.46h
+20:44:40 progress x=0x46E2A1 total=4580000 rate=940/s elapsed=81.2min ETA=1268.42h
+20:44:46 progress x=0x46F629 total=4585000 rate=940/s elapsed=81.3min ETA=1268.39h
+20:44:51 progress x=0x4709B1 total=4590000 rate=940/s elapsed=81.4min ETA=1268.36h
+20:44:56 progress x=0x471D39 total=4595000 rate=940/s elapsed=81.5min ETA=1268.29h
+20:45:01 progress x=0x4730C1 total=4600000 rate=940/s elapsed=81.6min ETA=1268.25h
+20:45:06 progress x=0x474449 total=4605000 rate=940/s elapsed=81.7min ETA=1268.19h
+20:45:11 progress x=0x4757D1 total=4610000 rate=940/s elapsed=81.8min ETA=1268.16h
+20:45:17 progress x=0x476B59 total=4615000 rate=940/s elapsed=81.8min ETA=1268.10h
+20:45:22 progress x=0x477EE1 total=4620000 rate=940/s elapsed=81.9min ETA=1268.07h
+20:45:27 progress x=0x479269 total=4625000 rate=940/s elapsed=82.0min ETA=1268.03h
+20:45:32 progress x=0x47A5F1 total=4630000 rate=940/s elapsed=82.1min ETA=1267.97h
+20:45:37 progress x=0x47B979 total=4635000 rate=940/s elapsed=82.2min ETA=1267.90h
+20:45:42 progress x=0x47CD01 total=4640000 rate=940/s elapsed=82.3min ETA=1267.85h
+20:45:47 progress x=0x47E089 total=4645000 rate=940/s elapsed=82.4min ETA=1267.76h
+20:45:52 progress x=0x47F411 total=4650000 rate=940/s elapsed=82.4min ETA=1267.73h
+20:45:58 progress x=0x480799 total=4655000 rate=940/s elapsed=82.5min ETA=1267.69h
+20:46:03 progress x=0x481B21 total=4660000 rate=940/s elapsed=82.6min ETA=1267.64h
+20:46:08 progress x=0x482EA9 total=4665000 rate=940/s elapsed=82.7min ETA=1267.61h
+20:46:13 progress x=0x484231 total=4670000 rate=940/s elapsed=82.8min ETA=1267.57h
+20:46:18 progress x=0x4855B9 total=4675000 rate=940/s elapsed=82.9min ETA=1267.49h
+20:46:23 progress x=0x486941 total=4680000 rate=940/s elapsed=83.0min ETA=1267.43h
+20:46:28 progress x=0x487CC9 total=4685000 rate=940/s elapsed=83.0min ETA=1267.35h
+20:46:33 progress x=0x489051 total=4690000 rate=940/s elapsed=83.1min ETA=1267.32h
+20:46:39 progress x=0x48A3D9 total=4695000 rate=940/s elapsed=83.2min ETA=1267.29h
+20:46:44 progress x=0x48B761 total=4700000 rate=940/s elapsed=83.3min ETA=1267.26h
+20:46:49 progress x=0x48CAE9 total=4705000 rate=940/s elapsed=83.4min ETA=1267.23h
+20:46:54 progress x=0x48DE71 total=4710000 rate=940/s elapsed=83.5min ETA=1267.17h
+20:46:59 progress x=0x48F1F9 total=4715000 rate=940/s elapsed=83.6min ETA=1267.12h
+20:47:04 progress x=0x490581 total=4720000 rate=941/s elapsed=83.6min ETA=1267.07h
+20:47:09 progress x=0x491909 total=4725000 rate=941/s elapsed=83.7min ETA=1267.00h
+20:47:15 progress x=0x492C91 total=4730000 rate=941/s elapsed=83.8min ETA=1266.97h
+20:47:20 progress x=0x494019 total=4735000 rate=941/s elapsed=83.9min ETA=1266.93h
+20:47:25 progress x=0x4953A1 total=4740000 rate=941/s elapsed=84.0min ETA=1266.91h
+20:47:30 progress x=0x496729 total=4745000 rate=941/s elapsed=84.1min ETA=1266.87h
+20:47:35 progress x=0x497AB1 total=4750000 rate=941/s elapsed=84.2min ETA=1266.84h
+20:47:40 progress x=0x498E39 total=4755000 rate=941/s elapsed=84.2min ETA=1266.75h
+20:47:45 progress x=0x49A1C1 total=4760000 rate=941/s elapsed=84.3min ETA=1266.65h
+20:47:50 progress x=0x49B549 total=4765000 rate=941/s elapsed=84.4min ETA=1266.61h
+20:47:56 progress x=0x49C8D1 total=4770000 rate=941/s elapsed=84.5min ETA=1266.58h
+20:48:01 progress x=0x49DC59 total=4775000 rate=941/s elapsed=84.6min ETA=1266.51h
+20:48:06 progress x=0x49EFE1 total=4780000 rate=941/s elapsed=84.7min ETA=1266.48h
+20:48:11 progress x=0x4A0369 total=4785000 rate=941/s elapsed=84.8min ETA=1266.45h
+20:48:16 progress x=0x4A16F1 total=4790000 rate=941/s elapsed=84.8min ETA=1266.43h
+20:48:21 progress x=0x4A2A79 total=4795000 rate=941/s elapsed=84.9min ETA=1266.41h
+20:48:27 progress x=0x4A3E01 total=4800000 rate=941/s elapsed=85.0min ETA=1266.37h
+20:48:32 progress x=0x4A5189 total=4805000 rate=941/s elapsed=85.1min ETA=1266.34h
+20:48:37 progress x=0x4A6511 total=4810000 rate=941/s elapsed=85.2min ETA=1266.30h
+20:48:42 progress x=0x4A7899 total=4815000 rate=941/s elapsed=85.3min ETA=1266.28h
+20:48:47 progress x=0x4A8C21 total=4820000 rate=941/s elapsed=85.4min ETA=1266.24h
+20:48:53 progress x=0x4A9FA9 total=4825000 rate=941/s elapsed=85.4min ETA=1266.21h
+20:48:58 progress x=0x4AB331 total=4830000 rate=941/s elapsed=85.5min ETA=1266.16h
+20:49:03 progress x=0x4AC6B9 total=4835000 rate=941/s elapsed=85.6min ETA=1266.09h
+20:49:08 progress x=0x4ADA41 total=4840000 rate=941/s elapsed=85.7min ETA=1266.02h
+20:49:13 progress x=0x4AEDC9 total=4845000 rate=941/s elapsed=85.8min ETA=1265.98h
+20:49:18 progress x=0x4B0151 total=4850000 rate=941/s elapsed=85.9min ETA=1265.95h
+20:49:23 progress x=0x4B14D9 total=4855000 rate=941/s elapsed=86.0min ETA=1265.90h
+20:49:28 progress x=0x4B2861 total=4860000 rate=941/s elapsed=86.0min ETA=1265.88h
+20:49:34 progress x=0x4B3BE9 total=4865000 rate=941/s elapsed=86.1min ETA=1265.82h
+20:49:39 progress x=0x4B4F71 total=4870000 rate=941/s elapsed=86.2min ETA=1265.78h
+20:49:44 progress x=0x4B62F9 total=4875000 rate=941/s elapsed=86.3min ETA=1265.76h
+20:49:49 progress x=0x4B7681 total=4880000 rate=941/s elapsed=86.4min ETA=1265.72h
+20:49:54 progress x=0x4B8A09 total=4885000 rate=942/s elapsed=86.5min ETA=1265.68h
+20:49:59 progress x=0x4B9D91 total=4890000 rate=942/s elapsed=86.6min ETA=1265.63h
+20:50:05 progress x=0x4BB119 total=4895000 rate=942/s elapsed=86.6min ETA=1265.59h
+20:50:10 progress x=0x4BC4A1 total=4900000 rate=942/s elapsed=86.7min ETA=1265.57h
+20:50:15 progress x=0x4BD829 total=4905000 rate=942/s elapsed=86.8min ETA=1265.54h
+20:50:20 progress x=0x4BEBB1 total=4910000 rate=942/s elapsed=86.9min ETA=1265.48h
+20:50:25 progress x=0x4BFF39 total=4915000 rate=942/s elapsed=87.0min ETA=1265.44h
+20:50:30 progress x=0x4C12C1 total=4920000 rate=942/s elapsed=87.1min ETA=1265.39h
+20:50:35 progress x=0x4C2649 total=4925000 rate=942/s elapsed=87.2min ETA=1265.35h
+20:50:41 progress x=0x4C39D1 total=4930000 rate=942/s elapsed=87.2min ETA=1265.33h
+20:50:46 progress x=0x4C4D59 total=4935000 rate=942/s elapsed=87.3min ETA=1265.29h
+20:50:51 progress x=0x4C60E1 total=4940000 rate=942/s elapsed=87.4min ETA=1265.25h
+20:50:56 progress x=0x4C7469 total=4945000 rate=942/s elapsed=87.5min ETA=1265.22h
+20:51:01 progress x=0x4C87F1 total=4950000 rate=942/s elapsed=87.6min ETA=1265.20h
+20:51:07 progress x=0x4C9B79 total=4955000 rate=942/s elapsed=87.7min ETA=1265.16h
+20:51:12 progress x=0x4CAF01 total=4960000 rate=942/s elapsed=87.8min ETA=1265.10h
+20:51:17 progress x=0x4CC289 total=4965000 rate=942/s elapsed=87.8min ETA=1265.05h
+20:51:22 progress x=0x4CD611 total=4970000 rate=942/s elapsed=87.9min ETA=1265.01h
+20:51:27 progress x=0x4CE999 total=4975000 rate=942/s elapsed=88.0min ETA=1264.96h
+20:51:32 progress x=0x4CFD21 total=4980000 rate=942/s elapsed=88.1min ETA=1264.91h
+20:51:37 progress x=0x4D10A9 total=4985000 rate=942/s elapsed=88.2min ETA=1264.87h
+20:51:42 progress x=0x4D2431 total=4990000 rate=942/s elapsed=88.3min ETA=1264.82h
+20:51:47 progress x=0x4D37B9 total=4995000 rate=942/s elapsed=88.4min ETA=1264.75h
+20:51:52 progress x=0x4D4B41 total=5000000 rate=942/s elapsed=88.4min ETA=1264.71h
+20:51:58 progress x=0x4D5EC9 total=5005000 rate=942/s elapsed=88.5min ETA=1264.67h
+20:52:02 progress x=0x4D7251 total=5010000 rate=942/s elapsed=88.6min ETA=1264.56h
+20:52:08 progress x=0x4D85D9 total=5015000 rate=942/s elapsed=88.7min ETA=1264.52h
+20:52:13 progress x=0x4D9961 total=5020000 rate=942/s elapsed=88.8min ETA=1264.46h
+20:52:18 progress x=0x4DACE9 total=5025000 rate=942/s elapsed=88.9min ETA=1264.38h
+20:52:23 progress x=0x4DC071 total=5030000 rate=942/s elapsed=88.9min ETA=1264.34h
+20:52:28 progress x=0x4DD3F9 total=5035000 rate=943/s elapsed=89.0min ETA=1264.30h
+20:52:33 progress x=0x4DE781 total=5040000 rate=943/s elapsed=89.1min ETA=1264.25h
+20:52:38 progress x=0x4DFB09 total=5045000 rate=943/s elapsed=89.2min ETA=1264.21h
+20:52:43 progress x=0x4E0E91 total=5050000 rate=943/s elapsed=89.3min ETA=1264.17h
+20:52:48 progress x=0x4E2219 total=5055000 rate=943/s elapsed=89.4min ETA=1264.14h
+20:52:54 progress x=0x4E35A1 total=5060000 rate=943/s elapsed=89.5min ETA=1264.10h
+20:52:59 progress x=0x4E4929 total=5065000 rate=943/s elapsed=89.5min ETA=1264.08h
+20:53:04 progress x=0x4E5CB1 total=5070000 rate=943/s elapsed=89.6min ETA=1264.03h
+20:53:09 progress x=0x4E7039 total=5075000 rate=943/s elapsed=89.7min ETA=1263.99h
+20:53:14 progress x=0x4E83C1 total=5080000 rate=943/s elapsed=89.8min ETA=1263.97h
+20:53:19 progress x=0x4E9749 total=5085000 rate=943/s elapsed=89.9min ETA=1263.93h
+20:53:25 progress x=0x4EAAD1 total=5090000 rate=943/s elapsed=90.0min ETA=1263.91h
+20:53:30 progress x=0x4EBE59 total=5095000 rate=943/s elapsed=90.1min ETA=1263.89h
+20:53:35 progress x=0x4ED1E1 total=5100000 rate=943/s elapsed=90.2min ETA=1263.85h
+20:53:40 progress x=0x4EE569 total=5105000 rate=943/s elapsed=90.2min ETA=1263.80h
+20:53:45 progress x=0x4EF8F1 total=5110000 rate=943/s elapsed=90.3min ETA=1263.75h
+20:53:50 progress x=0x4F0C79 total=5115000 rate=943/s elapsed=90.4min ETA=1263.72h
+20:53:56 progress x=0x4F2001 total=5120000 rate=943/s elapsed=90.5min ETA=1263.68h
+20:54:01 progress x=0x4F3389 total=5125000 rate=943/s elapsed=90.6min ETA=1263.63h
+20:54:06 progress x=0x4F4711 total=5130000 rate=943/s elapsed=90.7min ETA=1263.54h
+20:54:11 progress x=0x4F5A99 total=5135000 rate=943/s elapsed=90.7min ETA=1263.50h
+20:54:16 progress x=0x4F6E21 total=5140000 rate=943/s elapsed=90.8min ETA=1263.45h
+20:54:21 progress x=0x4F81A9 total=5145000 rate=943/s elapsed=90.9min ETA=1263.43h
+20:54:26 progress x=0x4F9531 total=5150000 rate=943/s elapsed=91.0min ETA=1263.36h
+20:54:31 progress x=0x4FA8B9 total=5155000 rate=943/s elapsed=91.1min ETA=1263.31h
+20:54:36 progress x=0x4FBC41 total=5160000 rate=943/s elapsed=91.2min ETA=1263.28h
+20:54:41 progress x=0x4FCFC9 total=5165000 rate=943/s elapsed=91.3min ETA=1263.25h
+20:54:47 progress x=0x4FE351 total=5170000 rate=943/s elapsed=91.3min ETA=1263.20h
+20:54:52 progress x=0x4FF6D9 total=5175000 rate=943/s elapsed=91.4min ETA=1263.13h
+20:54:57 progress x=0x500A61 total=5180000 rate=943/s elapsed=91.5min ETA=1263.09h
+20:55:02 progress x=0x501DE9 total=5185000 rate=943/s elapsed=91.6min ETA=1263.05h
+20:55:07 progress x=0x503171 total=5190000 rate=943/s elapsed=91.7min ETA=1263.03h
+20:55:12 progress x=0x5044F9 total=5195000 rate=943/s elapsed=91.8min ETA=1262.99h
+20:55:17 progress x=0x505881 total=5200000 rate=943/s elapsed=91.9min ETA=1262.97h
+20:55:23 progress x=0x506C09 total=5205000 rate=944/s elapsed=91.9min ETA=1262.94h
+20:55:28 progress x=0x507F91 total=5210000 rate=944/s elapsed=92.0min ETA=1262.89h
+20:55:33 progress x=0x509319 total=5215000 rate=944/s elapsed=92.1min ETA=1262.86h
+20:55:38 progress x=0x50A6A1 total=5220000 rate=944/s elapsed=92.2min ETA=1262.76h
+20:55:43 progress x=0x50BA29 total=5225000 rate=944/s elapsed=92.3min ETA=1262.71h
+20:55:48 progress x=0x50CDB1 total=5230000 rate=944/s elapsed=92.4min ETA=1262.62h
+20:55:53 progress x=0x50E139 total=5235000 rate=944/s elapsed=92.4min ETA=1262.55h
+20:55:58 progress x=0x50F4C1 total=5240000 rate=944/s elapsed=92.5min ETA=1262.51h
+20:56:03 progress x=0x510849 total=5245000 rate=944/s elapsed=92.6min ETA=1262.47h
+20:56:08 progress x=0x511BD1 total=5250000 rate=944/s elapsed=92.7min ETA=1262.42h
+20:56:13 progress x=0x512F59 total=5255000 rate=944/s elapsed=92.8min ETA=1262.37h
+20:56:18 progress x=0x5142E1 total=5260000 rate=944/s elapsed=92.9min ETA=1262.32h
+20:56:23 progress x=0x515669 total=5265000 rate=944/s elapsed=93.0min ETA=1262.27h
+20:56:28 progress x=0x5169F1 total=5270000 rate=944/s elapsed=93.0min ETA=1262.19h
+20:56:33 progress x=0x517D79 total=5275000 rate=944/s elapsed=93.1min ETA=1262.14h
+20:56:38 progress x=0x519101 total=5280000 rate=944/s elapsed=93.2min ETA=1262.11h
+20:56:43 progress x=0x51A489 total=5285000 rate=944/s elapsed=93.3min ETA=1262.05h
+20:56:48 progress x=0x51B811 total=5290000 rate=944/s elapsed=93.4min ETA=1261.97h
+20:56:54 progress x=0x51CB99 total=5295000 rate=944/s elapsed=93.5min ETA=1261.92h
+20:56:59 progress x=0x51DF21 total=5300000 rate=944/s elapsed=93.5min ETA=1261.87h
+20:57:04 progress x=0x51F2A9 total=5305000 rate=944/s elapsed=93.6min ETA=1261.83h
+20:57:09 progress x=0x520631 total=5310000 rate=944/s elapsed=93.7min ETA=1261.76h
+20:57:12 probe error at 0x5213C8: USBError(32, 'Pipe error') -- reconnecting
+20:57:17 connect failed; retry in 3s
+20:57:20 connect failed; retry in 3s
+20:57:23 connect failed; retry in 3s
+20:57:26 connect failed; retry in 3s
+20:57:29 connect failed; retry in 3s
+20:57:32 connect failed; retry in 3s
+20:57:35 connect failed; retry in 3s
+20:57:38 connect failed; retry in 3s
+20:57:41 connect failed; retry in 3s
+20:57:44 connect failed; retry in 3s
+20:57:47 connect failed; retry in 3s
+20:57:50 connect failed; retry in 3s
+20:57:53 connect failed; retry in 3s
+20:57:56 connect failed; retry in 3s
+20:57:59 connect failed; retry in 3s
+20:58:02 connect failed; retry in 3s
+20:58:05 connect failed; retry in 3s
+20:58:08 connect failed; retry in 3s
+20:58:11 connect failed; retry in 3s
+20:58:14 connect failed; retry in 3s
+20:58:17 connect failed; retry in 3s
+20:58:20 connect failed; retry in 3s
+20:58:23 connect failed; retry in 3s
+20:58:26 connect failed; retry in 3s
+20:58:29 connect failed; retry in 3s
+20:58:32 connect failed; retry in 3s
+20:58:35 connect failed; retry in 3s
+20:58:38 connect failed; retry in 3s
+20:58:41 connect failed; retry in 3s
+20:58:44 connect failed; retry in 3s
+20:58:47 connect failed; retry in 3s
+20:58:50 connect failed; retry in 3s
+20:58:53 connect failed; retry in 3s
+20:58:56 connect failed; retry in 3s
+20:58:59 connect failed; retry in 3s
+20:59:02 connect failed; retry in 3s
+20:59:05 connect failed; retry in 3s
+20:59:08 connect failed; retry in 3s
+20:59:11 connect failed; retry in 3s
+20:59:14 connect failed; retry in 3s
+20:59:17 connect failed; retry in 3s
+20:59:20 connect failed; retry in 3s
+20:59:23 connect failed; retry in 3s
+20:59:26 connect failed; retry in 3s
+20:59:29 connect failed; retry in 3s
+20:59:32 connect failed; retry in 3s
+20:59:35 connect failed; retry in 3s
+20:59:38 connect failed; retry in 3s
+20:59:41 connect failed; retry in 3s
+20:59:44 connect failed; retry in 3s
+20:59:47 connect failed; retry in 3s
+20:59:50 connect failed; retry in 3s
+20:59:53 connect failed; retry in 3s
+20:59:56 connect failed; retry in 3s
+20:59:59 connect failed; retry in 3s
+21:00:02 connect failed; retry in 3s
+21:00:05 connect failed; retry in 3s
+21:00:08 connect failed; retry in 3s
+21:00:11 connect failed; retry in 3s
+21:00:14 connect failed; retry in 3s
+21:00:17 connect failed; retry in 3s
+21:00:20 connect failed; retry in 3s
+21:00:24 connect failed; retry in 3s
+21:00:27 connect failed; retry in 3s
+21:00:30 connect failed; retry in 3s
+21:00:33 connect failed; retry in 3s
+21:00:36 connect failed; retry in 3s
+21:00:39 connect failed; retry in 3s
+21:00:42 connect failed; retry in 3s
+21:00:45 connect failed; retry in 3s
+21:00:48 connect failed; retry in 3s
+21:00:51 connect failed; retry in 3s
+21:00:54 connect failed; retry in 3s
+21:00:57 connect failed; retry in 3s
+21:01:00 connect failed; retry in 3s
+21:01:03 connect failed; retry in 3s
+21:01:06 connect failed; retry in 3s
+21:01:09 connect failed; retry in 3s
+21:01:12 connect failed; retry in 3s
+21:01:15 connect failed; retry in 3s
+21:01:18 connect failed; retry in 3s
+21:01:21 connect failed; retry in 3s
+21:01:24 connect failed; retry in 3s
+21:01:27 connect failed; retry in 3s
+21:01:30 connect failed; retry in 3s
+21:01:33 connect failed; retry in 3s
+21:01:36 connect failed; retry in 3s
+21:01:39 connect failed; retry in 3s
+21:01:42 connect failed; retry in 3s
+21:01:45 connect failed; retry in 3s
+21:01:48 connect failed; retry in 3s
+21:01:51 connect failed; retry in 3s
+21:01:54 connect failed; retry in 3s
+21:01:57 connect failed; retry in 3s
+21:02:00 connect failed; retry in 3s
+21:02:03 connect failed; retry in 3s
+21:02:06 connect failed; retry in 3s
+21:02:09 connect failed; retry in 3s
+21:02:12 connect failed; retry in 3s
+21:02:15 connect failed; retry in 3s
+21:02:18 connect failed; retry in 3s
+21:02:21 connect failed; retry in 3s
+21:02:24 connect failed; retry in 3s
+21:02:27 connect failed; retry in 3s
+21:02:30 connect failed; retry in 3s
+21:02:33 connect failed; retry in 3s
+21:02:36 connect failed; retry in 3s
+21:02:39 connect failed; retry in 3s
+21:02:42 connect failed; retry in 3s
+21:02:45 connect failed; retry in 3s
+21:02:48 connect failed; retry in 3s
+21:02:51 connect failed; retry in 3s
+21:02:54 connect failed; retry in 3s
+21:02:57 connect failed; retry in 3s
+21:03:00 connect failed; retry in 3s
+21:03:03 connect failed; retry in 3s
+21:03:06 connect failed; retry in 3s
+21:03:09 connect failed; retry in 3s
+21:03:12 connect failed; retry in 3s
+21:03:15 connect failed; retry in 3s
+21:03:18 connect failed; retry in 3s
+21:03:21 connect failed; retry in 3s
+21:03:24 connect failed; retry in 3s
+21:03:27 connect failed; retry in 3s
+21:03:30 connect failed; retry in 3s
+21:03:33 connect failed; retry in 3s
+21:03:36 connect failed; retry in 3s
+21:03:39 connect failed; retry in 3s
+21:03:42 connect failed; retry in 3s
+21:03:45 connect failed; retry in 3s
+21:03:49 connect failed; retry in 3s
+21:03:52 connect failed; retry in 3s
+21:03:55 connect failed; retry in 3s
+21:03:58 connect failed; retry in 3s
+21:04:01 connect failed; retry in 3s
+21:04:04 connect failed; retry in 3s
+21:04:07 connect failed; retry in 3s
+21:04:10 connect failed; retry in 3s
+21:04:13 connect failed; retry in 3s
+21:04:16 connect failed; retry in 3s
+21:04:19 connect failed; retry in 3s
+21:04:22 connect failed; retry in 3s
+21:04:25 connect failed; retry in 3s
+21:04:28 connect failed; retry in 3s
+21:04:31 connect failed; retry in 3s
+21:04:34 connect failed; retry in 3s
+21:04:37 connect failed; retry in 3s
+21:04:40 connect failed; retry in 3s
+21:04:43 connect failed; retry in 3s
+21:04:46 connect failed; retry in 3s
+21:04:49 connect failed; retry in 3s
+21:04:52 connect failed; retry in 3s
+21:04:55 connect failed; retry in 3s
+21:04:58 connect failed; retry in 3s
+21:05:01 connect failed; retry in 3s
+21:05:04 connect failed; retry in 3s
+21:05:07 connect failed; retry in 3s
+21:05:10 connect failed; retry in 3s
+21:05:13 connect failed; retry in 3s
+21:05:16 connect failed; retry in 3s
+21:05:19 connect failed; retry in 3s
+21:05:22 connect failed; retry in 3s
+21:05:25 connect failed; retry in 3s
+21:05:28 connect failed; retry in 3s
+21:05:31 connect failed; retry in 3s
+21:05:34 connect failed; retry in 3s
+21:05:37 connect failed; retry in 3s
+21:05:40 connect failed; retry in 3s
+21:05:43 connect failed; retry in 3s
+21:05:46 connect failed; retry in 3s
+21:05:49 connect failed; retry in 3s
+21:05:52 connect failed; retry in 3s
+21:05:55 connect failed; retry in 3s
+21:05:58 connect failed; retry in 3s
+21:06:01 connect failed; retry in 3s
+21:06:04 connect failed; retry in 3s
+21:06:07 connect failed; retry in 3s
+21:06:10 connect failed; retry in 3s
+21:06:13 connect failed; retry in 3s
+21:06:16 connect failed; retry in 3s
+21:06:19 connect failed; retry in 3s
+21:06:22 connect failed; retry in 3s
+21:06:25 connect failed; retry in 3s
+21:06:28 connect failed; retry in 3s
+21:06:31 connect failed; retry in 3s
+21:06:34 connect failed; retry in 3s
+21:06:37 connect failed; retry in 3s
+21:06:40 connect failed; retry in 3s
+21:06:43 connect failed; retry in 3s
+21:06:46 connect failed; retry in 3s
+21:06:49 connect failed; retry in 3s
+21:06:52 connect failed; retry in 3s
+21:06:55 connect failed; retry in 3s
+21:06:58 connect failed; retry in 3s
+21:07:01 connect failed; retry in 3s
+21:07:04 connect failed; retry in 3s
+21:07:07 connect failed; retry in 3s
+21:07:11 connect failed; retry in 3s
+21:07:14 connect failed; retry in 3s
+21:07:17 connect failed; retry in 3s
+21:07:20 connect failed; retry in 3s
+21:07:23 connect failed; retry in 3s
+21:07:26 connect failed; retry in 3s
+21:07:29 connect failed; retry in 3s
+21:07:32 connect failed; retry in 3s
+21:07:35 connect failed; retry in 3s
+21:07:38 connect failed; retry in 3s
+21:07:41 connect failed; retry in 3s
+21:07:44 connect failed; retry in 3s
+21:07:47 connect failed; retry in 3s
+21:07:50 connect failed; retry in 3s
+21:07:53 connect failed; retry in 3s
+21:07:56 connect failed; retry in 3s
+21:07:59 connect failed; retry in 3s
+21:08:02 connect failed; retry in 3s
+21:08:05 connect failed; retry in 3s
+21:08:08 connect failed; retry in 3s
+21:08:11 connect failed; retry in 3s
+21:08:14 connect failed; retry in 3s
+21:08:17 connect failed; retry in 3s
+21:08:20 connect failed; retry in 3s
+21:08:23 connect failed; retry in 3s
+21:08:26 connect failed; retry in 3s
+21:08:29 connect failed; retry in 3s
+21:08:32 connect failed; retry in 3s
+21:08:35 connect failed; retry in 3s
+21:08:38 connect failed; retry in 3s
+21:08:41 connect failed; retry in 3s
+21:08:44 connect failed; retry in 3s
+21:08:47 connect failed; retry in 3s
+21:08:50 connect failed; retry in 3s
+21:08:53 connect failed; retry in 3s
+21:08:56 connect failed; retry in 3s
+21:08:59 connect failed; retry in 3s
+21:09:02 connect failed; retry in 3s
+21:09:05 connect failed; retry in 3s
+21:09:08 connect failed; retry in 3s
+21:09:11 connect failed; retry in 3s
+21:09:14 connect failed; retry in 3s
+21:09:17 connect failed; retry in 3s
+21:09:20 connect failed; retry in 3s
+21:09:23 connect failed; retry in 3s
+21:09:26 connect failed; retry in 3s
+21:09:29 connect failed; retry in 3s
+21:09:32 connect failed; retry in 3s
+21:09:35 connect failed; retry in 3s
+21:09:38 connect failed; retry in 3s
+21:09:41 connect failed; retry in 3s
+21:09:44 connect failed; retry in 3s
+21:09:47 connect failed; retry in 3s
+21:09:50 connect failed; retry in 3s
+21:09:53 connect failed; retry in 3s
+21:09:56 connect failed; retry in 3s
+21:09:59 connect failed; retry in 3s
+21:10:02 connect failed; retry in 3s
+21:10:05 connect failed; retry in 3s
+21:10:08 connect failed; retry in 3s
+21:10:11 connect failed; retry in 3s
+21:10:14 connect failed; retry in 3s
+21:10:17 connect failed; retry in 3s
+21:10:20 connect failed; retry in 3s
+21:10:23 connect failed; retry in 3s
+21:10:26 connect failed; retry in 3s
+21:10:29 connect failed; retry in 3s
+21:10:32 connect failed; retry in 3s
+21:10:36 connect failed; retry in 3s
+21:10:39 connect failed; retry in 3s
+21:10:42 connect failed; retry in 3s
+21:10:45 connect failed; retry in 3s
+21:10:48 connect failed; retry in 3s
+21:10:51 connect failed; retry in 3s
+21:10:54 connect failed; retry in 3s
+21:10:57 connect failed; retry in 3s
+21:11:00 connect failed; retry in 3s
+21:11:03 connect failed; retry in 3s
+21:11:06 connect failed; retry in 3s
+21:11:09 connect failed; retry in 3s
+21:11:12 connect failed; retry in 3s
+21:11:15 connect failed; retry in 3s
+21:11:18 connect failed; retry in 3s
+21:11:21 connect failed; retry in 3s
+21:11:24 connect failed; retry in 3s
+21:11:27 connect failed; retry in 3s
+21:11:30 connect failed; retry in 3s
+21:11:33 connect failed; retry in 3s
+21:11:36 connect failed; retry in 3s
+21:11:39 connect failed; retry in 3s
+21:11:42 connect failed; retry in 3s
+21:11:45 connect failed; retry in 3s
+21:11:48 connect failed; retry in 3s
+21:11:51 connect failed; retry in 3s
+21:11:54 connect failed; retry in 3s
+21:11:57 connect failed; retry in 3s
+21:12:00 connect failed; retry in 3s
+21:12:03 connect failed; retry in 3s
+21:12:06 connect failed; retry in 3s
+21:12:09 connect failed; retry in 3s
+21:12:12 connect failed; retry in 3s
+21:12:15 connect failed; retry in 3s
+21:12:18 connect failed; retry in 3s
+21:12:21 connect failed; retry in 3s
+21:12:24 connect failed; retry in 3s
+21:12:27 connect failed; retry in 3s
+21:12:30 connect failed; retry in 3s
+21:12:33 connect failed; retry in 3s
+21:12:36 connect failed; retry in 3s
+21:12:39 connect failed; retry in 3s
+21:12:42 connect failed; retry in 3s
+21:12:45 connect failed; retry in 3s
+21:12:48 connect failed; retry in 3s
+21:12:51 connect failed; retry in 3s
+21:12:54 connect failed; retry in 3s
+21:12:57 connect failed; retry in 3s
+21:13:00 connect failed; retry in 3s
+21:13:03 connect failed; retry in 3s
+21:13:06 connect failed; retry in 3s
+21:13:09 connect failed; retry in 3s
+21:13:12 connect failed; retry in 3s
+21:13:15 connect failed; retry in 3s
+21:13:18 connect failed; retry in 3s
+21:13:21 connect failed; retry in 3s
+21:13:24 connect failed; retry in 3s
+21:13:27 connect failed; retry in 3s
+21:13:30 connect failed; retry in 3s
+21:13:33 connect failed; retry in 3s
+21:13:36 connect failed; retry in 3s
+21:13:39 connect failed; retry in 3s
+21:13:42 connect failed; retry in 3s
+21:13:45 connect failed; retry in 3s
+21:13:48 connect failed; retry in 3s
+21:13:51 connect failed; retry in 3s
+21:13:54 connect failed; retry in 3s
+21:13:57 connect failed; retry in 3s
+21:14:00 connect failed; retry in 3s
+21:14:04 connect failed; retry in 3s
+21:14:07 connect failed; retry in 3s
+21:14:10 connect failed; retry in 3s
+21:14:13 connect failed; retry in 3s
+21:14:16 connect failed; retry in 3s
+21:14:19 connect failed; retry in 3s
+21:14:22 connect failed; retry in 3s
+21:14:25 connect failed; retry in 3s
+21:14:28 connect failed; retry in 3s
+21:14:31 connect failed; retry in 3s
+21:14:34 connect failed; retry in 3s
+21:14:37 connect failed; retry in 3s
+21:14:40 connect failed; retry in 3s
+21:14:43 connect failed; retry in 3s
+21:14:46 connect failed; retry in 3s
+21:14:49 connect failed; retry in 3s
+21:14:52 connect failed; retry in 3s
+21:14:55 connect failed; retry in 3s
+21:14:58 connect failed; retry in 3s
+21:15:01 connect failed; retry in 3s
+21:15:04 connect failed; retry in 3s
+21:15:07 connect failed; retry in 3s
+21:15:10 connect failed; retry in 3s
+21:15:13 connect failed; retry in 3s
+21:15:16 connect failed; retry in 3s
+21:15:19 connect failed; retry in 3s
+21:15:22 connect failed; retry in 3s
+21:15:25 connect failed; retry in 3s
+21:15:28 connect failed; retry in 3s
+21:15:31 connect failed; retry in 3s
+21:15:34 connect failed; retry in 3s
+21:15:37 connect failed; retry in 3s
+21:15:40 connect failed; retry in 3s
+21:15:43 connect failed; retry in 3s
+21:15:46 connect failed; retry in 3s
+21:15:49 connect failed; retry in 3s
+21:15:52 connect failed; retry in 3s
+21:15:55 connect failed; retry in 3s
+21:15:58 connect failed; retry in 3s
+21:16:01 connect failed; retry in 3s
+21:16:04 connect failed; retry in 3s
+21:16:07 connect failed; retry in 3s
+21:16:10 connect failed; retry in 3s
+21:16:13 connect failed; retry in 3s
+21:16:16 connect failed; retry in 3s
+21:16:19 connect failed; retry in 3s
+21:16:22 connect failed; retry in 3s
+21:16:25 connect failed; retry in 3s
+21:16:28 connect failed; retry in 3s
+21:16:31 connect failed; retry in 3s
+21:16:34 connect failed; retry in 3s
+21:16:37 connect failed; retry in 3s
+21:16:40 connect failed; retry in 3s
+21:16:43 connect failed; retry in 3s
+21:16:46 connect failed; retry in 3s
+21:16:49 connect failed; retry in 3s
+21:16:52 connect failed; retry in 3s
+21:16:55 connect failed; retry in 3s
+21:16:58 connect failed; retry in 3s
+21:17:01 connect failed; retry in 3s
+21:17:04 connect failed; retry in 3s
+21:17:07 connect failed; retry in 3s
+21:17:10 connect failed; retry in 3s
+21:17:13 connect failed; retry in 3s
+21:17:16 connect failed; retry in 3s
+21:17:19 connect failed; retry in 3s
+21:17:22 connect failed; retry in 3s
+21:17:25 connect failed; retry in 3s
+21:17:29 connect failed; retry in 3s
+21:17:32 connect failed; retry in 3s
+21:17:35 connect failed; retry in 3s
+21:17:38 connect failed; retry in 3s
+21:17:41 connect failed; retry in 3s
+21:17:44 connect failed; retry in 3s
+21:17:47 connect failed; retry in 3s
+21:17:50 connect failed; retry in 3s
+21:17:53 connect failed; retry in 3s
+21:17:56 connect failed; retry in 3s
+21:17:59 connect failed; retry in 3s
+21:18:02 connect failed; retry in 3s
+21:18:05 connect failed; retry in 3s
+21:18:08 connect failed; retry in 3s
+21:18:11 connect failed; retry in 3s
+21:18:14 connect failed; retry in 3s
+21:18:17 connect failed; retry in 3s
+21:18:20 connect failed; retry in 3s
+21:18:23 connect failed; retry in 3s
+21:18:26 connect failed; retry in 3s
+21:18:29 connect failed; retry in 3s
+21:18:32 connect failed; retry in 3s
+21:18:35 connect failed; retry in 3s
+21:18:38 connect failed; retry in 3s
+21:18:41 connect failed; retry in 3s
+21:18:44 connect failed; retry in 3s
+21:18:47 connect failed; retry in 3s
+21:18:50 connect failed; retry in 3s
+21:18:53 connect failed; retry in 3s
+21:18:56 connect failed; retry in 3s
+21:18:59 connect failed; retry in 3s
+21:19:02 connect failed; retry in 3s
+21:19:05 connect failed; retry in 3s
+21:19:08 connect failed; retry in 3s
+21:19:11 connect failed; retry in 3s
+21:19:14 connect failed; retry in 3s
+21:19:17 connect failed; retry in 3s
+21:19:20 connect failed; retry in 3s
+21:19:23 connect failed; retry in 3s
+21:19:26 connect failed; retry in 3s
+21:19:29 connect failed; retry in 3s
+21:19:32 connect failed; retry in 3s
+21:19:35 connect failed; retry in 3s
+21:19:38 connect failed; retry in 3s
+21:19:41 connect failed; retry in 3s
+21:19:44 connect failed; retry in 3s
+21:19:47 connect failed; retry in 3s
+21:19:50 connect failed; retry in 3s
+21:19:53 connect failed; retry in 3s
+21:19:56 connect failed; retry in 3s
+21:19:59 connect failed; retry in 3s
+21:20:02 connect failed; retry in 3s
+21:20:05 connect failed; retry in 3s
+21:20:08 connect failed; retry in 3s
+21:20:11 connect failed; retry in 3s
+21:20:14 connect failed; retry in 3s
+21:20:17 connect failed; retry in 3s
+21:20:20 connect failed; retry in 3s
+21:20:23 connect failed; retry in 3s
+21:20:26 connect failed; retry in 3s
+21:20:29 connect failed; retry in 3s
+21:20:32 connect failed; retry in 3s
+21:20:35 connect failed; retry in 3s
+21:20:38 connect failed; retry in 3s
+21:20:41 connect failed; retry in 3s
+21:20:44 connect failed; retry in 3s
+21:20:47 connect failed; retry in 3s
+21:20:50 connect failed; retry in 3s
+21:20:54 connect failed; retry in 3s
+21:20:57 connect failed; retry in 3s
+21:21:00 connect failed; retry in 3s
+21:21:03 connect failed; retry in 3s
+21:21:06 connect failed; retry in 3s
+21:21:09 connect failed; retry in 3s
+21:21:12 connect failed; retry in 3s
+21:21:15 connect failed; retry in 3s
+21:21:18 connect failed; retry in 3s
+21:21:21 connect failed; retry in 3s
+21:21:24 connect failed; retry in 3s
+21:21:27 connect failed; retry in 3s
+21:21:30 connect failed; retry in 3s
+21:21:33 connect failed; retry in 3s
+21:21:36 connect failed; retry in 3s
+21:21:39 connect failed; retry in 3s
+21:21:42 connect failed; retry in 3s
+21:21:45 connect failed; retry in 3s
+21:21:48 connect failed; retry in 3s
+21:21:51 connect failed; retry in 3s
+21:21:54 connect failed; retry in 3s
+21:21:57 connect failed; retry in 3s
+21:22:00 connect failed; retry in 3s
+21:22:03 connect failed; retry in 3s
+21:22:06 connect failed; retry in 3s
+21:22:09 connect failed; retry in 3s
+21:22:12 connect failed; retry in 3s
+21:22:15 connect failed; retry in 3s
+21:22:18 connect failed; retry in 3s
+21:22:21 connect failed; retry in 3s
+21:22:24 connect failed; retry in 3s
+21:22:27 connect failed; retry in 3s
+21:22:30 connect failed; retry in 3s
+21:22:33 connect failed; retry in 3s
+21:22:36 connect failed; retry in 3s
+21:22:39 connect failed; retry in 3s
+21:22:42 connect failed; retry in 3s
+21:22:45 connect failed; retry in 3s
+21:22:48 connect failed; retry in 3s
+21:22:51 connect failed; retry in 3s
+21:22:54 connect failed; retry in 3s
+21:22:57 connect failed; retry in 3s
+21:23:00 connect failed; retry in 3s
+21:23:03 connect failed; retry in 3s
+21:23:06 connect failed; retry in 3s
+21:23:09 connect failed; retry in 3s
+21:23:12 connect failed; retry in 3s
+21:23:15 connect failed; retry in 3s
+21:23:18 connect failed; retry in 3s
+21:23:21 connect failed; retry in 3s
+21:23:24 connect failed; retry in 3s
+21:23:27 connect failed; retry in 3s
+21:23:30 connect failed; retry in 3s
+21:23:33 connect failed; retry in 3s
+21:23:36 connect failed; retry in 3s
+21:23:39 connect failed; retry in 3s
+21:23:42 connect failed; retry in 3s
+21:23:45 connect failed; retry in 3s
+21:23:48 connect failed; retry in 3s
+21:23:51 connect failed; retry in 3s
+21:23:54 connect failed; retry in 3s
+21:23:57 connect failed; retry in 3s
+21:24:00 connect failed; retry in 3s
+21:24:03 connect failed; retry in 3s
+21:24:06 connect failed; retry in 3s
+21:24:09 connect failed; retry in 3s
+21:24:12 connect failed; retry in 3s
+21:24:16 connect failed; retry in 3s
+21:24:19 connect failed; retry in 3s
+21:24:22 connect failed; retry in 3s
+21:24:25 connect failed; retry in 3s
+21:24:28 connect failed; retry in 3s
+21:24:31 connect failed; retry in 3s
+21:24:34 connect failed; retry in 3s
+21:24:37 connect failed; retry in 3s
+21:24:40 connect failed; retry in 3s
+21:24:43 connect failed; retry in 3s
+21:24:46 connect failed; retry in 3s
+21:24:49 connect failed; retry in 3s
+21:24:52 connect failed; retry in 3s
+21:24:55 connect failed; retry in 3s
+21:24:58 connect failed; retry in 3s
+21:25:01 connect failed; retry in 3s
+21:25:04 connect failed; retry in 3s
+21:25:07 connect failed; retry in 3s
+21:25:10 connect failed; retry in 3s
+21:25:13 connect failed; retry in 3s
+21:25:16 connect failed; retry in 3s
+21:25:19 connect failed; retry in 3s
+21:25:22 connect failed; retry in 3s
+21:25:25 connect failed; retry in 3s
+21:25:28 connect failed; retry in 3s
+21:25:31 connect failed; retry in 3s
+21:25:34 connect failed; retry in 3s
+21:25:37 connect failed; retry in 3s
+21:25:40 connect failed; retry in 3s
+21:25:43 connect failed; retry in 3s
+21:25:46 connect failed; retry in 3s
+21:25:49 connect failed; retry in 3s
+21:25:52 connect failed; retry in 3s
+21:25:55 connect failed; retry in 3s
+21:25:58 connect failed; retry in 3s
+21:26:01 connect failed; retry in 3s
+21:26:04 connect failed; retry in 3s
+21:26:07 connect failed; retry in 3s
+21:26:10 connect failed; retry in 3s
+21:26:13 connect failed; retry in 3s
+21:26:16 connect failed; retry in 3s
+21:26:19 connect failed; retry in 3s
+21:26:22 connect failed; retry in 3s
+21:26:25 connect failed; retry in 3s
+21:26:28 connect failed; retry in 3s
+21:26:31 connect failed; retry in 3s
+21:26:34 connect failed; retry in 3s
+21:26:37 connect failed; retry in 3s
+21:26:40 connect failed; retry in 3s
+21:26:43 connect failed; retry in 3s
+21:26:46 connect failed; retry in 3s
+21:26:49 connect failed; retry in 3s
+21:26:52 connect failed; retry in 3s
+21:26:55 connect failed; retry in 3s
+21:26:58 connect failed; retry in 3s
+21:27:01 connect failed; retry in 3s
+21:27:04 connect failed; retry in 3s
+21:27:07 connect failed; retry in 3s
+21:27:10 connect failed; retry in 3s
+21:27:13 connect failed; retry in 3s
+21:27:16 connect failed; retry in 3s
+21:27:19 connect failed; retry in 3s
+21:27:22 connect failed; retry in 3s
+21:27:25 connect failed; retry in 3s
+21:27:28 connect failed; retry in 3s
+21:27:31 connect failed; retry in 3s
+21:27:34 connect failed; retry in 3s
+21:27:37 connect failed; retry in 3s
+21:27:40 connect failed; retry in 3s
+21:27:44 connect failed; retry in 3s
+21:27:47 connect failed; retry in 3s
+21:27:50 connect failed; retry in 3s
+21:27:53 connect failed; retry in 3s
+21:27:56 connect failed; retry in 3s
+21:27:59 connect failed; retry in 3s
+21:28:02 connect failed; retry in 3s
+21:28:05 connect failed; retry in 3s
+21:28:08 connect failed; retry in 3s
+21:28:11 connect failed; retry in 3s
+21:28:14 connect failed; retry in 3s
+21:28:17 connect failed; retry in 3s
+21:28:20 connect failed; retry in 3s
+21:28:23 connect failed; retry in 3s
+21:28:26 connect failed; retry in 3s
+21:28:29 connect failed; retry in 3s
+21:28:32 connect failed; retry in 3s
+21:28:35 connect failed; retry in 3s
+21:28:38 connect failed; retry in 3s
+21:28:41 connect failed; retry in 3s
+21:28:44 connect failed; retry in 3s
+21:28:47 connect failed; retry in 3s
+21:28:50 connect failed; retry in 3s
+21:28:53 connect failed; retry in 3s
+21:28:56 connect failed; retry in 3s
+21:28:59 connect failed; retry in 3s
+21:29:02 connect failed; retry in 3s
+21:29:05 connect failed; retry in 3s
+21:29:08 connect failed; retry in 3s
+21:29:11 connect failed; retry in 3s
+21:29:14 connect failed; retry in 3s
+21:29:17 connect failed; retry in 3s
+21:29:20 connect failed; retry in 3s
+21:29:23 connect failed; retry in 3s
+21:29:26 connect failed; retry in 3s
+21:29:29 connect failed; retry in 3s
+21:29:32 connect failed; retry in 3s
+21:29:35 connect failed; retry in 3s
+21:29:38 connect failed; retry in 3s
+21:29:41 connect failed; retry in 3s
+21:29:44 connect failed; retry in 3s
+21:29:47 connect failed; retry in 3s
+21:29:50 connect failed; retry in 3s
+21:29:53 connect failed; retry in 3s
+21:29:56 connect failed; retry in 3s
+21:29:59 connect failed; retry in 3s
+21:30:02 connect failed; retry in 3s
+21:30:05 connect failed; retry in 3s
+21:30:08 connect failed; retry in 3s
+21:30:11 connect failed; retry in 3s
+21:30:14 connect failed; retry in 3s
+21:30:17 connect failed; retry in 3s
+21:30:20 connect failed; retry in 3s
+21:30:23 connect failed; retry in 3s
+21:30:26 connect failed; retry in 3s
+21:30:29 connect failed; retry in 3s
+21:30:32 connect failed; retry in 3s
+21:30:35 connect failed; retry in 3s
+21:30:38 connect failed; retry in 3s
+21:30:41 connect failed; retry in 3s
+21:30:44 connect failed; retry in 3s
+21:30:47 connect failed; retry in 3s
+21:30:50 connect failed; retry in 3s
+21:30:53 connect failed; retry in 3s
+21:30:56 connect failed; retry in 3s
+21:30:59 connect failed; retry in 3s
+21:31:02 connect failed; retry in 3s
+21:31:06 connect failed; retry in 3s
+21:31:09 connect failed; retry in 3s
+21:31:12 connect failed; retry in 3s
+21:31:15 connect failed; retry in 3s
+21:31:18 connect failed; retry in 3s
+21:31:21 connect failed; retry in 3s
+21:31:24 connect failed; retry in 3s
+21:31:27 connect failed; retry in 3s
+21:31:30 connect failed; retry in 3s
+21:31:33 connect failed; retry in 3s
+21:31:36 connect failed; retry in 3s
+21:31:39 connect failed; retry in 3s
+21:31:42 connect failed; retry in 3s
+21:31:45 connect failed; retry in 3s
+21:31:48 connect failed; retry in 3s
+21:31:51 connect failed; retry in 3s
+21:31:54 connect failed; retry in 3s
+21:31:57 connect failed; retry in 3s
+21:32:00 connect failed; retry in 3s
+21:32:03 connect failed; retry in 3s
+21:32:06 connect failed; retry in 3s
+21:32:09 connect failed; retry in 3s
+21:32:12 connect failed; retry in 3s
+21:32:15 connect failed; retry in 3s
+21:32:18 connect failed; retry in 3s
+21:32:21 connect failed; retry in 3s
+21:32:24 connect failed; retry in 3s
+21:32:27 connect failed; retry in 3s
+21:32:30 connect failed; retry in 3s
+21:32:33 connect failed; retry in 3s
+21:32:36 connect failed; retry in 3s
+21:32:39 connect failed; retry in 3s
+21:32:42 connect failed; retry in 3s
+21:32:45 connect failed; retry in 3s
+21:32:48 connect failed; retry in 3s
+21:32:51 connect failed; retry in 3s
+21:32:54 connect failed; retry in 3s
+21:32:57 connect failed; retry in 3s
+21:33:00 connect failed; retry in 3s
+21:33:03 connect failed; retry in 3s
+21:33:06 connect failed; retry in 3s
+21:33:09 connect failed; retry in 3s
+21:33:12 connect failed; retry in 3s
+21:33:15 connect failed; retry in 3s
+21:33:18 connect failed; retry in 3s
+21:33:21 connect failed; retry in 3s
+21:33:24 connect failed; retry in 3s
+21:33:27 connect failed; retry in 3s
+21:33:30 connect failed; retry in 3s
+21:33:33 connect failed; retry in 3s
+21:33:36 connect failed; retry in 3s
+21:33:39 connect failed; retry in 3s
+21:33:42 connect failed; retry in 3s
+21:33:45 connect failed; retry in 3s
+21:33:48 connect failed; retry in 3s
+21:33:51 connect failed; retry in 3s
+21:33:54 connect failed; retry in 3s
+21:33:57 connect failed; retry in 3s
+21:34:00 connect failed; retry in 3s
+21:34:03 connect failed; retry in 3s
+21:34:06 connect failed; retry in 3s
+21:34:09 connect failed; retry in 3s
+21:34:12 connect failed; retry in 3s
+21:34:15 connect failed; retry in 3s
+21:34:18 connect failed; retry in 3s
+21:34:21 connect failed; retry in 3s
+21:34:24 connect failed; retry in 3s
+21:34:27 connect failed; retry in 3s
+21:34:31 connect failed; retry in 3s
+21:34:34 connect failed; retry in 3s
+21:34:37 connect failed; retry in 3s
+21:34:40 connect failed; retry in 3s
+21:34:43 connect failed; retry in 3s
+21:34:46 connect failed; retry in 3s
+21:34:49 connect failed; retry in 3s
+21:34:52 connect failed; retry in 3s
+21:34:55 connect failed; retry in 3s
+21:34:58 connect failed; retry in 3s
+21:35:01 connect failed; retry in 3s
+21:35:04 connect failed; retry in 3s
+21:35:07 connect failed; retry in 3s
+21:35:10 connect failed; retry in 3s
+21:35:13 connect failed; retry in 3s
+21:35:16 connect failed; retry in 3s
+21:35:19 connect failed; retry in 3s
+21:35:22 connect failed; retry in 3s
+21:35:25 connect failed; retry in 3s
+21:35:28 connect failed; retry in 3s
+21:35:31 connect failed; retry in 3s
+21:35:34 connect failed; retry in 3s
+21:35:37 connect failed; retry in 3s
+21:35:40 connect failed; retry in 3s
+21:35:43 connect failed; retry in 3s
+21:35:46 connect failed; retry in 3s
+21:35:49 connect failed; retry in 3s
+21:35:52 connect failed; retry in 3s
+21:35:55 connect failed; retry in 3s
+21:35:58 connect failed; retry in 3s
+21:36:01 connect failed; retry in 3s
+21:36:04 connect failed; retry in 3s
+21:36:07 connect failed; retry in 3s
+21:36:10 connect failed; retry in 3s
+21:36:13 connect failed; retry in 3s
+21:36:16 connect failed; retry in 3s
+21:36:19 connect failed; retry in 3s
+21:36:22 connect failed; retry in 3s
+21:36:25 connect failed; retry in 3s
+21:36:28 connect failed; retry in 3s
+21:36:31 connect failed; retry in 3s
+21:36:34 connect failed; retry in 3s
+21:36:37 connect failed; retry in 3s
+21:36:40 connect failed; retry in 3s
+21:36:43 connect failed; retry in 3s
+21:36:46 connect failed; retry in 3s
+21:36:49 connect failed; retry in 3s
+21:36:52 connect failed; retry in 3s
+21:36:55 connect failed; retry in 3s
+21:36:58 connect failed; retry in 3s
+21:37:01 connect failed; retry in 3s
+21:37:04 connect failed; retry in 3s
+21:37:07 connect failed; retry in 3s
+21:37:10 connect failed; retry in 3s
+21:37:13 connect failed; retry in 3s
+21:37:16 connect failed; retry in 3s
+21:37:19 connect failed; retry in 3s
+21:37:22 connect failed; retry in 3s
+21:37:25 connect failed; retry in 3s
+21:37:28 connect failed; retry in 3s
+21:37:31 connect failed; retry in 3s
+21:37:34 connect failed; retry in 3s
+21:37:37 connect failed; retry in 3s
+21:37:40 connect failed; retry in 3s
+21:37:43 connect failed; retry in 3s
+21:37:46 connect failed; retry in 3s
+21:37:49 connect failed; retry in 3s
+21:37:53 connect failed; retry in 3s
+21:37:56 connect failed; retry in 3s
+21:37:59 connect failed; retry in 3s
+21:38:02 connect failed; retry in 3s
+21:38:05 connect failed; retry in 3s
+21:38:08 connect failed; retry in 3s
+21:38:11 connect failed; retry in 3s
+21:38:14 connect failed; retry in 3s
+21:38:17 connect failed; retry in 3s
+21:38:20 connect failed; retry in 3s
+21:38:23 connect failed; retry in 3s
+21:38:26 connect failed; retry in 3s
+21:38:29 connect failed; retry in 3s
+21:38:32 connect failed; retry in 3s
+21:38:35 connect failed; retry in 3s
+21:38:38 connect failed; retry in 3s
+21:38:41 connect failed; retry in 3s
+21:38:44 connect failed; retry in 3s
+21:38:47 connect failed; retry in 3s
+21:38:50 connect failed; retry in 3s
+21:38:53 connect failed; retry in 3s
+21:38:56 connect failed; retry in 3s
+21:38:59 connect failed; retry in 3s
+21:39:02 connect failed; retry in 3s
+21:39:05 connect failed; retry in 3s
+21:39:08 connect failed; retry in 3s
+21:39:11 connect failed; retry in 3s
+21:39:14 connect failed; retry in 3s
+21:39:17 connect failed; retry in 3s
+21:39:20 connect failed; retry in 3s
+21:39:23 connect failed; retry in 3s
+21:39:26 connect failed; retry in 3s
+21:39:29 connect failed; retry in 3s
+21:39:32 connect failed; retry in 3s
+21:39:35 connect failed; retry in 3s
+21:39:38 connect failed; retry in 3s
+21:39:41 connect failed; retry in 3s
+21:39:44 connect failed; retry in 3s
+21:39:47 connect failed; retry in 3s
+21:39:50 connect failed; retry in 3s
+21:39:53 connect failed; retry in 3s
+21:39:56 connect failed; retry in 3s
+21:39:59 connect failed; retry in 3s
+21:40:02 connect failed; retry in 3s
+21:40:05 connect failed; retry in 3s
+21:40:08 connect failed; retry in 3s
+21:40:11 connect failed; retry in 3s
+21:40:14 connect failed; retry in 3s
+21:40:17 connect failed; retry in 3s
+21:40:20 connect failed; retry in 3s
+21:40:23 connect failed; retry in 3s
+21:40:26 connect failed; retry in 3s
+21:40:29 connect failed; retry in 3s
+21:40:32 connect failed; retry in 3s
+21:40:35 connect failed; retry in 3s
+21:40:38 connect failed; retry in 3s
+21:40:41 connect failed; retry in 3s
+21:40:44 connect failed; retry in 3s
+21:40:47 connect failed; retry in 3s
+21:40:50 connect failed; retry in 3s
+21:40:53 connect failed; retry in 3s
+21:40:56 connect failed; retry in 3s
+21:40:59 connect failed; retry in 3s
+21:41:02 connect failed; retry in 3s
+21:41:05 connect failed; retry in 3s
+21:41:08 connect failed; retry in 3s
+21:41:11 connect failed; retry in 3s
+21:41:14 connect failed; retry in 3s
+21:41:18 connect failed; retry in 3s
+21:41:21 connect failed; retry in 3s
+21:41:24 connect failed; retry in 3s
+21:41:27 connect failed; retry in 3s
+21:41:30 connect failed; retry in 3s
+21:41:33 connect failed; retry in 3s
+21:41:36 connect failed; retry in 3s
+21:41:39 connect failed; retry in 3s
+21:41:42 connect failed; retry in 3s
+21:41:45 connect failed; retry in 3s
+21:41:48 connect failed; retry in 3s
+21:41:51 connect failed; retry in 3s
+21:41:54 connect failed; retry in 3s
+21:41:57 connect failed; retry in 3s
+21:42:00 connect failed; retry in 3s
+21:42:03 connect failed; retry in 3s
+21:42:06 connect failed; retry in 3s
+21:42:09 connect failed; retry in 3s
+21:42:12 connect failed; retry in 3s
+21:42:15 connect failed; retry in 3s
+21:42:18 connect failed; retry in 3s
+21:42:21 connect failed; retry in 3s
+21:42:24 connect failed; retry in 3s
+21:42:27 connect failed; retry in 3s
+21:42:30 connect failed; retry in 3s
+21:42:33 connect failed; retry in 3s
+21:42:36 connect failed; retry in 3s
+21:42:39 connect failed; retry in 3s
+21:42:42 connect failed; retry in 3s
+21:42:45 connect failed; retry in 3s
+21:42:48 connect failed; retry in 3s
+21:42:51 connect failed; retry in 3s
+21:42:54 connect failed; retry in 3s
+21:42:57 connect failed; retry in 3s
+21:43:00 connect failed; retry in 3s
+21:43:03 connect failed; retry in 3s
+21:43:06 connect failed; retry in 3s
+21:43:09 connect failed; retry in 3s
+21:43:12 connect failed; retry in 3s
+21:43:15 connect failed; retry in 3s
+21:43:18 connect failed; retry in 3s
+21:43:21 connect failed; retry in 3s
+21:43:24 connect failed; retry in 3s
+21:43:27 connect failed; retry in 3s
+21:43:30 connect failed; retry in 3s
+21:43:33 connect failed; retry in 3s
+21:43:36 connect failed; retry in 3s
+21:43:39 connect failed; retry in 3s
+21:43:42 connect failed; retry in 3s
+21:43:45 connect failed; retry in 3s
+21:43:48 connect failed; retry in 3s
+21:43:51 connect failed; retry in 3s
+21:43:54 connect failed; retry in 3s
+21:43:57 connect failed; retry in 3s
+21:44:00 connect failed; retry in 3s
+21:44:03 connect failed; retry in 3s
+21:44:06 connect failed; retry in 3s
+21:44:09 connect failed; retry in 3s
+21:44:12 connect failed; retry in 3s
+21:44:15 connect failed; retry in 3s
+21:44:18 connect failed; retry in 3s
+21:44:21 connect failed; retry in 3s
+21:44:24 connect failed; retry in 3s
+21:44:27 connect failed; retry in 3s
+21:44:30 connect failed; retry in 3s
+21:44:33 connect failed; retry in 3s
+21:44:36 connect failed; retry in 3s
+21:44:39 connect failed; retry in 3s
+21:44:43 connect failed; retry in 3s
+21:44:46 connect failed; retry in 3s
+21:44:49 connect failed; retry in 3s
+21:44:52 connect failed; retry in 3s
+21:44:55 connect failed; retry in 3s
+21:44:58 connect failed; retry in 3s
+21:45:01 connect failed; retry in 3s
+21:45:04 connect failed; retry in 3s
+21:45:07 connect failed; retry in 3s
+21:45:10 connect failed; retry in 3s
+21:45:13 connect failed; retry in 3s
+21:45:16 connect failed; retry in 3s
+21:45:19 connect failed; retry in 3s
+21:45:22 connect failed; retry in 3s
+21:45:25 connect failed; retry in 3s
+21:45:28 connect failed; retry in 3s
+21:45:31 connect failed; retry in 3s
+21:45:34 connect failed; retry in 3s
+21:45:37 connect failed; retry in 3s
+21:45:40 connect failed; retry in 3s
+21:45:43 connect failed; retry in 3s
+21:45:46 connect failed; retry in 3s
+21:45:49 connect failed; retry in 3s
+21:45:52 connect failed; retry in 3s
+21:45:55 connect failed; retry in 3s
+21:45:58 connect failed; retry in 3s
+21:46:01 connect failed; retry in 3s
+21:46:04 connect failed; retry in 3s
+21:46:07 connect failed; retry in 3s
+21:46:10 connect failed; retry in 3s
+21:46:13 connect failed; retry in 3s
+21:46:16 connect failed; retry in 3s
+21:46:19 connect failed; retry in 3s
+21:46:22 connect failed; retry in 3s
+21:46:25 connect failed; retry in 3s
+21:46:28 connect failed; retry in 3s
+21:46:31 connect failed; retry in 3s
+21:46:34 connect failed; retry in 3s
+21:46:37 connect failed; retry in 3s
+21:46:40 connect failed; retry in 3s
+21:46:43 connect failed; retry in 3s
+21:46:46 connect failed; retry in 3s
+21:46:49 connect failed; retry in 3s
+21:46:52 connect failed; retry in 3s
+21:46:55 connect failed; retry in 3s
+21:46:58 connect failed; retry in 3s
+21:47:01 connect failed; retry in 3s
+21:47:04 connect failed; retry in 3s
+21:47:07 connect failed; retry in 3s
+21:47:10 connect failed; retry in 3s
+21:47:13 connect failed; retry in 3s
+21:47:16 connect failed; retry in 3s
+21:47:19 connect failed; retry in 3s
+21:47:22 connect failed; retry in 3s
+21:47:25 connect failed; retry in 3s
+21:47:28 connect failed; retry in 3s
+21:47:31 connect failed; retry in 3s
+21:47:34 connect failed; retry in 3s
+21:47:37 connect failed; retry in 3s
+21:47:40 connect failed; retry in 3s
+21:47:43 connect failed; retry in 3s
+21:47:46 connect failed; retry in 3s
+21:47:49 connect failed; retry in 3s
+21:47:52 connect failed; retry in 3s
+21:47:55 connect failed; retry in 3s
+21:47:58 connect failed; retry in 3s
+21:48:01 connect failed; retry in 3s
+21:48:04 connect failed; retry in 3s
+21:48:07 connect failed; retry in 3s
+21:48:11 connect failed; retry in 3s
+21:48:14 connect failed; retry in 3s
+21:48:17 connect failed; retry in 3s
+21:48:20 connect failed; retry in 3s
+21:48:23 connect failed; retry in 3s
+21:48:26 connect failed; retry in 3s
+21:48:29 connect failed; retry in 3s
+21:48:32 connect failed; retry in 3s
+21:48:35 connect failed; retry in 3s
+21:48:38 connect failed; retry in 3s
+21:48:41 connect failed; retry in 3s
+21:48:44 connect failed; retry in 3s
+21:48:47 connect failed; retry in 3s
+21:48:50 connect failed; retry in 3s
+21:48:53 connect failed; retry in 3s
+21:48:56 connect failed; retry in 3s
+21:48:59 connect failed; retry in 3s
+21:49:02 connect failed; retry in 3s
+21:49:05 connect failed; retry in 3s
+21:49:08 connect failed; retry in 3s
+21:49:11 connect failed; retry in 3s
+21:49:14 connect failed; retry in 3s
+21:49:17 connect failed; retry in 3s
+21:49:20 connect failed; retry in 3s
+21:49:23 connect failed; retry in 3s
+21:49:26 connect failed; retry in 3s
+21:49:29 connect failed; retry in 3s
+21:49:32 connect failed; retry in 3s
+21:49:35 connect failed; retry in 3s
+21:49:38 connect failed; retry in 3s
+21:49:41 connect failed; retry in 3s
+21:49:44 connect failed; retry in 3s
+21:49:47 connect failed; retry in 3s
+21:49:50 connect failed; retry in 3s
+21:49:53 connect failed; retry in 3s
+21:49:56 connect failed; retry in 3s
+21:49:59 connect failed; retry in 3s
+21:50:02 connect failed; retry in 3s
+21:50:05 connect failed; retry in 3s
+21:50:08 connect failed; retry in 3s
+21:50:11 connect failed; retry in 3s
+21:50:14 connect failed; retry in 3s
+21:50:17 connect failed; retry in 3s
+21:50:20 connect failed; retry in 3s
+21:50:23 connect failed; retry in 3s
+21:50:26 connect failed; retry in 3s
+21:50:29 connect failed; retry in 3s
+21:50:32 connect failed; retry in 3s
+21:50:35 connect failed; retry in 3s
+21:50:38 connect failed; retry in 3s
+21:50:41 connect failed; retry in 3s
+21:50:44 connect failed; retry in 3s
+21:50:47 connect failed; retry in 3s
+21:50:50 connect failed; retry in 3s
+21:50:53 connect failed; retry in 3s
+21:50:56 connect failed; retry in 3s
+21:50:59 connect failed; retry in 3s
+21:51:02 connect failed; retry in 3s
+21:51:05 connect failed; retry in 3s
+21:51:08 connect failed; retry in 3s
+21:51:11 connect failed; retry in 3s
+21:51:14 connect failed; retry in 3s
+21:51:17 connect failed; retry in 3s
+21:51:20 connect failed; retry in 3s
+21:51:23 connect failed; retry in 3s
+21:51:26 connect failed; retry in 3s
+21:51:29 connect failed; retry in 3s
+21:51:33 connect failed; retry in 3s
+21:51:36 connect failed; retry in 3s
+21:51:39 connect failed; retry in 3s
+21:51:42 connect failed; retry in 3s
+21:51:45 connect failed; retry in 3s
+21:51:48 connect failed; retry in 3s
+21:51:51 connect failed; retry in 3s
+21:51:54 connect failed; retry in 3s
+21:51:57 connect failed; retry in 3s
+21:52:00 connect failed; retry in 3s
+21:52:03 connect failed; retry in 3s
+21:52:06 connect failed; retry in 3s
+21:52:09 connect failed; retry in 3s
+21:52:12 connect failed; retry in 3s
+21:52:15 connect failed; retry in 3s
+21:52:18 connect failed; retry in 3s
+21:52:21 connect failed; retry in 3s
+21:52:24 connect failed; retry in 3s
+21:52:27 connect failed; retry in 3s
+21:52:30 connect failed; retry in 3s
+21:52:33 connect failed; retry in 3s
+21:52:36 connect failed; retry in 3s
+21:52:39 connect failed; retry in 3s
+21:52:42 connect failed; retry in 3s
+21:52:45 connect failed; retry in 3s
+21:52:48 connect failed; retry in 3s
+21:52:51 connect failed; retry in 3s
+21:52:54 connect failed; retry in 3s
+21:52:57 connect failed; retry in 3s
+21:53:00 connect failed; retry in 3s
+21:53:03 connect failed; retry in 3s
+21:53:06 connect failed; retry in 3s
+21:53:09 connect failed; retry in 3s
+21:53:12 connect failed; retry in 3s
+21:53:15 connect failed; retry in 3s
+21:53:18 connect failed; retry in 3s
+21:53:21 connect failed; retry in 3s
+21:53:24 connect failed; retry in 3s
+21:53:27 connect failed; retry in 3s
+21:53:30 connect failed; retry in 3s
+21:53:33 connect failed; retry in 3s
+21:53:36 connect failed; retry in 3s
+21:53:39 connect failed; retry in 3s
+21:53:42 connect failed; retry in 3s
+21:53:45 connect failed; retry in 3s
+21:53:48 connect failed; retry in 3s
+21:53:51 connect failed; retry in 3s
+21:53:54 connect failed; retry in 3s
+21:53:57 connect failed; retry in 3s
+21:54:00 connect failed; retry in 3s
+21:54:03 connect failed; retry in 3s
+21:54:06 connect failed; retry in 3s
+21:54:09 connect failed; retry in 3s
+21:54:12 connect failed; retry in 3s
+21:54:15 connect failed; retry in 3s
+21:54:18 connect failed; retry in 3s
+21:54:21 connect failed; retry in 3s
+21:54:24 connect failed; retry in 3s
+21:54:27 connect failed; retry in 3s
+21:54:30 connect failed; retry in 3s
+21:54:33 connect failed; retry in 3s
+21:54:36 connect failed; retry in 3s
+21:54:39 connect failed; retry in 3s
+21:54:42 connect failed; retry in 3s
+21:54:45 connect failed; retry in 3s
+21:54:48 connect failed; retry in 3s
+21:54:51 connect failed; retry in 3s
+21:54:54 connect failed; retry in 3s
+21:54:57 connect failed; retry in 3s
+21:55:01 connect failed; retry in 3s
+21:55:04 connect failed; retry in 3s
+21:55:07 connect failed; retry in 3s
+21:55:10 connect failed; retry in 3s
+21:55:13 connect failed; retry in 3s
+21:55:16 connect failed; retry in 3s
+21:55:19 connect failed; retry in 3s
+21:55:22 connect failed; retry in 3s
+21:55:25 connect failed; retry in 3s
+21:55:28 connect failed; retry in 3s
+21:55:31 connect failed; retry in 3s
+21:55:34 connect failed; retry in 3s
+21:55:37 connect failed; retry in 3s
+21:55:40 connect failed; retry in 3s
+21:55:43 connect failed; retry in 3s
+21:55:46 connect failed; retry in 3s
+21:55:49 connect failed; retry in 3s
+21:55:52 connect failed; retry in 3s
+21:55:55 connect failed; retry in 3s
+21:55:58 connect failed; retry in 3s
+21:56:01 connect failed; retry in 3s
+21:56:04 connect failed; retry in 3s
+21:56:07 connect failed; retry in 3s
+21:56:10 connect failed; retry in 3s
+21:56:13 connect failed; retry in 3s
+21:56:16 connect failed; retry in 3s
+21:56:19 connect failed; retry in 3s
+21:56:22 connect failed; retry in 3s
+21:56:25 connect failed; retry in 3s
+21:56:28 connect failed; retry in 3s
+21:56:31 connect failed; retry in 3s
+21:56:34 connect failed; retry in 3s
+21:56:37 connect failed; retry in 3s
+21:56:40 connect failed; retry in 3s
+21:56:43 connect failed; retry in 3s
+21:56:46 connect failed; retry in 3s
+21:56:49 connect failed; retry in 3s
+21:56:52 connect failed; retry in 3s
+21:56:55 connect failed; retry in 3s
+21:56:58 connect failed; retry in 3s
+21:57:01 connect failed; retry in 3s
+21:57:04 connect failed; retry in 3s
+21:57:07 connect failed; retry in 3s
+21:57:10 connect failed; retry in 3s
+21:57:13 connect failed; retry in 3s
+21:57:16 connect failed; retry in 3s
+21:57:19 connect failed; retry in 3s
+21:57:22 connect failed; retry in 3s
+21:57:25 connect failed; retry in 3s
+21:57:28 connect failed; retry in 3s
+21:57:31 connect failed; retry in 3s
+21:57:34 connect failed; retry in 3s
+21:57:37 connect failed; retry in 3s
+21:57:40 connect failed; retry in 3s
+21:57:43 connect failed; retry in 3s
+21:57:46 connect failed; retry in 3s
+21:57:49 connect failed; retry in 3s
+21:57:52 connect failed; retry in 3s
+21:57:55 connect failed; retry in 3s
+21:57:58 connect failed; retry in 3s
+21:58:01 connect failed; retry in 3s
+21:58:04 connect failed; retry in 3s
+21:58:07 connect failed; retry in 3s
+21:58:10 connect failed; retry in 3s
+21:58:13 connect failed; retry in 3s
+21:58:16 connect failed; retry in 3s
+21:58:19 connect failed; retry in 3s
+21:58:22 connect failed; retry in 3s
+21:58:26 connect failed; retry in 3s
+21:58:29 connect failed; retry in 3s
+21:58:32 connect failed; retry in 3s
+21:58:35 connect failed; retry in 3s
+21:58:38 connect failed; retry in 3s
+21:58:41 connect failed; retry in 3s
+21:58:44 connect failed; retry in 3s
+21:58:47 connect failed; retry in 3s
+21:58:50 connect failed; retry in 3s
+21:58:53 connect failed; retry in 3s
+21:58:56 connect failed; retry in 3s
+21:58:59 connect failed; retry in 3s
+21:59:02 connect failed; retry in 3s
+21:59:05 connect failed; retry in 3s
+21:59:08 connect failed; retry in 3s
+21:59:11 connect failed; retry in 3s
+21:59:14 connect failed; retry in 3s
+21:59:17 connect failed; retry in 3s
+21:59:20 connect failed; retry in 3s
+21:59:23 connect failed; retry in 3s
+21:59:26 connect failed; retry in 3s
+21:59:29 connect failed; retry in 3s
+21:59:32 connect failed; retry in 3s
+21:59:35 connect failed; retry in 3s
+21:59:38 connect failed; retry in 3s
+21:59:41 connect failed; retry in 3s
+21:59:44 connect failed; retry in 3s
+21:59:47 connect failed; retry in 3s
+21:59:50 connect failed; retry in 3s
+21:59:53 connect failed; retry in 3s
+21:59:56 connect failed; retry in 3s
+21:59:59 connect failed; retry in 3s
+22:00:02 connect failed; retry in 3s
+22:00:05 connect failed; retry in 3s
+22:00:08 connect failed; retry in 3s
+22:00:11 connect failed; retry in 3s
+22:00:14 connect failed; retry in 3s
+22:00:17 connect failed; retry in 3s
+22:00:20 connect failed; retry in 3s
+22:00:23 connect failed; retry in 3s
+22:00:26 connect failed; retry in 3s
+22:00:29 connect failed; retry in 3s
+22:00:32 connect failed; retry in 3s
+22:00:35 connect failed; retry in 3s
+22:00:38 connect failed; retry in 3s
+22:00:41 connect failed; retry in 3s
+22:00:44 connect failed; retry in 3s
+22:00:47 connect failed; retry in 3s
+22:00:50 connect failed; retry in 3s
+22:00:53 connect failed; retry in 3s
+22:00:56 connect failed; retry in 3s
+22:00:59 connect failed; retry in 3s
+22:01:02 connect failed; retry in 3s
+22:01:05 connect failed; retry in 3s
+22:01:08 connect failed; retry in 3s
+22:01:11 connect failed; retry in 3s
+22:01:14 connect failed; retry in 3s
+22:01:17 connect failed; retry in 3s
+22:01:20 connect failed; retry in 3s
+22:01:23 connect failed; retry in 3s
+22:01:26 connect failed; retry in 3s
+22:01:29 connect failed; retry in 3s
+22:01:32 connect failed; retry in 3s
+22:01:35 connect failed; retry in 3s
+22:01:38 connect failed; retry in 3s
+22:01:41 connect failed; retry in 3s
+22:01:45 connect failed; retry in 3s
+22:01:48 connect failed; retry in 3s
+22:01:51 connect failed; retry in 3s
+22:01:54 connect failed; retry in 3s
+22:01:57 connect failed; retry in 3s
+22:02:00 connect failed; retry in 3s
+22:02:03 connect failed; retry in 3s
+22:02:06 connect failed; retry in 3s
+22:02:09 connect failed; retry in 3s
+22:02:12 connect failed; retry in 3s
+22:02:15 connect failed; retry in 3s
+22:02:20 START op=0x9521 params=0,p start=0x520631 end=0xFFFFFFFF
+22:02:20 connect failed; retry in 3s
+22:02:24 connect failed; retry in 3s
+22:02:27 connect failed; retry in 3s
+22:02:30 connect failed; retry in 3s
+22:02:33 connect failed; retry in 3s
+22:02:36 connect failed; retry in 3s
+22:02:39 connect failed; retry in 3s
+22:02:42 connect failed; retry in 3s
+22:02:45 connect failed; retry in 3s
+22:02:48 connect failed; retry in 3s
+22:02:51 connect failed; retry in 3s
+22:02:54 connect failed; retry in 3s
+22:02:57 connect failed; retry in 3s
+22:03:00 connect failed; retry in 3s
+22:03:03 connect failed; retry in 3s
+22:03:06 connect failed; retry in 3s
+22:03:09 connect failed; retry in 3s
+22:03:12 connect failed; retry in 3s
+22:03:15 connect failed; retry in 3s
+22:03:18 connect failed; retry in 3s
+22:03:21 connect failed; retry in 3s
+22:03:24 connect failed; retry in 3s
+22:03:27 connect failed; retry in 3s
+22:03:30 connect failed; retry in 3s
+22:03:33 connect failed; retry in 3s
+22:03:36 connect failed; retry in 3s
+22:03:39 connect failed; retry in 3s
+22:03:42 connect failed; retry in 3s
+22:03:45 connect failed; retry in 3s
+22:03:48 connect failed; retry in 3s
+22:03:51 connect failed; retry in 3s
+22:03:54 connect failed; retry in 3s
+22:03:57 connect failed; retry in 3s
+22:04:00 connect failed; retry in 3s
+22:04:03 connect failed; retry in 3s
+22:04:06 connect failed; retry in 3s
+22:04:09 connect failed; retry in 3s
+22:04:12 connect failed; retry in 3s
+22:04:15 connect failed; retry in 3s
+22:04:18 connect failed; retry in 3s
+22:04:21 connect failed; retry in 3s
+22:04:24 connect failed; retry in 3s
+22:04:27 connect failed; retry in 3s
+22:04:30 connect failed; retry in 3s
+22:04:33 connect failed; retry in 3s
+22:04:36 connect failed; retry in 3s
+22:04:39 connect failed; retry in 3s
+22:04:42 connect failed; retry in 3s
+22:04:45 connect failed; retry in 3s
+22:04:48 connect failed; retry in 3s
+22:04:51 connect failed; retry in 3s
+22:04:54 connect failed; retry in 3s
+22:04:57 connect failed; retry in 3s
+22:05:00 connect failed; retry in 3s
+22:05:03 connect failed; retry in 3s
+22:05:06 connect failed; retry in 3s
+22:05:09 connect failed; retry in 3s
+22:05:13 connect failed; retry in 3s
+22:05:16 connect failed; retry in 3s
+22:05:19 connect failed; retry in 3s
+22:05:22 connect failed; retry in 3s
+22:05:25 connect failed; retry in 3s
+22:05:28 connect failed; retry in 3s
+22:05:31 connect failed; retry in 3s
+22:05:34 connect failed; retry in 3s
+22:05:37 connect failed; retry in 3s
+22:05:40 connect failed; retry in 3s
+22:05:43 connect failed; retry in 3s
+22:05:46 connect failed; retry in 3s
+22:05:49 connect failed; retry in 3s
+22:05:52 connect failed; retry in 3s
+22:05:55 connect failed; retry in 3s
+22:05:58 connect failed; retry in 3s
+22:06:01 connect failed; retry in 3s
+22:06:04 connect failed; retry in 3s
+22:06:07 connect failed; retry in 3s
+22:06:10 connect failed; retry in 3s
+22:06:13 connect failed; retry in 3s
+22:06:16 connect failed; retry in 3s
+22:06:19 connect failed; retry in 3s
+22:06:22 connect failed; retry in 3s
+22:06:25 connect failed; retry in 3s
+22:06:28 connect failed; retry in 3s
+22:06:31 connect failed; retry in 3s
+22:06:34 connect failed; retry in 3s
+22:06:37 connect failed; retry in 3s
+22:06:40 connect failed; retry in 3s
+22:06:43 connect failed; retry in 3s
+22:06:46 connect failed; retry in 3s
+22:06:49 connect failed; retry in 3s
+22:06:52 connect failed; retry in 3s
+22:06:55 connect failed; retry in 3s
+22:06:58 connect failed; retry in 3s
+22:07:02 connect failed; retry in 3s
+22:07:05 connect failed; retry in 3s
+22:07:08 connect failed; retry in 3s
+22:07:11 connect failed; retry in 3s
+22:07:14 connect failed; retry in 3s
+22:07:17 connect failed; retry in 3s
+22:07:20 connect failed; retry in 3s
+22:07:23 connect failed; retry in 3s
+22:07:26 connect failed; retry in 3s
+22:07:29 connect failed; retry in 3s
+22:07:32 connect failed; retry in 3s
+22:07:35 connect failed; retry in 3s
+22:07:38 connect failed; retry in 3s
+22:07:41 connect failed; retry in 3s
+22:07:44 connect failed; retry in 3s
+22:07:47 connect failed; retry in 3s
+22:07:50 connect failed; retry in 3s
+22:07:53 connect failed; retry in 3s
+22:07:56 connect failed; retry in 3s
+22:07:59 connect failed; retry in 3s
+22:08:02 connect failed; retry in 3s
+22:08:05 connect failed; retry in 3s
+22:08:08 connect failed; retry in 3s
+22:08:11 connect failed; retry in 3s
+22:08:14 connect failed; retry in 3s
+22:08:17 connect failed; retry in 3s
+22:08:20 connect failed; retry in 3s
+22:08:23 connect failed; retry in 3s
+22:08:26 connect failed; retry in 3s
+22:08:29 connect failed; retry in 3s
+22:08:32 connect failed; retry in 3s
+22:08:35 connect failed; retry in 3s
+22:08:38 connect failed; retry in 3s
+22:08:41 connect failed; retry in 3s
+22:08:44 connect failed; retry in 3s
+22:08:47 connect failed; retry in 3s
+22:08:50 connect failed; retry in 3s
+22:08:53 connect failed; retry in 3s
+22:08:56 connect failed; retry in 3s
+22:08:59 connect failed; retry in 3s
+22:09:03 connect failed; retry in 3s
+22:09:06 connect failed; retry in 3s
+22:09:09 connect failed; retry in 3s
+22:09:12 connect failed; retry in 3s
+22:09:15 connect failed; retry in 3s
+22:09:18 connect failed; retry in 3s
+22:09:21 connect failed; retry in 3s
+22:09:24 connect failed; retry in 3s
+22:09:27 connect failed; retry in 3s
+22:09:30 connect failed; retry in 3s
+22:09:33 connect failed; retry in 3s
+22:09:36 connect failed; retry in 3s
+22:09:39 connect failed; retry in 3s
+22:09:42 connect failed; retry in 3s
+22:09:45 connect failed; retry in 3s
+22:09:48 connect failed; retry in 3s
+22:09:51 connect failed; retry in 3s
+22:09:54 connect failed; retry in 3s
+22:09:57 connect failed; retry in 3s
+22:10:00 connect failed; retry in 3s
+22:10:03 connect failed; retry in 3s
+22:10:06 connect failed; retry in 3s
+22:10:09 connect failed; retry in 3s
+22:10:12 connect failed; retry in 3s
+22:10:15 connect failed; retry in 3s
+22:10:18 connect failed; retry in 3s
+22:10:21 connect failed; retry in 3s
+22:10:24 connect failed; retry in 3s
+22:10:27 connect failed; retry in 3s
+22:10:30 connect failed; retry in 3s
+22:10:33 connect failed; retry in 3s
+22:10:36 connect failed; retry in 3s
+22:10:39 connect failed; retry in 3s
+22:10:42 connect failed; retry in 3s
+22:10:45 connect failed; retry in 3s
+22:10:48 connect failed; retry in 3s
+22:10:51 connect failed; retry in 3s
+22:10:55 connect failed; retry in 3s
+22:10:58 connect failed; retry in 3s
+22:11:01 connect failed; retry in 3s
+22:11:04 connect failed; retry in 3s
+22:11:07 connect failed; retry in 3s
+22:11:10 connect failed; retry in 3s
+22:11:13 connect failed; retry in 3s
+22:11:16 connect failed; retry in 3s
+22:11:19 connect failed; retry in 3s
+22:11:22 connect failed; retry in 3s
+22:11:25 connect failed; retry in 3s
+22:11:28 connect failed; retry in 3s
+22:11:31 connect failed; retry in 3s
+22:11:34 connect failed; retry in 3s
+22:11:37 connect failed; retry in 3s
+22:11:40 connect failed; retry in 3s
+22:11:43 connect failed; retry in 3s
+22:11:46 connect failed; retry in 3s
+22:11:49 connect failed; retry in 3s
+22:11:52 connect failed; retry in 3s
+22:11:55 connect failed; retry in 3s
+22:11:58 connect failed; retry in 3s
+22:12:01 connect failed; retry in 3s
+22:12:04 connect failed; retry in 3s
+22:12:07 connect failed; retry in 3s
+22:12:10 connect failed; retry in 3s
+22:12:13 connect failed; retry in 3s
+22:12:16 connect failed; retry in 3s
+22:12:19 connect failed; retry in 3s
+22:12:22 connect failed; retry in 3s
+22:12:25 connect failed; retry in 3s
+22:12:28 connect failed; retry in 3s
+22:12:31 connect failed; retry in 3s
+22:12:34 connect failed; retry in 3s
+22:12:37 connect failed; retry in 3s
+22:12:40 connect failed; retry in 3s
+22:12:43 connect failed; retry in 3s
+22:12:46 connect failed; retry in 3s
+22:12:49 connect failed; retry in 3s
+22:12:52 connect failed; retry in 3s
+22:12:55 connect failed; retry in 3s
+22:12:58 connect failed; retry in 3s
+22:13:01 connect failed; retry in 3s
+22:13:04 connect failed; retry in 3s
+22:13:07 connect failed; retry in 3s
+22:13:10 connect failed; retry in 3s
+22:13:13 connect failed; retry in 3s
+22:13:17 connect failed; retry in 3s
+22:13:20 connect failed; retry in 3s
+22:13:23 connect failed; retry in 3s
+22:13:26 connect failed; retry in 3s
+22:13:29 connect failed; retry in 3s
+22:13:32 connect failed; retry in 3s
+22:13:35 connect failed; retry in 3s
+22:13:38 connect failed; retry in 3s
+22:13:41 connect failed; retry in 3s
+22:13:44 connect failed; retry in 3s
+22:13:47 connect failed; retry in 3s
+22:13:50 connect failed; retry in 3s
+22:13:53 connect failed; retry in 3s
+22:13:56 connect failed; retry in 3s
+22:13:59 connect failed; retry in 3s
+22:14:02 connect failed; retry in 3s
+22:14:05 connect failed; retry in 3s
+22:14:08 connect failed; retry in 3s
+22:14:11 connect failed; retry in 3s
+22:14:14 connect failed; retry in 3s
+22:14:17 connect failed; retry in 3s
+22:14:20 connect failed; retry in 3s
+22:14:23 connect failed; retry in 3s
+22:14:26 connect failed; retry in 3s
+22:14:29 connect failed; retry in 3s
+22:14:32 connect failed; retry in 3s
+22:14:35 connect failed; retry in 3s
+22:14:38 connect failed; retry in 3s
+22:14:41 connect failed; retry in 3s
+22:14:44 connect failed; retry in 3s
+22:14:47 connect failed; retry in 3s
+22:14:50 connect failed; retry in 3s
+22:14:53 connect failed; retry in 3s
+22:14:56 connect failed; retry in 3s
+22:14:59 connect failed; retry in 3s
+22:15:02 connect failed; retry in 3s
+22:15:05 connect failed; retry in 3s
+22:15:08 connect failed; retry in 3s
+22:15:11 connect failed; retry in 3s
+22:15:14 connect failed; retry in 3s
+22:15:17 connect failed; retry in 3s
+22:15:20 connect failed; retry in 3s
+22:15:23 connect failed; retry in 3s
+22:15:26 connect failed; retry in 3s
+22:15:29 connect failed; retry in 3s
+22:15:32 connect failed; retry in 3s
+22:15:35 connect failed; retry in 3s
+22:15:38 connect failed; retry in 3s
+22:15:41 connect failed; retry in 3s
+22:15:44 connect failed; retry in 3s
+22:15:47 connect failed; retry in 3s
+22:15:50 connect failed; retry in 3s
+22:15:53 connect failed; retry in 3s
+22:15:56 connect failed; retry in 3s
+22:15:59 connect failed; retry in 3s
+22:16:02 connect failed; retry in 3s
+22:16:05 connect failed; retry in 3s
+22:16:09 connect failed; retry in 3s
+22:16:12 connect failed; retry in 3s
+22:16:15 connect failed; retry in 3s
+22:16:18 connect failed; retry in 3s
+22:16:21 connect failed; retry in 3s
+22:16:24 connect failed; retry in 3s
+22:16:27 connect failed; retry in 3s
+22:16:30 connect failed; retry in 3s
+22:16:33 connect failed; retry in 3s
+22:16:36 connect failed; retry in 3s
+22:16:39 connect failed; retry in 3s
+22:16:42 connect failed; retry in 3s
+22:16:45 connect failed; retry in 3s
+22:16:48 connect failed; retry in 3s
+22:16:51 connect failed; retry in 3s
+22:16:54 connect failed; retry in 3s
+22:16:57 connect failed; retry in 3s
+22:17:00 connect failed; retry in 3s
+22:17:03 connect failed; retry in 3s
+22:17:06 connect failed; retry in 3s
+22:17:09 connect failed; retry in 3s
+22:17:12 connect failed; retry in 3s
+22:17:15 connect failed; retry in 3s
+22:17:18 connect failed; retry in 3s
+22:17:21 connect failed; retry in 3s
+22:17:24 connect failed; retry in 3s
+22:17:27 connect failed; retry in 3s
+22:17:30 connect failed; retry in 3s
+22:17:33 connect failed; retry in 3s
+22:17:36 connect failed; retry in 3s
+22:17:39 connect failed; retry in 3s
+22:17:42 connect failed; retry in 3s
+22:17:45 connect failed; retry in 3s
+22:17:48 connect failed; retry in 3s
+22:17:51 connect failed; retry in 3s
+22:17:54 connect failed; retry in 3s
+22:17:57 connect failed; retry in 3s
+22:18:00 connect failed; retry in 3s
+22:18:03 connect failed; retry in 3s
+22:18:06 connect failed; retry in 3s
+22:18:09 connect failed; retry in 3s
+22:18:12 connect failed; retry in 3s
+22:18:15 connect failed; retry in 3s
+22:18:18 connect failed; retry in 3s
+22:18:21 connect failed; retry in 3s
+22:18:24 connect failed; retry in 3s
+22:18:27 connect failed; retry in 3s
+22:18:30 connect failed; retry in 3s
+22:18:33 connect failed; retry in 3s
+22:18:36 connect failed; retry in 3s
+22:18:39 connect failed; retry in 3s
+22:18:42 connect failed; retry in 3s
+22:18:45 connect failed; retry in 3s
+22:18:48 connect failed; retry in 3s
+22:18:51 connect failed; retry in 3s
+22:18:54 connect failed; retry in 3s
+22:18:57 connect failed; retry in 3s
+22:19:00 connect failed; retry in 3s
+22:19:03 connect failed; retry in 3s
+22:19:07 connect failed; retry in 3s
+22:19:10 connect failed; retry in 3s
+22:19:13 connect failed; retry in 3s
+22:19:16 connect failed; retry in 3s
+22:19:19 connect failed; retry in 3s
+22:19:22 connect failed; retry in 3s
+22:19:25 connect failed; retry in 3s
+22:19:28 connect failed; retry in 3s
+22:19:31 connect failed; retry in 3s
+22:19:34 connect failed; retry in 3s
+22:19:37 connect failed; retry in 3s
+22:19:40 connect failed; retry in 3s
+22:19:43 connect failed; retry in 3s
+22:19:46 connect failed; retry in 3s
+22:19:49 connect failed; retry in 3s
+22:19:52 connect failed; retry in 3s
+22:19:55 connect failed; retry in 3s
+22:19:58 connect failed; retry in 3s
+22:20:01 connect failed; retry in 3s
+22:20:04 connect failed; retry in 3s
+22:20:07 connect failed; retry in 3s
+22:20:10 connect failed; retry in 3s
+22:20:13 connect failed; retry in 3s
+22:20:16 connect failed; retry in 3s
+22:20:19 connect failed; retry in 3s
+22:20:22 connect failed; retry in 3s
+22:20:25 connect failed; retry in 3s
+22:20:28 connect failed; retry in 3s
+22:20:31 connect failed; retry in 3s
+22:20:34 connect failed; retry in 3s
+22:20:37 connect failed; retry in 3s
+22:20:40 connect failed; retry in 3s
+22:20:43 connect failed; retry in 3s
+22:20:46 connect failed; retry in 3s
+22:20:49 connect failed; retry in 3s
+22:20:52 connect failed; retry in 3s
+22:20:55 connect failed; retry in 3s
+22:20:58 connect failed; retry in 3s
+22:21:01 connect failed; retry in 3s
+22:21:04 connect failed; retry in 3s
+22:21:07 connect failed; retry in 3s
+22:21:10 connect failed; retry in 3s
+22:21:13 connect failed; retry in 3s
+22:21:16 connect failed; retry in 3s
+22:21:19 connect failed; retry in 3s
+22:21:22 connect failed; retry in 3s
+22:21:25 connect failed; retry in 3s
+22:21:28 connect failed; retry in 3s
+22:21:31 connect failed; retry in 3s
+22:21:34 connect failed; retry in 3s
+22:21:37 connect failed; retry in 3s
+22:21:40 connect failed; retry in 3s
+22:21:43 connect failed; retry in 3s
+22:21:46 connect failed; retry in 3s
+22:21:49 connect failed; retry in 3s
+22:21:52 connect failed; retry in 3s
+22:21:55 connect failed; retry in 3s
+22:21:58 connect failed; retry in 3s
+22:22:01 connect failed; retry in 3s
+22:22:04 connect failed; retry in 3s
+22:22:08 connect failed; retry in 3s
+22:22:11 connect failed; retry in 3s
+22:22:14 connect failed; retry in 3s
+22:22:17 connect failed; retry in 3s
+22:22:20 connect failed; retry in 3s
+22:22:23 connect failed; retry in 3s
+22:22:26 connect failed; retry in 3s
+22:22:29 connect failed; retry in 3s
+22:22:32 connect failed; retry in 3s
+22:22:35 connect failed; retry in 3s
+22:22:38 connect failed; retry in 3s
+22:22:41 connect failed; retry in 3s
+22:22:44 connect failed; retry in 3s
+22:22:47 connect failed; retry in 3s
+22:22:50 connect failed; retry in 3s
+22:22:53 connect failed; retry in 3s
+22:22:56 connect failed; retry in 3s
+22:22:59 connect failed; retry in 3s
+22:23:02 connect failed; retry in 3s
+22:23:05 connect failed; retry in 3s
+22:23:08 connect failed; retry in 3s
+22:23:11 connect failed; retry in 3s
+22:23:14 connect failed; retry in 3s
+22:23:17 connect failed; retry in 3s
+22:23:20 connect failed; retry in 3s
+22:23:23 connect failed; retry in 3s
+22:23:26 connect failed; retry in 3s
+22:23:29 connect failed; retry in 3s
+22:23:32 connect failed; retry in 3s
+22:23:35 connect failed; retry in 3s
+22:23:38 connect failed; retry in 3s
+22:23:41 connect failed; retry in 3s
+22:23:44 connect failed; retry in 3s
+22:23:47 connect failed; retry in 3s
+22:23:50 connect failed; retry in 3s
+22:23:53 connect failed; retry in 3s
+22:23:56 connect failed; retry in 3s
+22:23:59 connect failed; retry in 3s
+22:24:02 connect failed; retry in 3s
+22:24:05 connect failed; retry in 3s
+22:24:08 connect failed; retry in 3s
+22:24:11 connect failed; retry in 3s
+22:24:14 connect failed; retry in 3s
+22:24:17 connect failed; retry in 3s
+22:24:20 connect failed; retry in 3s
+22:24:23 connect failed; retry in 3s
+22:24:26 connect failed; retry in 3s
+22:24:29 connect failed; retry in 3s
+22:24:32 connect failed; retry in 3s
+22:24:35 connect failed; retry in 3s
+22:24:38 connect failed; retry in 3s
+22:24:41 connect failed; retry in 3s
+22:24:44 connect failed; retry in 3s
+22:24:47 connect failed; retry in 3s
+22:24:50 connect failed; retry in 3s
+22:24:53 connect failed; retry in 3s
+22:24:56 connect failed; retry in 3s
+22:24:59 connect failed; retry in 3s
+22:25:02 connect failed; retry in 3s
+22:25:05 connect failed; retry in 3s
+22:25:08 connect failed; retry in 3s
+22:25:11 connect failed; retry in 3s
+22:25:15 connect failed; retry in 3s
+22:25:18 connect failed; retry in 3s
+22:25:21 connect failed; retry in 3s
+22:25:24 connect failed; retry in 3s
+22:25:27 connect failed; retry in 3s
+22:25:30 connect failed; retry in 3s
+22:25:33 connect failed; retry in 3s
+22:25:36 connect failed; retry in 3s
+22:25:39 connect failed; retry in 3s
+22:25:42 connect failed; retry in 3s
+22:25:45 connect failed; retry in 3s
+22:25:48 connect failed; retry in 3s
+22:25:51 connect failed; retry in 3s
+22:25:54 connect failed; retry in 3s
+22:25:57 connect failed; retry in 3s
+22:26:00 connect failed; retry in 3s
+22:26:03 connect failed; retry in 3s
+22:26:06 connect failed; retry in 3s
+22:26:09 connect failed; retry in 3s
+22:26:12 connect failed; retry in 3s
+22:26:15 connect failed; retry in 3s
+22:26:18 connect failed; retry in 3s
+22:26:21 connect failed; retry in 3s
+22:26:24 connect failed; retry in 3s
+22:26:27 connect failed; retry in 3s
+22:26:30 connect failed; retry in 3s
+22:26:33 connect failed; retry in 3s
+22:26:36 connect failed; retry in 3s
+22:26:39 connect failed; retry in 3s
+22:26:42 connect failed; retry in 3s
+22:26:45 connect failed; retry in 3s
+22:26:48 connect failed; retry in 3s
+22:26:51 connect failed; retry in 3s
+22:26:54 connect failed; retry in 3s
+22:26:57 connect failed; retry in 3s
+22:27:00 connect failed; retry in 3s
+22:27:03 connect failed; retry in 3s
+22:27:06 connect failed; retry in 3s
+22:27:09 connect failed; retry in 3s
+22:27:12 connect failed; retry in 3s
+22:27:15 connect failed; retry in 3s
+22:27:18 connect failed; retry in 3s
+22:27:21 connect failed; retry in 3s
+22:27:24 connect failed; retry in 3s
+22:27:27 connect failed; retry in 3s
+22:27:30 connect failed; retry in 3s
+22:27:33 connect failed; retry in 3s
+22:27:36 connect failed; retry in 3s
+22:27:39 connect failed; retry in 3s
+22:27:42 connect failed; retry in 3s
+22:27:45 connect failed; retry in 3s
+22:27:48 connect failed; retry in 3s
+22:27:51 connect failed; retry in 3s
+22:27:54 connect failed; retry in 3s
+22:27:57 connect failed; retry in 3s
+22:28:00 connect failed; retry in 3s
+22:28:03 connect failed; retry in 3s
+22:28:06 connect failed; retry in 3s
+22:28:09 connect failed; retry in 3s
+22:28:13 connect failed; retry in 3s
+22:28:16 connect failed; retry in 3s
+22:28:19 connect failed; retry in 3s
+22:28:22 connect failed; retry in 3s
+22:28:25 connect failed; retry in 3s
+22:28:28 connect failed; retry in 3s
+22:28:31 connect failed; retry in 3s
+22:28:34 connect failed; retry in 3s
+22:28:37 connect failed; retry in 3s
+22:28:40 connect failed; retry in 3s
+22:28:43 connect failed; retry in 3s
+22:28:46 connect failed; retry in 3s
+22:28:49 connect failed; retry in 3s
+22:28:52 connect failed; retry in 3s
+22:28:55 connect failed; retry in 3s
+22:28:58 connect failed; retry in 3s
+22:29:01 connect failed; retry in 3s
+22:29:04 connect failed; retry in 3s
+22:29:07 connect failed; retry in 3s
+22:29:10 connect failed; retry in 3s
+22:29:13 connect failed; retry in 3s
+22:29:16 connect failed; retry in 3s
+22:29:19 connect failed; retry in 3s
+22:29:22 connect failed; retry in 3s
+22:29:25 connect failed; retry in 3s
+22:29:28 connect failed; retry in 3s
+22:29:31 connect failed; retry in 3s
+22:29:34 connect failed; retry in 3s
+22:29:37 connect failed; retry in 3s
+22:29:40 connect failed; retry in 3s
+22:29:43 connect failed; retry in 3s
+22:29:46 connect failed; retry in 3s
+22:29:49 connect failed; retry in 3s
+22:29:52 connect failed; retry in 3s
+22:29:55 connect failed; retry in 3s
+22:29:58 connect failed; retry in 3s
+22:30:01 connect failed; retry in 3s
+22:30:04 connect failed; retry in 3s
+22:30:07 connect failed; retry in 3s
+22:30:10 connect failed; retry in 3s
+22:30:13 connect failed; retry in 3s
+22:30:16 connect failed; retry in 3s
+22:30:19 connect failed; retry in 3s
+22:30:22 connect failed; retry in 3s
+22:30:25 connect failed; retry in 3s
+22:30:28 connect failed; retry in 3s
+22:30:31 connect failed; retry in 3s
+22:30:34 connect failed; retry in 3s
+22:30:37 connect failed; retry in 3s
+22:30:40 connect failed; retry in 3s
+22:30:43 connect failed; retry in 3s
+22:30:46 connect failed; retry in 3s
+22:30:49 connect failed; retry in 3s
+22:30:52 connect failed; retry in 3s
+22:30:56 connect failed; retry in 3s
+22:30:59 connect failed; retry in 3s
+22:31:02 connect failed; retry in 3s
+22:31:05 connect failed; retry in 3s
+22:31:08 connect failed; retry in 3s
+22:31:11 connect failed; retry in 3s
+22:31:14 connect failed; retry in 3s
+22:31:17 connect failed; retry in 3s
+22:31:20 connect failed; retry in 3s
+22:31:23 connect failed; retry in 3s
+22:31:26 connect failed; retry in 3s
+22:31:29 connect failed; retry in 3s
+22:31:32 connect failed; retry in 3s
+22:31:35 connect failed; retry in 3s
+22:31:38 connect failed; retry in 3s
+22:31:41 connect failed; retry in 3s
+22:31:44 connect failed; retry in 3s
+22:31:47 connect failed; retry in 3s
+22:31:50 connect failed; retry in 3s
+22:31:53 connect failed; retry in 3s
+22:31:56 connect failed; retry in 3s
+22:31:59 connect failed; retry in 3s
+22:32:02 connect failed; retry in 3s
+22:32:05 connect failed; retry in 3s
+22:32:08 connect failed; retry in 3s
+22:32:11 connect failed; retry in 3s
+22:32:14 connect failed; retry in 3s
+22:32:17 connect failed; retry in 3s
+22:32:20 connect failed; retry in 3s
+22:32:23 connect failed; retry in 3s
+22:32:26 connect failed; retry in 3s
+22:32:29 connect failed; retry in 3s
+22:32:32 connect failed; retry in 3s
+22:32:35 connect failed; retry in 3s
+22:32:38 connect failed; retry in 3s
+22:32:41 connect failed; retry in 3s
+22:32:44 connect failed; retry in 3s
+22:32:47 connect failed; retry in 3s
+22:32:50 connect failed; retry in 3s
+22:32:53 connect failed; retry in 3s
+22:32:56 connect failed; retry in 3s
+22:32:59 connect failed; retry in 3s
+22:33:02 connect failed; retry in 3s
+22:33:05 connect failed; retry in 3s
+22:33:08 connect failed; retry in 3s
+22:33:11 connect failed; retry in 3s
+22:33:14 connect failed; retry in 3s
+22:33:17 connect failed; retry in 3s
+22:33:20 connect failed; retry in 3s
+22:33:23 connect failed; retry in 3s
+22:33:26 connect failed; retry in 3s
+22:33:29 connect failed; retry in 3s
+22:33:32 connect failed; retry in 3s
+22:33:35 connect failed; retry in 3s
+22:33:38 connect failed; retry in 3s
+22:33:41 connect failed; retry in 3s
+22:33:44 connect failed; retry in 3s
+22:33:48 connect failed; retry in 3s
+22:33:51 connect failed; retry in 3s
+22:33:54 connect failed; retry in 3s
+22:33:57 connect failed; retry in 3s
+22:34:00 connect failed; retry in 3s
+22:34:03 connect failed; retry in 3s
+22:34:06 connect failed; retry in 3s
+22:34:09 connect failed; retry in 3s
+22:34:12 connect failed; retry in 3s
+22:34:15 connect failed; retry in 3s
+22:34:18 connect failed; retry in 3s
+22:34:21 connect failed; retry in 3s
+22:34:24 connect failed; retry in 3s
+22:34:27 connect failed; retry in 3s
+22:34:30 connect failed; retry in 3s
+22:34:33 connect failed; retry in 3s
+22:34:36 connect failed; retry in 3s
+22:34:39 connect failed; retry in 3s
+22:34:42 connect failed; retry in 3s
+22:34:45 connect failed; retry in 3s
+22:34:48 connect failed; retry in 3s
+22:34:51 connect failed; retry in 3s
+22:34:54 connect failed; retry in 3s
+22:34:57 connect failed; retry in 3s
+22:35:00 connect failed; retry in 3s
+22:35:03 connect failed; retry in 3s
+22:35:06 connect failed; retry in 3s
+22:35:09 connect failed; retry in 3s
+22:35:12 connect failed; retry in 3s
+22:35:15 connect failed; retry in 3s
+22:35:18 connect failed; retry in 3s
+22:35:21 connect failed; retry in 3s
+22:35:24 connect failed; retry in 3s
+22:35:27 connect failed; retry in 3s
+22:35:30 connect failed; retry in 3s
+22:35:33 connect failed; retry in 3s
+22:35:36 connect failed; retry in 3s
+22:35:39 connect failed; retry in 3s
+22:35:42 connect failed; retry in 3s
+22:35:45 connect failed; retry in 3s
+22:35:48 connect failed; retry in 3s
+22:35:51 connect failed; retry in 3s
+22:35:54 connect failed; retry in 3s
+22:35:57 connect failed; retry in 3s
+22:36:00 connect failed; retry in 3s
+22:36:03 connect failed; retry in 3s
+22:36:06 connect failed; retry in 3s
+22:36:09 connect failed; retry in 3s
+22:36:12 connect failed; retry in 3s
+22:36:15 connect failed; retry in 3s
+22:36:18 connect failed; retry in 3s
+22:36:21 connect failed; retry in 3s
+22:36:24 connect failed; retry in 3s
+22:36:27 connect failed; retry in 3s
+22:36:30 connect failed; retry in 3s
+22:36:33 connect failed; retry in 3s
+22:36:36 connect failed; retry in 3s
+22:36:40 connect failed; retry in 3s
+22:36:43 connect failed; retry in 3s
+22:36:46 connect failed; retry in 3s
+22:36:49 connect failed; retry in 3s
+22:36:52 connect failed; retry in 3s
+22:36:55 connect failed; retry in 3s
+22:36:58 connect failed; retry in 3s
+22:37:01 connect failed; retry in 3s
+22:37:04 connect failed; retry in 3s
+22:37:07 connect failed; retry in 3s
+22:37:10 connect failed; retry in 3s
+22:37:13 connect failed; retry in 3s
+22:37:16 connect failed; retry in 3s
+22:37:19 connect failed; retry in 3s
+22:37:22 connect failed; retry in 3s
+22:37:25 connect failed; retry in 3s
+22:37:28 connect failed; retry in 3s
+22:37:31 connect failed; retry in 3s
+22:37:34 connect failed; retry in 3s
+22:37:37 connect failed; retry in 3s
+22:37:40 connect failed; retry in 3s
+22:37:43 connect failed; retry in 3s
+22:37:46 connect failed; retry in 3s
+22:37:49 connect failed; retry in 3s
+22:37:52 connect failed; retry in 3s
+22:37:55 connect failed; retry in 3s
+22:37:58 connect failed; retry in 3s
+22:38:01 connect failed; retry in 3s
+22:38:04 connect failed; retry in 3s
+22:38:07 connect failed; retry in 3s
+22:38:10 connect failed; retry in 3s
+22:38:13 connect failed; retry in 3s
+22:38:16 connect failed; retry in 3s
+22:38:19 connect failed; retry in 3s
+22:38:22 connect failed; retry in 3s
+22:38:25 connect failed; retry in 3s
+22:38:28 connect failed; retry in 3s
+22:38:31 connect failed; retry in 3s
+22:38:34 connect failed; retry in 3s
+22:38:37 connect failed; retry in 3s
+22:38:40 connect failed; retry in 3s
+22:38:43 connect failed; retry in 3s
+22:38:46 connect failed; retry in 3s
+22:38:49 connect failed; retry in 3s
+22:38:52 connect failed; retry in 3s
+22:38:55 connect failed; retry in 3s
+22:38:58 connect failed; retry in 3s
+22:39:01 connect failed; retry in 3s
+22:39:04 connect failed; retry in 3s
+22:39:07 connect failed; retry in 3s
+22:39:10 connect failed; retry in 3s
+22:39:13 connect failed; retry in 3s
+22:39:16 connect failed; retry in 3s
+22:39:19 connect failed; retry in 3s
+22:39:22 connect failed; retry in 3s
+22:39:25 connect failed; retry in 3s
+22:39:28 connect failed; retry in 3s
+22:39:31 connect failed; retry in 3s
+22:39:34 connect failed; retry in 3s
+22:39:37 connect failed; retry in 3s
+22:39:40 connect failed; retry in 3s
+22:39:43 connect failed; retry in 3s
+22:39:46 connect failed; retry in 3s
+22:39:49 connect failed; retry in 3s
+22:39:52 connect failed; retry in 3s
+22:39:56 connect failed; retry in 3s
+22:39:59 connect failed; retry in 3s
+22:40:02 connect failed; retry in 3s
+22:40:05 connect failed; retry in 3s
+22:40:08 connect failed; retry in 3s
+22:40:11 connect failed; retry in 3s
+22:40:14 connect failed; retry in 3s
+22:40:17 connect failed; retry in 3s
+22:40:20 connect failed; retry in 3s
+22:40:23 connect failed; retry in 3s
+22:40:26 connect failed; retry in 3s
+22:40:29 connect failed; retry in 3s
+22:40:32 connect failed; retry in 3s
+22:40:35 connect failed; retry in 3s
+22:40:38 connect failed; retry in 3s
+22:40:41 connect failed; retry in 3s
+22:40:44 connect failed; retry in 3s
+22:40:47 connect failed; retry in 3s
+22:40:50 connect failed; retry in 3s
+22:40:53 connect failed; retry in 3s
+22:40:56 connect failed; retry in 3s
+22:40:59 connect failed; retry in 3s
+22:41:02 connect failed; retry in 3s
+22:41:05 connect failed; retry in 3s
+22:41:08 connect failed; retry in 3s
+22:41:11 connect failed; retry in 3s
+22:41:14 connect failed; retry in 3s
+22:41:17 connect failed; retry in 3s
+22:41:20 connect failed; retry in 3s
+22:41:23 connect failed; retry in 3s
+22:41:26 connect failed; retry in 3s
+22:41:29 connect failed; retry in 3s
+22:41:32 connect failed; retry in 3s
+22:41:35 connect failed; retry in 3s
+22:41:38 connect failed; retry in 3s
+22:41:41 connect failed; retry in 3s
+22:41:44 connect failed; retry in 3s
+22:41:47 connect failed; retry in 3s
+22:41:50 connect failed; retry in 3s
+22:41:53 connect failed; retry in 3s
+22:41:56 connect failed; retry in 3s
+22:41:59 connect failed; retry in 3s
+22:42:02 connect failed; retry in 3s
+22:42:05 connect failed; retry in 3s
+22:42:08 connect failed; retry in 3s
+22:42:11 connect failed; retry in 3s
+22:42:14 connect failed; retry in 3s
+22:42:17 connect failed; retry in 3s
+22:42:20 connect failed; retry in 3s
+22:42:23 connect failed; retry in 3s
+22:42:26 connect failed; retry in 3s
+22:42:29 connect failed; retry in 3s
+22:42:32 connect failed; retry in 3s
+22:42:35 connect failed; retry in 3s
+22:42:38 connect failed; retry in 3s
+22:42:41 connect failed; retry in 3s
+22:42:44 connect failed; retry in 3s
+22:42:47 connect failed; retry in 3s
+22:42:50 connect failed; retry in 3s
+22:42:53 connect failed; retry in 3s
+22:42:56 connect failed; retry in 3s
+22:43:00 connect failed; retry in 3s
+22:43:03 connect failed; retry in 3s
+22:43:06 connect failed; retry in 3s
+22:43:09 connect failed; retry in 3s
+22:43:12 connect failed; retry in 3s
+22:43:15 connect failed; retry in 3s
+22:43:18 connect failed; retry in 3s
+22:43:21 connect failed; retry in 3s
+22:43:24 connect failed; retry in 3s
+22:43:27 connect failed; retry in 3s
+22:43:30 connect failed; retry in 3s
+22:43:33 connect failed; retry in 3s
+22:43:36 connect failed; retry in 3s
+22:43:39 connect failed; retry in 3s
+22:43:42 connect failed; retry in 3s
+22:43:45 connect failed; retry in 3s
+22:43:48 connect failed; retry in 3s
+22:43:51 connect failed; retry in 3s
+22:43:54 connect failed; retry in 3s
+22:43:57 connect failed; retry in 3s
+22:44:00 connect failed; retry in 3s
+22:44:03 connect failed; retry in 3s
+22:44:06 connect failed; retry in 3s
+22:44:09 connect failed; retry in 3s
+22:44:12 connect failed; retry in 3s
+22:44:15 connect failed; retry in 3s
+22:44:18 connect failed; retry in 3s
+22:44:21 connect failed; retry in 3s
+22:44:24 connect failed; retry in 3s
+22:44:27 connect failed; retry in 3s
+22:44:30 connect failed; retry in 3s
+22:44:33 connect failed; retry in 3s
+22:44:36 connect failed; retry in 3s
+22:44:39 connect failed; retry in 3s
+22:44:42 connect failed; retry in 3s
+22:44:45 connect failed; retry in 3s
+22:44:48 connect failed; retry in 3s
+22:44:51 connect failed; retry in 3s
+22:44:54 connect failed; retry in 3s
+22:44:57 connect failed; retry in 3s
+22:45:00 connect failed; retry in 3s
+22:45:03 connect failed; retry in 3s
+22:45:06 connect failed; retry in 3s
+22:45:09 connect failed; retry in 3s
+22:45:12 connect failed; retry in 3s
+22:45:15 connect failed; retry in 3s
+22:45:18 connect failed; retry in 3s
+22:45:21 connect failed; retry in 3s
+22:45:24 connect failed; retry in 3s
+22:45:27 connect failed; retry in 3s
+22:45:30 connect failed; retry in 3s
+22:45:33 connect failed; retry in 3s
+22:45:36 connect failed; retry in 3s
+22:45:39 connect failed; retry in 3s
+22:45:42 connect failed; retry in 3s
+22:45:45 connect failed; retry in 3s
+22:45:48 connect failed; retry in 3s
+22:45:51 connect failed; retry in 3s
+22:45:54 connect failed; retry in 3s
+22:45:58 connect failed; retry in 3s
+22:46:01 connect failed; retry in 3s
+22:46:04 connect failed; retry in 3s
+22:46:07 connect failed; retry in 3s
+22:46:10 connect failed; retry in 3s
+22:46:13 connect failed; retry in 3s
+22:46:16 connect failed; retry in 3s
+22:46:19 connect failed; retry in 3s
+22:46:22 connect failed; retry in 3s
+22:46:25 connect failed; retry in 3s
+22:46:28 connect failed; retry in 3s
+22:46:31 connect failed; retry in 3s
+22:46:34 connect failed; retry in 3s
+22:46:37 connect failed; retry in 3s
+22:46:40 connect failed; retry in 3s
+22:46:43 connect failed; retry in 3s
+22:46:46 connect failed; retry in 3s
+22:46:49 connect failed; retry in 3s
+22:46:52 connect failed; retry in 3s
+22:46:55 connect failed; retry in 3s
+22:46:58 connect failed; retry in 3s
+22:47:01 connect failed; retry in 3s
+22:47:04 connect failed; retry in 3s
+22:47:07 connect failed; retry in 3s
+22:47:10 connect failed; retry in 3s
+22:47:13 connect failed; retry in 3s
+22:47:16 connect failed; retry in 3s
+22:47:19 connect failed; retry in 3s
+22:47:22 connect failed; retry in 3s
+22:47:25 connect failed; retry in 3s
+22:47:28 connect failed; retry in 3s
+22:47:31 connect failed; retry in 3s
+22:47:34 connect failed; retry in 3s
+22:47:37 connect failed; retry in 3s
+22:47:40 connect failed; retry in 3s
+22:47:43 connect failed; retry in 3s
+22:47:46 connect failed; retry in 3s
+22:47:49 connect failed; retry in 3s
+22:47:52 connect failed; retry in 3s
+22:47:55 connect failed; retry in 3s
+22:47:58 connect failed; retry in 3s
+22:48:01 connect failed; retry in 3s
+22:48:04 connect failed; retry in 3s
+22:48:07 connect failed; retry in 3s
+22:48:10 connect failed; retry in 3s
+22:48:13 connect failed; retry in 3s
+22:48:16 connect failed; retry in 3s
+22:48:19 connect failed; retry in 3s
+22:48:22 connect failed; retry in 3s
+22:48:25 connect failed; retry in 3s
+22:48:28 connect failed; retry in 3s
+22:48:31 connect failed; retry in 3s
+22:48:34 connect failed; retry in 3s
+22:48:37 connect failed; retry in 3s
+22:48:40 connect failed; retry in 3s
+22:48:43 connect failed; retry in 3s
+22:48:46 connect failed; retry in 3s
+22:48:49 connect failed; retry in 3s
+22:48:53 connect failed; retry in 3s
+22:48:56 connect failed; retry in 3s
+22:48:59 connect failed; retry in 3s
+22:49:02 connect failed; retry in 3s
+22:49:05 connect failed; retry in 3s
+22:49:08 connect failed; retry in 3s
+22:49:11 connect failed; retry in 3s
+22:49:14 connect failed; retry in 3s
+22:49:17 connect failed; retry in 3s
+22:49:20 connect failed; retry in 3s
+22:49:23 connect failed; retry in 3s
+22:49:26 connect failed; retry in 3s
+22:49:29 connect failed; retry in 3s
+22:49:32 connect failed; retry in 3s
+22:49:35 connect failed; retry in 3s
+22:49:38 connect failed; retry in 3s
+22:49:41 connect failed; retry in 3s
+22:49:44 connect failed; retry in 3s
+22:49:47 connect failed; retry in 3s
+22:49:50 connect failed; retry in 3s
+22:49:53 connect failed; retry in 3s
+22:49:56 connect failed; retry in 3s
+22:49:59 connect failed; retry in 3s
+22:50:02 connect failed; retry in 3s
+22:50:05 connect failed; retry in 3s
+22:50:08 connect failed; retry in 3s
+22:50:11 connect failed; retry in 3s
+22:50:14 connect failed; retry in 3s
+22:50:17 connect failed; retry in 3s
+22:50:20 connect failed; retry in 3s
+22:50:23 connect failed; retry in 3s
+22:50:26 connect failed; retry in 3s
+22:50:29 connect failed; retry in 3s
+22:50:32 connect failed; retry in 3s
+22:50:35 connect failed; retry in 3s
+22:50:38 connect failed; retry in 3s
+22:50:41 connect failed; retry in 3s
+22:50:44 connect failed; retry in 3s
+22:50:47 connect failed; retry in 3s
+22:50:50 connect failed; retry in 3s
+22:50:53 connect failed; retry in 3s
+22:50:56 connect failed; retry in 3s
+22:50:59 connect failed; retry in 3s
+22:51:02 connect failed; retry in 3s

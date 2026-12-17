@@ -1,0 +1,11 @@
+# proprietary / large binaries are intentionally NOT in this repo
+*.zip
+b1450*.bin
+a1450*.bin
+D7500_*.bin
+b1450_112_bin.bin
+key.json
+
+# python
+__pycache__/
+*.pyc
