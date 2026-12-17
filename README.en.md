@@ -1,5 +1,7 @@
 # Nikon D7500 (EXPEED 5) — Firmware Static Analysis + USB/PTP Vendor Opcode Research
 
+**English** | [中文](README.md)
+
 > 2026-12-17 · read-only on-camera probing + Ghidra static decompilation ·
 > **no firmware writing, no flashing, no camera writes**
 > Everything here comes from: the official firmware image, official SDK docs,

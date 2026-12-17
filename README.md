@@ -1,9 +1,11 @@
 # Nikon D7500 (EXPEED 5) — 固件静态分析 + USB/PTP 厂商操作码研究
 
+**中文** | [English](README.en.md)
+
 > 2026-12-17 · 真机只读探测 + Ghidra 静态反编译 · **不写固件、不刷机、不写相机**
 > 全程所有信息来自：官方固件镜像、官方 SDK 文档、公开上游资料、以及只读 PTP 探测。
 >
-> **语言 / Languages**：主文档为中文；完整反汇编过程另有英文版
+> **语言 / Languages**：英文版 **[README.en.md](README.en.md)**；完整反汇编过程另有英文版
 > [`docs/10-disassembly-process.en.md`](docs/10-disassembly-process.en.md)，
 > 目录说明中/英：[`decompiled/README.en.md`](decompiled/README.en.md)、
 > [`disassembly/README.en.md`](disassembly/README.en.md)。
