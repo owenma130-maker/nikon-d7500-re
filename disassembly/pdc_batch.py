@@ -1,13 +1,13 @@
-"""Batch pdc for the top-indegree functions, grouped by chunk to amortise r2 startup."""
+﻿"""Batch pdc for the top-indegree functions, grouped by chunk to amortise r2 startup."""
 import collections
 import json
 import re
 import subprocess
 import sys
 
-R2 = r"C:\Users\owen\cc\tools\radare2-6.2.6-w64\bin\radare2.exe"
-FUNCS = r"C:\Users\owen\cc\8\r2_funcs.json"
-OUT = r"C:\Users\owen\cc\8\pdc_top.txt"
+R2 = r"<tools>/radare2-6.2.6-w64\bin\radare2.exe"
+FUNCS = r"<work>/r2_funcs.json"
+OUT = r"<work>/pdc_top.txt"
 TOP_N = 60
 
 d = json.load(open(FUNCS))
@@ -19,10 +19,10 @@ for f in top:
     by_chunk[f["chunk"]].append(f)
 
 chunk_file = {
-    "0x%08x" % (0x10000000 + i * 0x40000): r"C:\Users\owen\cc\8\c_%02d.bin" % i
+    "0x%08x" % (0x10000000 + i * 0x40000): r"<work>/c_%02d.bin" % i
     for i in range(13)
 }
-chunk_file["0x10340000"] = r"C:\Users\owen\cc\8\a_00.bin"
+chunk_file["0x10340000"] = r"<work>/a_00.bin"
 
 lines = []
 for chunk, funcs in by_chunk.items():

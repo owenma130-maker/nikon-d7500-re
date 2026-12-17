@@ -1,12 +1,12 @@
-"""Batch pdc for top-300 functions; extract MMIO addresses and classify."""
+﻿"""Batch pdc for top-300 functions; extract MMIO addresses and classify."""
 import collections
 import json
 import re
 import subprocess
 
-R2 = r"C:\Users\owen\cc\tools\radare2-6.2.6-w64\bin\radare2.exe"
-FUNCS = r"C:\Users\owen\cc\8\r2_funcs.json"
-OUT = r"C:\Users\owen\cc\8\pdc_top300.txt"
+R2 = r"<tools>/radare2-6.2.6-w64\bin\radare2.exe"
+FUNCS = r"<work>/r2_funcs.json"
+OUT = r"<work>/pdc_top300.txt"
 TOP_N = 300
 PER_SESSION = 40
 
@@ -14,9 +14,9 @@ d = json.load(open(FUNCS))
 d.sort(key=lambda f: -f.get("indegree", 0))
 top = d[:TOP_N]
 
-chunk_file = {"0x%08x" % (0x10000000 + i * 0x40000): r"C:\Users\owen\cc\8\c_%02d.bin" % i
+chunk_file = {"0x%08x" % (0x10000000 + i * 0x40000): r"<work>/c_%02d.bin" % i
               for i in range(13)}
-chunk_file["0x10340000"] = r"C:\Users\owen\cc\8\a_00.bin"
+chunk_file["0x10340000"] = r"<work>/a_00.bin"
 
 by_chunk = collections.defaultdict(list)
 for f in top:

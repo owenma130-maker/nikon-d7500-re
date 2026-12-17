@@ -1,9 +1,9 @@
-"""Pattern-based semantic classification of all pdc blocks (memory-map independent)."""
+﻿"""Pattern-based semantic classification of all pdc blocks (memory-map independent)."""
 import collections
 import re
 
 t = ""
-for f in (r"C:\Users\owen\cc\8\pdc_all.txt", r"C:\Users\owen\cc\8\pdc_tail.txt"):
+for f in (r"<work>/pdc_all.txt", r"<work>/pdc_tail.txt"):
     t += open(f, encoding="utf-8", errors="ignore").read()
 blocks = [b for b in re.split(r"\n(?=// callconv:)", t) if "callconv" in b]
 print("blocks:", len(blocks))

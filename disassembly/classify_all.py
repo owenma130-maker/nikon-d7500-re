@@ -1,8 +1,8 @@
-"""Classify the full pdc output: roles, strict MMIO windows, sub-patterns."""
+﻿"""Classify the full pdc output: roles, strict MMIO windows, sub-patterns."""
 import collections
 import re
 
-TEXT = r"C:\Users\owen\cc\8\pdc_all.txt"
+TEXT = r"<work>/pdc_all.txt"
 t = open(TEXT, encoding="utf-8", errors="ignore").read()
 blocks = [b for b in re.split(r"\n(?=// callconv:)", t) if "callconv" in b]
 print("blocks:", len(blocks))

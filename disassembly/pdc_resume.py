@@ -1,4 +1,4 @@
-"""Resume pdc over functions not yet present in pdc_all.txt, with a progress log."""
+﻿"""Resume pdc over functions not yet present in pdc_all.txt, with a progress log."""
 import collections
 import json
 import os
@@ -6,10 +6,10 @@ import re
 import subprocess
 import sys
 
-R2 = r"C:\Users\owen\cc\tools\radare2-6.2.6-w64\bin\radare2.exe"
-FUNCS = r"C:\Users\owen\cc\8\r2_funcs.json"
-OUT = r"C:\Users\owen\cc\8\pdc_all.txt"
-LOG = r"C:\Users\owen\cc\8\pdc_progress.log"
+R2 = r"<tools>/radare2-6.2.6-w64\bin\radare2.exe"
+FUNCS = r"<work>/r2_funcs.json"
+OUT = r"<work>/pdc_all.txt"
+LOG = r"<work>/pdc_progress.log"
 PER_SESSION = 40
 MAX_SIZE = 2048
 
@@ -23,9 +23,9 @@ d = json.load(open(FUNCS))
 todo = [f for f in d if 0 < f.get("size", 0) <= MAX_SIZE and f["addr"] not in existing]
 print("remaining:", len(todo), flush=True)
 
-chunk_file = {"0x%08x" % (0x10000000 + i * 0x40000): r"C:\Users\owen\cc\8\c_%02d.bin" % i
+chunk_file = {"0x%08x" % (0x10000000 + i * 0x40000): r"<work>/c_%02d.bin" % i
               for i in range(13)}
-chunk_file["0x10340000"] = r"C:\Users\owen\cc\8\a_00.bin"
+chunk_file["0x10340000"] = r"<work>/a_00.bin"
 
 by_chunk = collections.defaultdict(list)
 for f in todo:
